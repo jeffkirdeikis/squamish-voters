@@ -1,7 +1,7 @@
 # Every 10 minutes: publish news stories Jeff approved, then check public sources for new ones and email him drafts.
 # Runs on GitHub's servers, so no computer needs to be on. The commit to main deploys the site through Vercel.
 # GitHub's schedule only really fires every few hours, so each run loops itself: one pass every 10 minutes for
-# about 5.5 hours. The concurrency group queues the next scheduled run behind it, so one is always going.
+# about 5.5 hours, then queues the next. This job and flood-watch.yml also restart each other after a crash.
 # Needs the ANTHROPIC_API_KEY, POSTGRES_URL, RESEND_API_KEY, EMAIL_FROM and NEWS_REVIEW_TO repository secrets.
 # District of Squamish news: squamish.ca blocks automated readers, and we don't get around that. The District's weekly
 # E-News is sent to district-news@crisuavau.resend.app and read with RESEND_INBOX_KEY (see district() in news.mjs).
@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
-  actions: write # to start the IndexNow job after a push (pushes made here don't start other workflows)
+  actions: write # to queue the next run, restart the flood job if it died, and start the IndexNow job after a push (pushes made here don't start other workflows)
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -81,8 +81,16 @@ jobs:
               ok=${r% *}; all=${r#* }
               if [ "$ok" = 0 ] && [ "$all" -lt 3 ]; then gh workflow run digest.yml && echo 'Started the Friday email draft (GitHub timer was late)' || echo 'Could not start the Friday email; trying again next pass'; fi
             fi
+            # Keep the flood job going: if GitHub crashed it and nothing is running or queued, start it.
+            # Stops after 3 failures in 2 hours, so a broken job can't restart forever. To stop a job on purpose, disable its workflow.
+            since=$(date -u -d '2 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            busy=$(gh run list --workflow flood-watch.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo x)
+            bad=$(gh run list --workflow flood-watch.yml --limit 20 --json conclusion,updatedAt --jq "[.[] | select(.conclusion == \"failure\" and .updatedAt > \"$since\")] | length" 2>/dev/null || echo x)
+            if [ "$busy" = 0 ] && [ "$bad" != x ] && [ "$bad" -lt 3 ]; then gh workflow run flood-watch.yml > /dev/null && echo 'Restarted the flood job' || echo 'Could not restart the flood job; trying again next pass'; fi
             pass=$(( pass + 1 ))
             next=$(( began + 600 ))
             [ $next -ge $end ] && break
             sleep $(( next - $(date +%s) > 0 ? next - $(date +%s) : 0 ))
           done
+          # Start the next run now; it waits in the queue until this one ends (GitHub's own timer can be hours late)
+          gh workflow run news.yml > /dev/null && echo 'Queued the next run' || echo 'Could not queue the next run; the timer or the other job will start it'
