@@ -66,6 +66,114 @@
  ],
  "stories": [
   {
+   "slug": "climber-builds-last-loop-nalgene-holder",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-11-28",
+   "head": "Squamish climber's metal ring aims to save sticker covered Nalgenes",
+   "dek": "A Squamish climber built an aluminum ring so a Nalgene clipped to a carabiner won't break loose and crash to the ground. Last Loop is now sold at Climb On and Valhalla Pure, and he is working on a lighter version.",
+   "gist": [
+    "Jacob Krayenhoff van de Leur made a metal ring that lets climbers clip a water bottle to their gear.",
+    "The plastic loop on a bottle can snap, and a bottle covered in stickers can fall and break.",
+    "His ring is sold at two Squamish shops, but one shop listing says it is not made to hold weight.",
+    "His biggest lesson was how much people care about the stickers that tell the story of their trips."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Where to buy",
+     "v": "Climb On and Valhalla Pure"
+    },
+    {
+     "level": "mid",
+     "k": "Online price",
+     "v": "$9 US; Canadian price not listed"
+    },
+    {
+     "level": "mid",
+     "k": "Fits",
+     "v": "Narrow mouth: Nalgene, CamelBak, most plastic"
+    },
+    {
+     "level": "mid",
+     "k": "Safety note",
+     "v": "Not a load-bearing device"
+    },
+    {
+     "level": "mid",
+     "k": "Made of",
+     "v": "5052 aluminum"
+    }
+   ],
+   "bars": {
+    "thickness": {
+     "title": "Last Loop thickness, in millimetres",
+     "rows": [
+      {
+       "label": "Regular (on shelves)",
+       "v": 1.6,
+       "say": "1.6 mm"
+      },
+      {
+       "label": "Ultralight (prototype)",
+       "v": 0.8,
+       "say": "0.8 mm",
+       "hl": true
+      }
+     ],
+     "note": "Source: The Squamish Chief"
+    }
+   },
+   "take": "Last Loop is sold at Climb On and Valhalla Pure in Squamish; the Canadian price is not listed online, and Climb On's listing says it is &quot;Not a load-bearing device.&quot;",
+   "body": "[[glance]]\n\n## What it does\n\nLast Loop is an aluminum ring that lets you clip a water bottle to a carabiner without relying on the bottle's plastic loop. You unscrew the lid, twist the ring down over the bottle threads and put the lid back on, says [Climb On](https://climbonequipment.com/en-us/products/last-loop-narrow-mouth).\n\nJacob Krayenhoff van de Leur came up with it because he was tired of being thirsty after a big day of lead climbing. He did not like water bladders, which can have a plastic taste, so he started clipping a Nalgene to a carabiner on his climbs. With enough time and force the plastic would break, and bottles covered in stickers would crash to the ground, sometimes destroyed. One climber on the [Mountain Project forum](https://www.mountainproject.com/forum/topic/201408474/what-water-bottle-do-you-carry-on-climbs), a user forum, warned that a falling bottle can hit someone below.\n\n## The roof test\n\n\"I've tried to break them. I climbed up on the roof of my house and attached rope to a Nalgene and just threw it off the roof as many times as I could,\" he told The Squamish Chief. He calls the rings \"basically indestructible.\" That is his own claim, and no independent testing is known. He did not say how many drops or what weight.\n\nClimb On's [listing for the 32oz wide mouth ring](https://climbonequipment.com/en-us/products/last-loop-wide-mouth) says it is \"Not a load-bearing device.\" In other words, per Climb On's listing, it is for carrying a bottle, not holding weight.\n\n## Fits, versions and price\n\n- Sizes match all Nalgene products, the Chief reports.\n- Climb On says the narrow mouth version fits Nalgene, CamelBak and most plastic narrow mouth bottles.\n- Climb On's US site lists it at [$9 US](https://climbonequipment.com/en-us/products/last-loop-narrow-mouth).\n- Free 3D printed bottle loops are also [shared online](https://makerworld.com/en/models/521467-adjustable-nalgene-carabiner-loop).\n\nVersions listed by Climb On:\n\n- [Narrow mouth](https://climbonequipment.com/en-us/products/last-loop-narrow-mouth)\n- [Wide mouth 32oz](https://climbonequipment.com/en-us/products/last-loop-wide-mouth), powder coat finish\n- [16oz Ultra Light](https://climbonequipment.com/en-us/products/last-loop-wide-mouth), raw brushed 5052 aluminum\n\n## Where to buy\n\n- Climb On Equipment, [37873 Cleveland Avenue](https://www.yelp.ca/biz/climb-on-equipment-squamish-2)\n- Valhalla Pure, [805 - 1200 Hunter Place](https://www.exploresquamish.com/business/valhalla-pure/)\n- Canadian price not listed; ask in store\n\n## What it is made of\n\nThe ring is 5052 aluminum, which he says gives the best mix of affordability and durability and lets it bend and flex without breaking. [A metals supplier](https://www.ryerson.com/metal-resources/metal-market-intelligence/grade-anatomy-aluminum-5052) says 5052 bends and shapes more easily than 6061 and 7075 aluminum. Its main added ingredient is magnesium, and it has [medium strength](https://jlccnc.com/help/article/aluminum-5052).\n\nThe regular ring is 1.6 millimetres thick. He is prototyping an ultralight version at 0.8 millimetres.\n\n[[bars thickness]]\n\"Not a dramatic difference, but for those people who are counting every gram? It matters,\" he said.\n\n## How Last Loop came together\n\n\"I started looking online, and the options that were out there sucked or weren't very good,\" he said. He tried many designs with 3D printing. He asked friends and strangers if they had the same problem and would buy a fix, and used that market data to shape the product. Climb On helped him prototype and gave feedback. An entrepreneurship group helped with design and packaging.\n\nThe Sea to Sky Outdoor Adventure Recreation Enterprise, which the Chief calls SOAR, gave prototype support. It launched as a non-profit in 2023 under the name [SOARE](https://www.squamishreporter.com/2023/10/26/soare-a-new-non-profit-aims-to-empower-outdoor-industry-innovators/). It is aimed at the nearly 400 outdoor businesses and groups in the Sea to Sky. At launch it said it would run out of a physical and virtual space so businesses could share skills and resources. More on our [jobs and economy](/issues/jobs-and-economy/) page.\n\n\"The whole process has just been a lot of learning for me because I have no idea what I'm doing, and it's given me a lot of confidence in life. Like if you don't know what you're doing, just try to see what happens and make some mistakes along the way,\" he said.\n\nHis biggest lesson was about stickers. \"It's actually the stickers that are on the water bottle that tell a story from that climbing trip they went on to Vegas or ... their sticker that their best friend gave them,\" he said. \"Their water bottle becomes this whole tapestry of all of their adventures.\"\n\n## What we don't know\n\n- The Canadian price, who makes the rings and where\n- Which entrepreneurship group he joined, and what SOARE's support involved\n- Whether the group now goes by SOAR or SOARE\n- When the ultralight version launches, and whether the 16oz Ultra Light listing is the 0.8 mm version\n\nSource: [The Squamish Chief](https://www.squamishchief.com/local-news/squamish-business-beat-saving-the-memories-stuck-to-your-favourite-water-bottle-13071231).",
+   "visual": {
+    "type": "big",
+    "big": "$9 US",
+    "small": "Climb On's US online price"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-business-beat-saving-the-memories-stuck-to-your-favourite-water-bottle-13071231"
+   ],
+   "review_scores": [
+    6.3,
+    6.7,
+    7.4,
+    6.8
+   ],
+   "researched": true,
+   "social": "Ever watched a Nalgene covered in stickers snap off a carabiner and smash on the rocks? A Squamish climber got tired of it. So he made a metal ring that sits under the lid.\n\nHe tested Last Loop by tying rope to a Nalgene and throwing it off his roof as many times as he could. It lists at $9 US online and is on shelves at two Squamish shops. One catch: Climb On's listing says it is \"Not a load-bearing device.\" How it works and where to get one:",
+   "share": 2,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/climber-builds-last-loop-nalgene-holder.jpg",
+    "alt": "A green aluminum climbing carabiner lying on a blue fabric background",
+    "caption": "An aluminum climbing carabiner, the kind used to clip water bottles to packs.",
+    "credit": "Stefan Bellini, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Carabiner_for_climbing_Black_Diamond.JPG"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/climber-builds-last-loop-nalgene-holder-2.jpg",
+     "alt": "The granite cliffs of the Stawamus Chief under cloudy skies with low mist drifting below",
+     "caption": "The Stawamus Chief, Squamish's best-known climbing destination.",
+     "credit": "James Abbott, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:The_Chief,_Stawamus_Chief_Provincial_Park.jpg"
+    },
+    {
+     "file": "/news/photos/climber-builds-last-loop-nalgene-holder-3.jpg",
+     "alt": "A pile of carabiners, quickdraws and a belay device on a rock surface",
+     "caption": "Climbing carabiners and quickdraws.",
+     "credit": "Cameron Kirby ckirby, CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Carabiners_(Unsplash).jpg"
+    }
+   ],
+   "og": "climber-builds-last-loop-nalgene-holder.png"
+  },
+  {
    "slug": "brennan-park-holiday-camps-december-2",
    "s": "community",
    "tier": "card",
