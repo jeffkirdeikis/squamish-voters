@@ -66,6 +66,135 @@
  ],
  "stories": [
   {
+   "slug": "flood-warning-lifted-keep-sandbags",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-11-30",
+   "head": "Flood warning lifted, but keep your sandbags for a late December king tide",
+   "dek": "Keep your sandbags on your property: the District of Squamish plans for another king tide in late December, though you can move them aside now. Monday's high tide passed without damage, the coastal flood warning is lifted, and the Copper Coil sandbag station closes this week.",
+   "gist": [
+    "Monday's very high tide passed without damage, and the coastal flood warning for Squamish is now over.",
+    "You can move sandbags aside on your property, but keep them there because another very high tide is expected in late December.",
+    "The District will give more instructions this week on storing sandbags, and will only send flood updates if things get worse.",
+    "Expect one lane traffic on Loggers Lane on Wednesday, and get sandbags any time at the north end of Brennan Park."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Monday's tide",
+     "v": "Forecast 4.97 m, no damage"
+    },
+    {
+     "level": "mid",
+     "k": "Your sandbags",
+     "v": "Move aside, keep on site for late Dec."
+    },
+    {
+     "level": "mid",
+     "k": "Sandbag station",
+     "v": "Brennan Park, north end"
+    },
+    {
+     "level": "mid",
+     "k": "Last week's push",
+     "v": "60 hours of sandbags and berms"
+    },
+    {
+     "level": "mid",
+     "k": "Dike system",
+     "v": "20 km, incomplete"
+    }
+   ],
+   "bars": {
+    "tides": {
+     "title": "High tide heights at Squamish, in metres",
+     "rows": [
+      {
+       "label": "Last week's king tide peak (forecast)",
+       "v": 5.058,
+       "say": "5.06 m"
+      },
+      {
+       "label": "Monday, Nov. 30 (forecast)",
+       "v": 4.97,
+       "say": "4.97 m",
+       "hl": true
+      },
+      {
+       "label": "Tuesday, Dec. 1",
+       "v": 4.761,
+       "say": "4.76 m"
+      },
+      {
+       "label": "Wednesday, Dec. 2 (approx.)",
+       "v": 4.8,
+       "say": "about 4.8 m"
+      }
+     ],
+     "note": "Predicted tides, not measured water levels. Storm surge comes on top (40 to 70 cm was forecast last week). Squamish Chief, Nov. 24 and Nov. 30, 2026; Fisheries and Oceans Canada, Squamish Inner station. Wednesday is approximate, from hourly predictions."
+    },
+    "money": {
+     "title": "Flood and emergency funding for Squamish, about 2020 to 2026",
+     "rows": [
+      {
+       "label": "Xwu'nekw Park sea dike",
+       "v": 4049878,
+       "say": "$4.05 million"
+      },
+      {
+       "label": "17 projects, provincial fund",
+       "v": 650000,
+       "say": "over $650,000"
+      },
+      {
+       "label": "3 projects, national program",
+       "v": 380000,
+       "say": "over $380,000"
+      },
+      {
+       "label": "Planned grant application (not confirmed)",
+       "v": 200000,
+       "say": "$200,000"
+      }
+     ],
+     "note": "Do not add these bars together: the $200,000 may come from the same provincial fund as the $650,000. District of Squamish (about 2020) for the sea dike; Province of B.C. (about July 2026) for the 17 and 3 projects; Squamish Chief (about Nov. 20, 2026) for the grant staff planned to apply for, not confirmed as approved."
+    }
+   },
+   "take": "Move sandbags aside but keep them on your property for a king tide expected in late December, and expect single lane alternating traffic on Loggers Lane on Wednesday.",
+   "body": "[[glance]]\n\n## What changed Monday\n\nMonday's high tide passed without damage, and the coastal flood warning has been lifted, the [Squamish Chief reported](https://www.squamishchief.com/local-news/flood-update-squamish-crews-are-staying-vigilant-but-the-worst-of-the-high-tide-threat-has-passed-13065736). Forecasts look good for the rest of the week, the District says.\n\nThe District says sandbags on private property can be moved aside but should remain on site. It plans to store sandbags for another king tide, one of the very highest tides, in late December. Staff will give direct instructions this week.\n\nMonday's tide was forecast at 4.97 metres (16.3 feet) at 11:54 a.m., under a yellow, or moderate, warning. Environment Canada expected the storm surge, the extra water a storm pushes onto the shore, to be smaller than on November 26. That morning the District asked pedestrians to stay away from Vancouver Street and Loggers Lane and clear of crews. Tuesday's high tide is lower, at 4.761 metres at 1:14 p.m., per [Fisheries and Oceans Canada](https://www.tides.gc.ca/en/stations/07811).\n\n[[bars tides]]\nDecember's king tides are expected to be two or three centimetres higher than December 2022's, Environment Canada scientist Bill Merryfield said, the [Squamish Chief reported](https://www.squamishchief.com/local-news/environment-canada-warns-of-flood-risk-in-squamish-similar-to-2022-event-13053913). A king tide in 2022 flooded parts of downtown, [CP24 reported](https://www.cp24.com/news/canada/2026/11/25/king-tides-storm-system-raise-flooding-concerns-along-bc-coast/).\n\nThe Emergency Operations Centre is moving from urgent, in person work to watching remotely, and will only post updates if conditions get worse. Crews keep checking water levels, the berm and sandbagged areas.\n\n## Sandbags, roads and trails\n\n- The Copper Coil sandbag station is being removed this week.\n- A public station stays open at all times at the north end of Brennan Park, between the soccer field and ball diamond, closest to Highway 99 and Centennial Way, [the District says](https://squamish.ca/government-and-administration/district-information/news/flood-warning-issued-for-howe-sound-and-sea-to-sky/).\n- Loggers Lane is open. Expect single lane alternating traffic Wednesday for cleanup.\n- The trail beside Cattermole Slough reopens later this week once work is finished.\n- The Corridor Trail underpass under Highway 99 may flood at high tide. Watch for signs and never walk through a flooded trail.\n- Watch for debris in the water.\n\nCheck river levels on our [today page](/today/).\n\n## The week ahead\n\nLocal meteorologist Jason Ross says:\n\n- Monday: a storm system brings periods of rain and strong winds.\n- Tuesday evening into Wednesday morning: a brief break.\n- Wednesday evening: rain on the coast and snow in the mountains above about 1,000 metres.\n- Toward the weekend: dry weather may return.\n\n## Last week's close call\n\nThe District declared a state of local emergency on Tuesday, November 24, to speed up flood work. [Mayor Sean Easton](/council/sean-easton/) said it gives the District more tools to respond if conditions worsen, [CP24 reported](https://www.cp24.com/news/canada/2026/11/25/king-tides-storm-system-raise-flooding-concerns-along-bc-coast/).\n\nEnvironment Canada had issued an orange level coastal flooding warning. Water was forecast 40 to 70 centimetres above normal tides because of a storm surge, higher sea levels from El Niño and a Kelvin wave that brought unusually warm weather. After a 60 hour push of sandbags and berms, which are temporary walls of earth at low spots like Loggers Lane and Vancouver Street, downtown avoided major damage on November 26. The District [thanked its crews, first responders, agencies and local contractors](https://squamish.ca/government-and-administration/district-information/news/flood-protection-measures-holding/).\n\nStaff built an elevated pad and sandbag walls to protect people at the downtown encampment. Resident Mark Ledgerwood said RCMP officers advised an evacuation around 9:30 a.m. Thursday, and he went to Under One Roof for the day. He said staff told him a pump was coming for standing water. \"I got no complaints,\" he said.\n\n## The bigger picture\n\nSquamish's 20 kilometre dike system is incomplete. The flood plan dates from 2017, and staff aim to update it by the end of 2028, with a planned $200,000 grant application, [the Squamish Chief reported](https://www.squamishchief.com/local-news/squamish-council-seeks-200k-grant-to-update-aging-flood-plan-13039838). Staff said most residents and businesses sit in a flood plain.\n\nAbout 2020, under the Investing in Canada Infrastructure Program, governments gave $4,049,878 for a 200 metre sea dike at Xwu'nekw Park on the Mamquam Blind Channel, [the District said](https://squamish.ca/government-and-administration/district-information/news/district-of-squamish-receives-4-million-grant-for-downtown-flood-protection-improvements/). The Province reports more than $650,000 for 17 projects, and more than $380,000 for three more under the National Disaster Mitigation Program, [per the Province](https://news.gov.bc.ca/releases/2026EMCR0033-000896).\n\n[[bars money]]\n## What we don't know yet\n\n- What the response cost, and who pays.\n- Whether the state of local emergency has ended.\n- Whether the November 27 request to use less water indoors has been lifted ([Canadian Press](https://www.pentictonherald.ca/news/national_news/article_5c7db3ec-d3d4-5f53-a8c6-011ce49f7389.html)).\n- Whether the $200,000 grant was approved.\n\nMore on our [flood protection page](/issues/flood-protection/).",
+   "visual": {
+    "type": "big",
+    "big": "4.97 m",
+    "small": "Monday's forecast high tide, no damage"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/flood-update-squamish-crews-are-staying-vigilant-but-the-worst-of-the-high-tide-threat-has-passed-13065736"
+   ],
+   "review_scores": [
+    6.8,
+    7.1,
+    7.3,
+    7.3
+   ],
+   "researched": true,
+   "social": "Another king tide is expected in late December, so the District of Squamish wants your sandbags kept close.\n\nMonday's high tide passed with no damage and the flood warning is lifted. Sandbags can be moved aside but should stay on your property, and the Copper Coil station closes this week. What to do with yours, plus road and trail changes:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown",
+    "oceanfront"
+   ],
+   "photo": {
+    "file": "/news/photos/flood-warning-lifted-keep-sandbags.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "flood-warning-lifted-keep-sandbags.png"
+  },
+  {
    "slug": "walk-in-clinic-closes-dec-23",
    "s": "community",
    "tier": "card",
