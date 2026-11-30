@@ -66,6 +66,153 @@
  ],
  "stories": [
   {
+   "slug": "walk-in-clinic-closes-dec-23",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-11-30",
+   "head": "Squamish's walk-in clinic closes Dec. 23. Here's where to go instead",
+   "dek": "The walk-in clinic that opened Saturdays and Sundays closes Dec. 23. Co-owner Dr. Larry Klein says a 40 per cent lease increase ended its run after 22 years. Dr. Naomi Farrell of the Sea to Sky Division of Family Practice says Squamish is in much better shape to absorb its patients than in past years.",
+   "gist": [
+    "The Sea to Sky Walk-In Clinic on Glenalder Place closes for good on Dec. 23 after 22 years, facing a 40 per cent rent increase.",
+    "A local doctors' group says every Squamish clinic is now accepting patients, though some listings from this summer did not agree.",
+    "Weekends are the open question: the walk-in clinic opened Saturdays and Sundays, the two newest clinics we checked are weekdays only, and none has announced new weekend hours.",
+    "If you have no doctor, join the Health Connect Registry online or by calling 811, and for minor problems a pharmacist may be able to help."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Clinic closes",
+     "v": "Dec. 23, after 22 years"
+    },
+    {
+     "level": "mid",
+     "k": "Clinics taking patients",
+     "v": "All, says doctors' group"
+    },
+    {
+     "level": "mid",
+     "k": "Clinics named",
+     "v": "6 (3 new)"
+    },
+    {
+     "level": "mid",
+     "k": "Healthy Hub",
+     "v": "Notice for Nation members; ask if others can join"
+    },
+    {
+     "level": "mid",
+     "k": "No doctor yet?",
+     "v": "Health Connect Registry or call 811"
+    }
+   ],
+   "bars": {
+    "listed": {
+     "title": "Listed weekend hours (Saturday plus Sunday)",
+     "rows": [
+      {
+       "label": "Walk-in clinic (closing)",
+       "v": 8,
+       "say": "8 hours",
+       "hl": true
+      },
+      {
+       "label": "Creekside Health",
+       "v": 0,
+       "say": "Closed weekends"
+      },
+      {
+       "label": "Healthy Hub",
+       "v": 0,
+       "say": "Weekdays only"
+      }
+     ],
+     "note": "Medimap listing, Creekside Health website and Squamish Nation notice, accessed Nov. 30, 2026; hours are our arithmetic. Healthy Hub notice written for Squamish Nation members; ask the Nation if others can register. Other Squamish clinics' weekend hours are not confirmed."
+    },
+    "days": {
+     "title": "Walk-in clinic listed hours, sample days (hours)",
+     "rows": [
+      {
+       "label": "Monday",
+       "v": 3.5,
+       "say": "3.5 hours"
+      },
+      {
+       "label": "Tuesday",
+       "v": 7.5,
+       "say": "7.5 hours"
+      },
+      {
+       "label": "Saturday",
+       "v": 4,
+       "say": "4 hours",
+       "hl": true
+      },
+      {
+       "label": "Sunday",
+       "v": 4,
+       "say": "4 hours",
+       "hl": true
+      }
+     ],
+     "note": "Medimap listing, accessed Nov. 30, 2026; hours are our arithmetic."
+    }
+   },
+   "take": "After Dec. 23, people without a family doctor can join the Health Connect Registry online or by calling 811, and people with a doctor should call their own clinic first for urgent care that is not an emergency.",
+   "body": "[[glance]]\n\nThe Sea to Sky Walk-In Clinic at 103-40147 Glenalder Place sees its last patients on Dec. 23. Co-owner Dr. Larry Klein says rising lease costs, including a 40 per cent increase, mean the time has come to close. Dr. Naomi Farrell, board co-chair of the Sea to Sky Division of Family Practice, says Squamish is in much better shape to absorb its patients than it has been in previous years.\n\n## Where to go instead\n\nOn weekends, there is no confirmed in person walk-in care in Squamish after Dec. 23. The two newest clinics we checked are open weekdays only, and no clinic has announced new weekend hours.\n\nIf you have a doctor, call them first rather than going to the emergency department for problems that are not emergencies. \"All of the clinics and providers will have some capacity on the day to see their patients for urgent assessments,\" Farrell said. If you are leaving hospital without a doctor, she said emergency doctors now know who is accepting patients and can call to arrange a visit, which she called a \"warm handover.\"\n\nIf you have no family doctor:\n\n- **Health Connect Registry.** It matches people with a family doctor or nurse practitioner. [Register online, or by calling 811 any time, seven days a week](https://bc.211.ca/result/health-connect-registry-89984793/). You need a Personal Health Number, a home address, an email address and a phone number.\n- **Pharmacists.** [Pharmacists can assess and prescribe for 21 minor ailments](https://www.healthlinkbc.ca/find-care/pharmacy-services-bc), such as simple urinary tract infections and pink eye.\n- **Telemedicine.** Terra Nova Medical Clinic offers [walk-in telemedicine](https://terranova.cortico.ca/locations/) open to anyone with valid Medical Services Plan coverage, even if not registered there. We could not confirm its hours, so check Terra Nova's site before relying on it on a weekend.\n\nFor everyone: use the hospital emergency department for real emergencies.\n\n## Are clinics taking patients?\n\nFarrell said every clinic in Squamish is currently accepting patients. Klein said that has not happened in about seven years. Summer listings did not all agree: [Find a Doctor BC](https://findadoctorbc.ca/category/lower-mainland/squamish/) listed Elaho Medical Clinic as not accepting new patients on July 9, and said the same of Terra Nova's Cleveland location on June 19. That may have changed.\n\n- Terra Nova Medical Clinic (new): Cleveland Avenue and 1870 Dowad Drive\n- Creekside Health (new): Unit 5, 40437 Tantalus Road, [Monday to Friday, 9 a.m. to 5 p.m., closed weekends](https://www.creeksidehealth.ca/squamish)\n- Squamish Nation Healthy Hub (new), Brackendale\n- Elaho Medical Clinic, where Klein has his own practice\n- Squamish Medical Clinic\n- Diamond Head Medical\n\nThe Nation's [February 2026 notice](https://www.squamish.net/new-ha7lh-s%E1%B8%B5walwnawtxw-healthy-hub-to-open-in-squamish-valley-in-february/) about the Healthy Hub is written for Nation members and says it is not a walk-in clinic. It does not say whether others can register, so ask the Nation. Its hours are Monday to Friday, 8:30 a.m. to 4:30 p.m., closed noon to 1 p.m.\n\n## The weekend gap\n\nThe walk-in clinic was [listed as open](https://medimap.ca/clinic/walk-in-clinics/bc/squamish/sea-to-sky-walk-in-clinic) Saturday and Sunday, 10 a.m. to 2 p.m.\n\n[[bars listed]]\nIts weekday hours varied, such as Monday 9 a.m. to 12:30 p.m. and Tuesday 12:30 p.m. to 8 p.m. In March 2020, it [closed on weekdays but stayed open on weekends](https://www.squamishreporter.com/2020/03/24/sea-to-sky-walk-in-clinic-to-be-closed-on-weekdays/).\n\n[[bars days]]\nKlein said other clinics may take on weekend hours. Farrell said the division is setting up a working group to track demand on weekends and in busy tourist seasons and find gaps. Its members, timing and whether it will report publicly are not known.\n\n## Why it is closing\n\nKlein said the clinic is a private business facing staffing challenges and rising lease payments, like any local business. He said it \"served a significant need for the community\" and let the physician residents he teaches see many kinds of patients. His advice: \"So just to not panic. … Things will be OK.\"\n\n## Doctor pay and the new government\n\nKlein, a physician for about 35 years, credited the former NDP government's change to doctor pay, which [took effect Feb. 1, 2023](https://archive.news.gov.bc.ca/releases/news_releases_2020-2024/2023HLTH0011-000127.htm). Doctors are now [paid for the number of patients they see daily and the complexity of their needs](https://www.cbc.ca/news/canada/british-columbia/bc-doctor-payment-model-2023-changes-1.6733569). \"If they hadn't done that ... many of us wouldn't be practising because we couldn't afford it,\" he said.\n\nPremier Lorne Doerkson was [elected premier in October](https://www.theglobeandmail.com/canada/article-conservative-lorne-doerkson-sworn-bc-premier/). He lives in Williams Lake and represents Cariboo-Chilcotin. Klein said he is well aware of the challenges and suspects he will be a strong advocate for improving small town medical and emergency department staffing.\n\nSource: [The Squamish Chief](https://www.squamishchief.com/local-news/things-will-be-ok-squamish-is-in-good-shape-even-with-the-walk-in-clinic-closing-13076313).",
+   "visual": {
+    "type": "big",
+    "big": "Dec. 23",
+    "small": "Walk-in clinic closes"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/things-will-be-ok-squamish-is-in-good-shape-even-with-the-walk-in-clinic-closing-13076313"
+   ],
+   "review_scores": [
+    6.8,
+    7.4,
+    6.8,
+    8
+   ],
+   "researched": true,
+   "social": "The Squamish walk-in clinic that opened on weekends closes Dec. 23, after 22 years.\n\nThe local doctors' group says every clinic in town is accepting patients, though some listings this summer disagreed. Where to go instead, and what we found about weekends:",
+   "share": 4,
+   "auto": true,
+   "poll": {
+    "q": "Where will you go for quick care once the walk-in clinic closes?",
+    "options": [
+     {
+      "key": "a",
+      "label": "My own family doctor or nurse practitioner",
+      "means": "You would call your clinic first, as local doctors advise."
+     },
+     {
+      "key": "b",
+      "label": "The hospital emergency department",
+      "means": "You would rely on the hospital for care you cannot get quickly elsewhere."
+     },
+     {
+      "key": "c",
+      "label": "Telemedicine or a pharmacist",
+      "means": "You would use a virtual visit or a pharmacist for minor problems."
+     },
+     {
+      "key": "d",
+      "label": "I still need to find a doctor",
+      "means": "You would join the Health Connect Registry to be matched with a provider."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/walk-in-clinic-closes-dec-23.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "walk-in-clinic-closes-dec-23.png"
+  },
+  {
    "slug": "climber-builds-last-loop-nalgene-holder",
    "s": "community",
    "tier": "card",
