@@ -10,48 +10,48 @@
  "agenda_pdf": "https://squamish.civicweb.net/document/272517/?printPdf=true",
  "attachments": [
   {
-   "url": "https://squamish.civicweb.net/FileStorage/64023CA843474B799FBADB3E53BB4CD8-2027-2036%20Financial%20Plan%20-%20Tying%20It%20All%20Together.pdf",
+   "url": "https://squamish.civicweb.net/FileStorage/BEE6412EABA04FA3B101EACA9EB6C295-2027-2036%20Financial%20Plan%20-%20Tying%20it%20All%20Together.pdf",
    "name": ""
   }
  ],
  "agenda_place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "preview": "Council meets at noon to talk about the District's budget for 2027 to 2036 and decide what goes into it. Before that, council plans to close part of the meeting to the public to discuss staff, legal and labour matters.",
+ "preview": "This short midday meeting is mostly about the District's 2027 budget. Council will be asked to tell staff which spending plans, service changes and special projects to build into the 10-year financial plan, and will also meet in private on staff, legal and annual report matters.",
  "has_public_hearing": false,
  "closed_only": false,
  "agenda_items": [
   {
-   "plain": "Council will decide which day to day costs, special projects, building projects and proposed service changes go into the District's 10 year budget for 2027 to 2036.",
-   "ask": "Should the District include the operating budgets, capital budgets, proposed service changes and special projects presented by staff in its 2027 to 2036 budget?",
-   "yes_means": "Staff will build these spending items into the draft budget, which still needs more votes before it becomes final.",
-   "no_means": "Staff will not add these items as presented, and council would need to give different direction on what the budget should contain.",
+   "plain": "Council will decide whether staff should put the proposed day-to-day budgets, building projects, service changes and special projects into the 2027-2036 Financial Plan.",
+   "ask": "Should the District include the proposed operating budgets, capital budget, service level changes and special projects in its 2027-2036 Financial Plan?",
+   "yes_means": "Staff would build these budgets, service changes and projects into the draft 10-year financial plan, which still needs bylaw readings before it is final.",
+   "no_means": "Staff would not include the budgets and changes as presented, and council would need to give different direction before the plan moves ahead.",
    "depth": "detailed",
-   "context": "The Financial Plan is the District's 10 year budget. It sets what the town spends on daily services, special projects and building projects, and it shapes how much property tax residents pay. This step pulls the earlier budget pieces together. The budget still has to go through bylaw readings and adoption, and a separate tax rate bylaw comes after that.",
+   "context": "Each year the District must pass a financial plan (its budget) that sets spending for the next 10 years and shapes the property tax increase. This report, called 'Tying It All Together', pulls together the pieces council has worked through in budget sessions. If council agrees, staff will prepare the financial plan bylaw, which council must then read and adopt, followed by a separate tax rate bylaw.",
    "facts": [
-    "Covers the 10 years from 2027 to 2036",
-    "Includes the general operating, special operating and capital budgets",
-    "Includes proposed service level changes that council has not yet endorsed",
-    "Includes proposed special projects that council has not yet endorsed"
+    "The plan covers 10 years, from 2027 to 2036",
+    "It includes general operating, special operating and capital (building and equipment) budgets",
+    "Service level changes and special operating projects are still pending council endorsement",
+    "The staff report is from Financial Services, dated December 1, 2026"
    ],
    "supporters": [
-    "Staff say this report brings all the budget pieces together in one place",
-    "Agreeing on the contents now lets staff prepare the budget bylaw for adoption",
-    "Service changes and special projects can still be endorsed or changed later"
+    "Gives staff clear direction so the financial plan bylaw can be prepared on time",
+    "Brings together the budget pieces council has already discussed in workshops",
+    "Plans spending on roads, buildings and equipment over the long term"
    ],
    "concerns": [
-    "Spending choices made here affect the size of the property tax increase",
-    "Some service changes and projects are still waiting for council endorsement",
-    "Cutting items may delay services or projects some residents want"
+    "The choices made here shape how much property taxes go up in 2027",
+    "Service level changes and special projects add costs on top of the basic budget",
+    "Some residents may want projects or services added, cut or delayed"
    ],
    "factors": [
-    "Cost to taxpayers",
-    "Size of next year's property tax increase",
-    "Level of town services",
-    "Building and repairing roads, pipes and facilities",
-    "Projects that may be delayed or dropped"
+    "Size of the 2027 property tax increase",
+    "Which town services get more or less funding",
+    "Spending on roads, facilities and equipment",
+    "Long-term costs over the next 10 years",
+    "Projects that matter to your neighbourhood"
    ],
    "kind": "vote",
    "topic": "taxes_spending",
-   "for_you": "The choices in this budget will shape the property tax bill on every home in Squamish starting in 2027.",
+   "for_you": "These decisions shape how much your property taxes and District services change in 2027.",
    "areas": [
     "all"
    ],
@@ -60,7 +60,7 @@
    ]
   },
   {
-   "plain": "Council will meet in private to discuss staff positions, labour relations, legal matters and lawsuits, legal advice, and goals for the District's annual report.",
+   "plain": "Council will vote to meet in private to discuss staff appointments, employee relations, legal matters, legal advice and progress toward the District's goals for its annual report.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -79,6 +79,6 @@
    "issues": []
   }
  ],
- "agenda_hash": "eb64c4d367246301",
- "agenda_checked": "2026-11-27T16:38:39.180Z"
+ "agenda_hash": "b0a417bae1a24c2c",
+ "agenda_checked": "2026-11-30T20:36:57.755Z"
 }
