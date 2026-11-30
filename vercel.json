@@ -28,6 +28,11 @@
       "permanent": false
     },
     {
+      "source": "/news/rainfall-warning-160-mm-squamish-2/",
+      "destination": "/flood/",
+      "permanent": true
+    },
+    {
       "source": "/rss.xml",
       "destination": "/feed.xml",
       "permanent": true
