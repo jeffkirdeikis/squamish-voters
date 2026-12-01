@@ -6,7 +6,7 @@
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
  "source": "District of Squamish 2026 meeting schedule",
  "civicweb_id": 2123,
- "civicweb_name": "Regular Council - 01 Dec 2026",
+ "civicweb_name": "Regular Council - 01 Dec 2026 AMENDED",
  "agenda_url": "https://squamish.civicweb.net/document/272515/",
  "agenda_pdf": "https://squamish.civicweb.net/document/272515/?printPdf=true",
  "attachments": [
@@ -47,51 +47,55 @@
    "name": ""
   },
   {
+   "url": "https://squamish.civicweb.net/FileStorage/8B7662E8750740C293BF48FAF1E352D3-1201%202026%20Darrell%20Bay%20Tidal%20Monitoring%20Station%20Ref.pdf",
+   "name": ""
+  },
+  {
    "url": "https://squamish.civicweb.net/FileStorage/B162686F25164B7D9DCB4EC1FB6E1904-2027-2036%20Financial%20Plan%20-%20Zero%20Dollar%20Tax%20increas.pdf",
    "name": ""
   }
  ],
- "preview": "The main item is Mayor Easton's motion asking staff to redraw the 2027 budget with no increase in property tax revenue over 2026, along with a staff memo on how long that would take and what it would cost. Council will also give final approval to a rezoning on Westway Avenue and a business licence update for co-living, and consider changes to District fees.",
+ "preview": "Council will debate Mayor Easton's motion asking staff to redraft the 2027 budget with no increase in property tax revenue over 2026. Council will also give final approval to a rezoning at 38320 Westway Avenue and an update to business licence rules for co-living, and vote on changes to District fees.",
  "has_public_hearing": false,
  "closed_only": false,
  "agenda_items": [
   {
-   "plain": "Council will decide whether to ask staff to bring back a new draft 2027 budget with no increase in property tax revenue over 2026, without layoffs and without cutting resident services.",
-   "ask": "Should the District ask staff to redraw the 2027 budget so property tax revenue does not go up from 2026?",
-   "yes_means": "Staff would prepare a revised draft 2027 budget with no property tax revenue increase, based on a review of how the District is organized and run.",
-   "no_means": "Budget work would continue on the current draft 2027 to 2036 Financial Plan without this direction.",
+   "plain": "Council will decide whether to direct staff to redraft the 2027 budget so the District collects no more property tax than in 2026, without layoffs and while keeping services the same or better.",
+   "ask": "Should council direct staff to redraft the 2027 budget with no increase in property tax revenue over 2026?",
+   "yes_means": "Staff would prepare a revised draft 2027 budget with no increase in property tax revenue, guided by a review of District operations led by the Chief Administrative Officer.",
+   "no_means": "Staff would continue with the current draft 2027 budget process.",
    "depth": "detailed",
-   "context": "Mayor Easton gave notice of this motion at the November 17 meeting. It asks staff to rework the draft 2027 budget, part of the 2027 to 2036 Financial Plan (the District's 10 year spending plan), so the District collects no more property tax than in 2026. At council's request, staff have written a memo on the timing, costs and options, including smaller or phased approaches, and the effect on the schedule for adopting the Financial Plan.",
+   "context": "Mayor Easton gave notice of this motion at the November 17, 2026 meeting. It asks staff to rewrite the draft 2027 budget, part of the 2027 to 2036 Financial Plan (the District's 10 year spending plan), so that property tax revenue does not rise over 2026. Council also asked staff for a memo, included on this agenda, on the timeline, costs and options for doing this, and what it would mean for the budget adoption schedule.",
    "facts": [
-    "Target: no increase in municipal property tax revenue over 2026",
-    "Services residents use must stay the same or improve compared with 2026",
-    "No involuntary layoffs or cuts to regular hours of unionized staff",
-    "No extra contracting out to replace work done by unionized staff",
-    "Savings would come from a review led by the Chief Administrative Officer (the District's top staff member)"
+    "Goal: no increase in property tax revenue in 2027 compared with 2026",
+    "Applies to the 2027 budget within the 2027 to 2036 Financial Plan",
+    "No involuntary layoffs or cuts to regular hours of unionized staff allowed",
+    "No more use of contractors to replace unionized staff work",
+    "Motion first brought forward November 17, 2026"
    ],
    "supporters": [
-    "The motion aims to hold property taxes steady for residents in 2027",
-    "It looks for savings in management layers, overhead, duplicated work and approval processes",
-    "It protects jobs and services while seeking efficiencies",
-    "It asks for a clear report on effects on staffing, reserves, capital projects, debt and fees"
+    "Holds total property tax revenue at the 2026 level",
+    "Aims to keep or improve services residents use",
+    "Looks for savings in management layers, office overhead and duplicated work",
+    "Protects staff jobs and regular hours"
    ],
    "concerns": [
-    "Staff were asked to report how long the review would take and what work would be put on hold",
-    "The work could affect the timeline for adopting the 2027 to 2036 Financial Plan",
-    "There may be effects on planned or ongoing capital projects and purchasing",
-    "Savings may affect reserves, capital projects, debt or fees and charges"
+    "Staff were asked what other work would be put on hold to do this review",
+    "Could affect the schedule for adopting the Financial Plan",
+    "Effects on reserves, capital projects, debt and fees must be worked out",
+    "Council asked staff to consider scaled or phased options instead"
    ],
    "factors": [
     "Property tax bills in 2027",
-    "Quality and timeliness of District services",
-    "Jobs for District employees",
-    "Delays to the budget schedule",
-    "Effects on roads, facilities and other capital projects",
-    "Use of savings, reserves and debt"
+    "Quality and timing of resident services",
+    "Planned capital projects and savings reserves",
+    "Possible changes to fees and charges",
+    "Timeline for passing the budget",
+    "Staff time and workload"
    ],
    "kind": "vote",
    "topic": "taxes_spending",
-   "for_you": "If passed and followed through, the District's share of property taxes would not raise more money in 2027 than in 2026.",
+   "for_you": "Aims for no increase in the total property tax the District collects in 2027 compared with 2026.",
    "areas": [
     "all"
    ],
@@ -100,26 +104,7 @@
    ]
   },
   {
-   "plain": "Council will vote on first, second and third reading of changes to the District's Fees and Charges Bylaw, which sets what the District charges for services.",
-   "ask": "Should the District approve the proposed changes to its fees and charges?",
-   "yes_means": "The fee changes move forward and would need one more vote for final adoption.",
-   "no_means": "Current District fees stay as they are for now.",
-   "depth": "simple",
-   "context": "",
-   "facts": [],
-   "supporters": [],
-   "concerns": [],
-   "factors": [],
-   "kind": "vote",
-   "topic": "taxes_spending",
-   "for_you": "",
-   "areas": [
-    "all"
-   ],
-   "issues": []
-  },
-  {
-   "plain": "Council will vote on final adoption of a rezoning (changing what can be built on a piece of land) for 38320 Westway Avenue.",
+   "plain": "Council will give final approval to a rezoning (changing what can be built on a piece of land) at 38320 Westway Avenue.",
    "ask": "Should the District give final approval to the rezoning of 38320 Westway Avenue?",
    "yes_means": "The new zoning for 38320 Westway Avenue takes effect.",
    "no_means": "The property keeps its current zoning.",
@@ -131,13 +116,15 @@
    "factors": [],
    "kind": "vote",
    "topic": "growth",
-   "for_you": "Affects the property at 38320 Westway Avenue and its neighbours.",
-   "areas": [],
+   "for_you": "Affects what can be built at 38320 Westway Avenue.",
+   "areas": [
+    "valleycliffe"
+   ],
    "issues": []
   },
   {
-   "plain": "Council will vote on final adoption of an update to the Business Licence Bylaw dealing with co-living (homes where several people rent rooms and share common spaces).",
-   "ask": "Should the District adopt the business licence update for co-living housing?",
+   "plain": "Council will give final approval to updated business licence rules for co-living homes.",
+   "ask": "Should the District adopt the updated business licence rules for co-living?",
    "yes_means": "The updated business licence rules for co-living take effect.",
    "no_means": "The current business licence rules stay in place.",
    "depth": "simple",
@@ -155,10 +142,48 @@
    "issues": []
   },
   {
-   "plain": "Councillor Prosko proposes giving $250 from the 2026 council contingency fund as a donation for a holiday tree at the Squamish Adventure Centre.",
-   "ask": "Should council give $250 from its contingency fund for a holiday tree at the Squamish Adventure Centre?",
-   "yes_means": "The District donates $250 toward a holiday tree at the Adventure Centre.",
-   "no_means": "No District money goes to the holiday tree.",
+   "plain": "Council will vote on first, second and third readings of changes to the District's Fees and Charges Bylaw.",
+   "ask": "Should the District approve the proposed changes to its fees and charges?",
+   "yes_means": "The fee changes move forward and need one more vote to become final.",
+   "no_means": "Current District fees stay as they are for now.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "taxes_spending",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": []
+  },
+  {
+   "plain": "Council will decide whether the Mayor should send a letter to MP Patrick Weiler asking for federal help to repair the Darrell Bay tidal monitoring station.",
+   "ask": "Should the Mayor send a letter asking the federal government to repair the Darrell Bay tidal monitoring station?",
+   "yes_means": "The Mayor sends the letter to MP Weiler before December 23, 2026.",
+   "no_means": "No letter is sent on behalf of council.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "flood_hazards_climate_resilience",
+   "for_you": "",
+   "areas": [
+    "squamish-south"
+   ],
+   "issues": []
+  },
+  {
+   "plain": "Council will vote on giving $250 from its 2026 contingency fund for a holiday tree at the Squamish Adventure Centre.",
+   "ask": "Should council spend $250 on a holiday tree at the Squamish Adventure Centre?",
+   "yes_means": "$250 from the 2026 Council Contingency goes to a holiday tree at the Adventure Centre.",
+   "no_means": "No District money is given for the tree.",
    "depth": "simple",
    "context": "",
    "facts": [],
@@ -167,17 +192,17 @@
    "factors": [],
    "kind": "vote",
    "topic": "other",
-   "for_you": "A $250 donation from council's contingency fund.",
+   "for_you": "$250 from the council contingency fund.",
    "areas": [
     "downtown"
    ],
    "issues": []
   },
   {
-   "plain": "Council will hear a presentation and vote to formally recognize November 25 to December 10, 2026, as the 16 Days of Activism Against Gender-Based Violence.",
-   "ask": "",
-   "yes_means": "",
-   "no_means": "",
+   "plain": "Council will vote to formally recognize November 25 to December 10, 2026 as the 16 Days of Activism Against Gender-Based Violence.",
+   "ask": "Should council formally recognize the 16 Days of Activism Against Gender-Based Violence?",
+   "yes_means": "Council formally recognizes the campaign and encourages community participation.",
+   "no_means": "Council does not make the formal recognition.",
    "depth": "simple",
    "context": "",
    "facts": [],
@@ -193,7 +218,7 @@
    "issues": []
   },
   {
-   "plain": "Staff are sharing a memo for information on the Urban Forest Management Strategy, the District's plan for trees in town.",
+   "plain": "Staff are sharing a memo with council on the Urban Forest Management Strategy, a plan for the town's trees.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -203,7 +228,7 @@
    "supporters": [],
    "concerns": [],
    "factors": [],
-   "kind": "presentation",
+   "kind": "discussion",
    "topic": "climate",
    "for_you": "",
    "areas": [
@@ -212,6 +237,6 @@
    "issues": []
   }
  ],
- "agenda_hash": "b099e821d8b4fca3",
- "agenda_checked": "2026-11-28T02:34:27.434Z"
+ "agenda_hash": "9a69dac8702e03cf",
+ "agenda_checked": "2026-12-01T02:52:27.928Z"
 }
