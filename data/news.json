@@ -66,6 +66,137 @@
  ],
  "stories": [
   {
+   "slug": "highway-99-stopped-near-brunswick-beach",
+   "s": "move",
+   "tier": "card",
+   "date": "2026-11-30",
+   "head": "Sea to Sky Highway stopped both ways north of Brunswick Beach Monday",
+   "dek": "Driving to Vancouver or heading home to Squamish tonight? Traffic on Highway 99 is reported stopped in both directions after a vehicle incident about 3 kilometres north of Brunswick Beach. Social media reports said cars had not moved for about an hour as of 6 p.m. on Monday, November 30.",
+   "gist": [
+    "A vehicle incident has stopped traffic both ways on Highway 99, about 3 kilometres north of Brunswick Beach, on Monday evening.",
+    "The Sea to Sky Highway is the only road between Squamish and Vancouver, so there is no easy way around.",
+    "It is not yet known what happened, whether anyone was hurt, or when traffic will move again.",
+    "If you must go tonight, check DriveBC first and bring warm clothes, water and a full tank."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "3 kilometres north of Brunswick Beach, both ways"
+    },
+    {
+     "level": "mid",
+     "k": "Stopped for",
+     "v": "About 1 hour, as of 6 p.m. Monday"
+    },
+    {
+     "level": "mid",
+     "k": "Daily traffic",
+     "v": "About 13,000 vehicles a day (2025, North Shore News)"
+    },
+    {
+     "level": "mid",
+     "k": "Summer traffic",
+     "v": "About 16,000 vehicles a day (North Shore News)"
+    },
+    {
+     "level": "mid",
+     "k": "Corridor crashes, 2024",
+     "v": "167, Vancouver to Whistler (ICBC, via Global News)"
+    }
+   ],
+   "bars": {
+    "closures": {
+     "title": "How long recent Sea to Sky Highway closures lasted, in hours",
+     "rows": [
+      {
+       "label": "Feb. 2025",
+       "v": 6,
+       "say": "Nearly 6 hours"
+      },
+      {
+       "label": "July 5 to 6, 2026",
+       "v": 8,
+       "say": "About 8 or more"
+      },
+      {
+       "label": "Tonight: at least 1 hour, still stopped at 6 p.m.",
+       "v": 1,
+       "say": "1 hour+ so far",
+       "hl": true
+      }
+     ],
+     "note": "Sources: CBC News, Feb. 10, 2025; Squamish Chief, July 6, 2026 (crash before 6 p.m., reopened 2 a.m., our arithmetic); Squamish Chief, Nov. 30, 2026 for tonight, which was still ongoing at 6 p.m."
+    },
+    "deaths": {
+     "title": "People killed on the Sea to Sky Highway, per year",
+     "rows": [
+      {
+       "label": "1998 to 2007 average",
+       "v": 6.3,
+       "say": "About 6 a year"
+      },
+      {
+       "label": "2022",
+       "v": 4,
+       "say": "4 deaths"
+      },
+      {
+       "label": "2023",
+       "v": 12,
+       "say": "12 deaths"
+      }
+     ],
+     "note": "Sources: Squamish Reporter, April 10, 2024; CBC News, 2010 (63 deaths over 10 years, 1998 to 2007, averaged, our arithmetic)"
+    }
+   },
+   "take": "If you can, put off driving Highway 99 between Squamish and Vancouver tonight; if you must go, check DriveBC first and bring warm clothes, water and a full tank.",
+   "body": "[[glance]]\n\nThis story reflects reports as of 6 p.m. Monday, November 30. Check [DriveBC](https://drivebc.ca) for the latest.\n\n## What is happening\n\nTraffic on Highway 99 came to a stop, according to reports cited by the [Squamish Chief](https://www.squamishchief.com/local-news/vehicle-incident-stalls-traffic-on-highway-99-north-of-brunswick-beach-13077274). The stop affects drivers heading north toward Squamish and Whistler and south toward Vancouver. The newspaper suggested people hold off on trips to Vancouver or up the Sea to Sky Highway tonight if they can.\n\nBrunswick Beach sits on the stretch of highway [north of Lions Bay](https://www.piquenewsmagazine.com/local-news/highway-99-closed-in-both-directions-north-of-lions-bay-after-vehicle-incident-11464656), toward Porteau Cove.\n\n## What is still unknown\n\nDriveBC had posted only basic facts at the time of the report. Not yet known:\n\n- What caused the incident\n- Whether anyone was hurt\n- When the highway will open again\n- What the RCMP says; the Squamish Chief has asked and will update its story\n\n## Before you drive\n\n- Check DriveBC for the latest road status before leaving.\n- Locals also share live reports in the Sea to Sky Road Conditions Facebook group, [as the Squamish Chief has reported](https://www.squamishchief.com/local-news/update-highway-99-closuresea-to-sky-highway-reopened-at-2-am-after-serious-crash-12511828).\n- If you must go, [bring warm clothes and water, and start with a full tank](https://www.nsnews.com/highlights/winter-tire-enforcement-on-sea-to-sky-highway-leads-to-tickets-and-tows-13057097).\n- Winter tires with at least 3.5 millimetres of tread are [required on this highway](https://www.nsnews.com/highlights/winter-tire-enforcement-on-sea-to-sky-highway-leads-to-tickets-and-tows-13057097).\n- See current highway, weather and river conditions on our [today page](/today/).\n\n## Why there is no easy way around\n\nThe Sea to Sky Highway is the only road out of Squamish toward Vancouver. In July, Squamish Mayor Armand Hurford told [CBC News](https://www.cbc.ca/news/canada/british-columbia/sea-to-sky-highway-improvements-squamish-mayor-9.7273374) that it is \"the only road, not the preferred road,\" and that Squamish is \"incredibly reliant on that.\" During a 2008 slide closure, Lillooet's mayor described the only other route as a [drive of seven or eight hours](https://www.cbc.ca/news/canada/british-columbia/b-c-s-sea-to-sky-highway-to-reopen-saturday-night-1.703817) up through the Interior, including the Duffy Lake Road.\n\nAbout 13,000 vehicles used the highway each day in 2025, and about 16,000 a day in summer, [the North Shore News reports](https://www.nsnews.com/highlights/winter-tire-enforcement-on-sea-to-sky-highway-leads-to-tickets-and-tows-13057097).\n\n## How long closures have lasted before\n\nIf the RCMP's Integrated Collision Analysis and Reconstruction Service is called out, the highway can be closed for [multiple hours](https://www.squamishchief.com/local-news/update-highway-99-closuresea-to-sky-highway-reopened-at-2-am-after-serious-crash-12511828). It is not yet known whether the RCMP collision team has been called tonight.\n\n[[bars closures]]\n- February 2025: a crash involving three vehicles north of Britannia Beach closed the road for [nearly six hours](https://www.cbc.ca/lite/story/1.7454910). Squamish RCMP asked witnesses to come forward afterward.\n- November 8, 2025: a crash between Brunswick Beach Road and Porteau Cove Road closed the highway both ways; [both lanes were clear by 3:30 p.m.](https://www.piquenewsmagazine.com/local-news/highway-99-closed-in-both-directions-north-of-lions-bay-after-vehicle-incident-11464656)\n- July 5, 2026: a crash near the Deeks Creek Bridge before 6 p.m. killed a motorcyclist, and the highway [reopened at 2 a.m.](https://www.squamishchief.com/local-news/update-highway-99-closuresea-to-sky-highway-reopened-at-2-am-after-serious-crash-12511828) During that closure, many locals opened their homes, driveways, yards and businesses to help stranded drivers.\n\n## Crashes on the corridor\n\nWe do not know whether anyone was hurt tonight; here is the longer record on this road. ICBC numbers reported by [Global News](https://globalnews.ca/news/11766800/sea-to-sky-highway-safer-crashes/) show 167 crashes between Vancouver and Whistler in 2024, about one every two days, and about half involved injuries or death. Twelve people died on the highway in 2023, up from four in 2022, according to the [Squamish Reporter](https://www.squamishreporter.com/2024/04/10/12-people-died-in-sea-to-sky-highway-crashes-in-2023/). Before the upgrade ahead of the 2010 Winter Olympics, [63 people died](https://www.cbc.ca/news/canada/british-columbia/sea-to-sky-highway-crashes-drop-66-1.1031379) on the highway between 1998 and 2007.\n\n[[bars deaths]]\nThe highway belongs to the province, through the Ministry of Transportation. Its upgrade before the 2010 Winter Olympics cost $775 million, though other reports put it at about $600 million, [Global News reports](https://globalnews.ca/news/11766800/sea-to-sky-highway-safer-crashes/). Transportation Minister Mike Farnworth told Global News that \"if the issue of medians is a way we can improve, we will most certainly take a look at that.\" We found no funded project or timeline for new centre barriers on this stretch.\n\nMore on the corridor is on our [transit and Highway 99 page](/issues/transit-and-highway-99/).",
+   "visual": {
+    "type": "big",
+    "big": "Both ways",
+    "small": "Highway 99 stopped north of Brunswick Beach, as of 6 p.m. Monday"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/vehicle-incident-stalls-traffic-on-highway-99-north-of-brunswick-beach-13077274"
+   ],
+   "review_scores": [
+    6.3,
+    7.2,
+    8,
+    7
+   ],
+   "researched": true,
+   "social": "As of 6 p.m. Monday, traffic on Highway 99 had not moved for about an hour near Brunswick Beach. Heading to Vancouver, or trying to get home to Squamish?\n\nA vehicle incident has stopped the highway in both directions. Cause and injuries not yet known. Two recent closures on this highway lasted nearly 6 hours and about 8 or more. What we know so far and where to check before you leave:",
+   "share": 4,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/highway-99-stopped-near-brunswick-beach.jpg",
+    "alt": "Sea to Sky Highway curving along the shore of Howe Sound with forested mountains across the water",
+    "caption": "The Sea to Sky Highway and Howe Sound near Porteau Road, south of Squamish.",
+    "credit": "Ruth Hartnup, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sea_to_Sky_Highway_and_Howe_Sound_at_Porteau_Road.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/highway-99-stopped-near-brunswick-beach-2.jpg",
+     "alt": "Two cars on a curving stretch of Highway 99 beside Howe Sound with snow-capped mountains in the distance",
+     "caption": "Highway 99 along Howe Sound on the Sea to Sky corridor.",
+     "credit": "D. Vincent Alongi, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Sea_to_Sky_May_2011.jpg"
+    },
+    {
+     "file": "/news/photos/highway-99-stopped-near-brunswick-beach-3.jpg",
+     "alt": "Overhead highway sign showing Highway 99 north to Squamish and Whistler near Horseshoe Bay",
+     "caption": "Highway 99 northbound signs near Horseshoe Bay, pointing toward Squamish.",
+     "credit": "SounderBruce, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Highway_1_and_99_approaching_Horseshoe_Bay,_BC.jpg"
+    }
+   ],
+   "og": "highway-99-stopped-near-brunswick-beach.png"
+  },
+  {
    "slug": "flood-warning-lifted-keep-sandbags",
    "s": "safety",
    "tier": "card",
