@@ -66,6 +66,124 @@
  ],
  "stories": [
   {
+   "slug": "brackendale-power-line-meeting-finch-drive",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-01",
+   "head": "Woodfibre power line route through Brackendale is set. Ask why Jan. 28",
+   "dek": "BC Hydro and Woodfibre LNG have ruled out the 2015 route many Brackendale residents wanted, and you can question them about it on January 28, 2027. The community meeting runs 5:30 to 8 p.m. at the Brackendale Art Gallery. FortisBC has also reopened Finch Drive after gas pipeline work.",
+   "gist": [
+    "BC Hydro and Woodfibre LNG plan a second overhead power line through Brackendale, which they say is needed to keep power to the gas export plant reliable.",
+    "About 40 Brackendale homeowners would be affected, and the companies have said no to the different route many people asked for.",
+    "You can ask the project team questions on January 28, 2027, from 5:30 to 8 p.m. at the Brackendale Art Gallery.",
+    "Finch Drive is open again after gas pipeline work, but crews come back in the middle of 2027 to finish fixing the road."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Meeting",
+     "v": "Thu., Jan. 28, 2027, Brackendale Art Gallery"
+    },
+    {
+     "level": "mid",
+     "k": "Homeowners affected",
+     "v": "About 40"
+    },
+    {
+     "level": "mid",
+     "k": "Petition",
+     "v": "Close to 500 signatures"
+    },
+    {
+     "level": "mid",
+     "k": "2015 option",
+     "v": "2 to 3 times the cost, 2+ years longer"
+    },
+    {
+     "level": "mid",
+     "k": "Plant's power need cut",
+     "v": "About 60 megawatts"
+    }
+   ],
+   "bars": {
+    "voltage": {
+     "title": "Line voltages in the plan, in kilovolts",
+     "rows": [
+      {
+       "label": "New line will run at",
+       "v": 138,
+       "say": "138 kilovolts",
+       "hl": true
+      },
+      {
+       "label": "New line built to handle",
+       "v": 230,
+       "say": "230 kilovolts"
+      },
+      {
+       "label": "Line the 2015 option tapped",
+       "v": 500,
+       "say": "500 kilovolts"
+      }
+     ],
+     "note": "Source: BC Hydro and Woodfibre LNG letter, as reported by The Squamish Chief"
+    }
+   },
+   "take": "Brackendale residents can question BC Hydro and Woodfibre LNG about the power line on Thursday, January 28, 2027, from 5:30 to 8 p.m. at the Brackendale Art Gallery.",
+   "body": "[[glance]]\n\n## The meeting is back on, at a new place\n\nThe community meeting on the Woodfibre LNG (liquefied natural gas) Interconnection Stage 2 Project is now set for January 28, 2027, at the Brackendale Art Gallery, [The Squamish Chief reports](https://www.squamishchief.com/local-news/update-new-community-meeting-date-set-for-woodfibre-lng-transmission-project-12781845). It was first planned for October 14 at the Executive Suites Hotel and Resort. BC Hydro is a Crown corporation, owned by the province, so it had to stay neutral during the provincial election and paused public engagement until a new government was sworn in.\n\nThe meeting explains a decision already made. People can talk to the project team, ask questions and discuss the decision, the reasons and next steps. The Squamish Chief reports the route would affect about 40 Brackendale homeowners.\n\n## What is still unknown\n\n- Any compensation or easement terms for affected homeowners\n- The dollar cost of the line, which is not public\n- Whether any other body still has to approve the line\n- The result of the Squamish Nation's [full review](https://energeticcity.ca/2026/01/23/project-to-power-lng-facility-begins-consultation-with-first-nation/), begun in January 2026\n- Whether the council elected October 17, 2026, has taken a position\n\n## How to take part\n\n- Date: Thursday, January 28, 2027\n- Time: doors open 5:30 p.m., event ends 8 p.m.\n- Place: Brackendale Art Gallery, 4150 Government Rd.\n- Light refreshments provided\n- You can also write to [Mayor Sean Easton](/council/sean-easton/) and council at council@squamish.ca, as [a residents' group urges](https://myseatosky.org/news/updates/woodfibre-lngs-high-voltage-transmission-line-through-brackendale/). See [how council works](/how-council-works/).\n\n## What the companies decided\n\nOn September 15, BC Hydro and Woodfibre LNG told Brackendale property owners, neighbours and local governments that the 2015 option will not go ahead. That option was to \"step down\" off the existing 500 kilovolt line near the Woodfibre site with a new substation, instead of building a new line through Brackendale.\n\n\"As a result, the project will continue to advance as announced in January 2026, with a new overhead transmission line within the existing BC Hydro right-of-way through Brackendale,\" wrote Jason Macnaughton of BC Hydro capital projects engagement.\n\nThe new line runs inside BC Hydro's existing right of way (the strip of land it already uses for power lines) from Cheekye Substation to the Woodfibre LNG site. It is [19 kilometres, with building expected in spring 2028](https://www.squamishchief.com/local-news/stage-2-of-woodfibre-lng-power-line-project-enters-consultation-phase-11736610), and needs no new provincial environmental review.\n\nThe companies' reasons:\n\n- Changes to the plant's design, including refrigeration compressors and marine systems, cut its expected power need by about 60 megawatts.\n- With that smaller need, BC Hydro says the 138 kilovolt system in the region can supply the plant, so the 500 kilovolt option is not needed.\n- But the plant still needs a second 138 kilovolt line, as an extra supply path to keep power reliable and avoid disruptions.\n- The new line will run at 138 kilovolts but be built to a 230 kilovolt standard, like the current line, to \"preserve system flexibility.\"\n- Any future rise in the plant's power need would need a new request to BC Hydro and a new study.\n- A 500 kilovolt substation would cost about two to three times more and add two years or more.\n\n[[bars voltage]]\nResidents have asked for the 2015 option, and an online petition for it has close to 500 signatures.\n\nThe plant says it is [on track to finish in late 2027](https://lngprime.com/americas/construction-progresses-on-woodfibre-lng-terminal/190997/), so by our reading the line would be built after the plant opens. [BC Hydro says](https://www.bchydro.com/energy-in-bc/projects/woodfibrelng/whats-being-done.html) Woodfibre LNG pays the full connection cost, not BC Hydro's ratepayers.\n\nDistrict of Squamish council had earlier asked company representatives to come to council to explain the new route.\n\n## Timeline\n\n- January 12, 2026: [Stage 2 engagement began](https://squamish.ca/projects-plans-and-initiatives/projects-in-our-community/woodfibre-liquefied-natural-gas-and-fortisbceagle-mountain-pipeline/woodfibre-lng-project/)\n- March 31, 2026: more than 100 people [questioned the companies](https://www.pentictonherald.ca/spare_news/article_7511c670-3fdd-5f56-b12a-ebba985905ea.html)\n- May 19, 2026: council motion; Mayor Armand Hurford [wrote to back the 2015 route](https://www.squamishchief.com/local-news/updated-squamish-council-seeks-answers-on-woodfibre-lng-power-line-shift-12316018)\n- September 15, 2026: 2015 option ruled out\n- January 28, 2027: community meeting\n- Spring 2028: line building expected\n\n## Finch Drive reopens\n\nFortisBC says gas pipeline work on Finch Drive is done, and the road is open between Highway 99 and Loggers Lane after closing January 12 this year. The work is part of [two kilometres of pipeline along Finch Drive and Industrial Way](https://squamish.ca/projects-plans-and-initiatives/projects-in-our-community/woodfibre-liquefied-natural-gas-and-fortisbceagle-mountain-pipeline/fortisbc-eagle-mountain-woodfibre-gas-pipeline-project/). Crews finished trenchless work (laying pipe underground without digging an open trench) and return in the middle of 2027 for final road repairs. More on our [Woodfibre LNG issue page](/issues/woodfibre-lng/).",
+   "visual": {
+    "type": "big",
+    "big": "Jan 28",
+    "small": "Brackendale power line meeting"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/update-new-community-meeting-date-set-for-woodfibre-lng-transmission-project-12781845"
+   ],
+   "review_scores": [
+    6.2,
+    6.7,
+    6.7,
+    7
+   ],
+   "researched": true,
+   "social": "About 40 Brackendale homeowners would be affected by a new power line for Woodfibre LNG. The 2015 route many of them wanted has now been ruled out.\n\nBC Hydro and Woodfibre LNG will take questions on Thursday, January 28, 5:30 to 8 p.m. at the Brackendale Art Gallery. What was decided, why, and what is still unknown:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "brackendale",
+    "business-park"
+   ],
+   "poll": {
+    "q": "What do you think of the chosen power line route through Brackendale?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Go ahead with the Brackendale line",
+      "means": "BC Hydro builds the new line in the existing right of way as planned."
+     },
+     {
+      "key": "b",
+      "label": "Use the 2015 option",
+      "means": "The plant would step down off the 500 kilovolt line, which the companies say costs more and takes longer."
+     },
+     {
+      "key": "c",
+      "label": "Study other routes first",
+      "means": "BC Hydro would look at options beyond the two discussed so far."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/brackendale-power-line-meeting-finch-drive.jpg",
+    "alt": "A bald eagle perched on a tangle of driftwood roots, eating a fish, with leafless and evergreen trees behind it.",
+    "caption": "A bald eagle feeds on a salmon carcass near Brackendale.",
+    "credit": "Thomas Quine, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Picking_the_bones_(11976669654).jpg"
+   },
+   "og": "brackendale-power-line-meeting-finch-drive.png"
+  },
+  {
    "slug": "gondola-summit-holiday-events",
    "s": "community",
    "tier": "card",
