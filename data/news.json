@@ -66,6 +66,176 @@
  ],
  "stories": [
   {
+   "slug": "holiday-recycling-tips",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-01",
+   "head": "Broken plastic decorations can't be recycled; lights, tins, wrappers can",
+   "dek": "Broken plastic decorations can't be recycled, but string lights can go to participating depots, and paper decorations, cookie tins and candy wrappers are recyclable.",
+   "gist": [
+    "Broken plastic decorations are not recyclable, because plastic products are not collected for recycling in B.C.",
+    "Plastic packaging is different: it is collected through Recycle BC.",
+    "String lights and electronics are accepted at participating depots, and paper decorations, cookie tins and candy wrappers are recyclable.",
+    "You can find a depot with the Recyclepedia at slrd.bc.ca/recycling."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Recyclable",
+     "v": "Paper decor, cookie tins, candy wrappers"
+    },
+    {
+     "level": "mid",
+     "k": "Accepted at participating depots",
+     "v": "String lights, electronics"
+    },
+    {
+     "level": "mid",
+     "k": "Not recyclable",
+     "v": "Broken plastic decorations"
+    },
+    {
+     "level": "mid",
+     "k": "Find a depot",
+     "v": "slrd.bc.ca/recycling"
+    }
+   ],
+   "take": "String lights and electronics are accepted at participating depots, which you can find with the Recyclepedia at slrd.bc.ca/recycling.",
+   "body": "[[glance]]\n\nBroken plastic decorations are not recyclable. String lights and electronics are accepted at participating depots. Paper decorations, cookie tins and candy wrappers are recyclable. Those are the holiday recycling tips in a notice released on December 1, 2026.\n\n## Where string lights and electronics go\n\nString lights and electronics are accepted at participating depots. To find one:\n\n- Go to the regional district's Recyclepedia at [slrd.bc.ca/recycling](https://slrd.bc.ca/recycling)\n- Look up a participating depot for your lights or electronics\n\n## What can't be recycled\n\nBroken plastic decorations are not recyclable. Plastic products are not collected for recycling in B.C. Plastic packaging is a different case, because it is managed by Recycle BC, the program that collects plastic packaging for recycling in the province.\n\nIn plain words: an ornament is a plastic product, so it is not collected. A plastic package is packaging, so it is collected through Recycle BC.\n\n## What can be recycled\n\nThese common holiday items are recyclable:\n\n- Paper decorations\n- Cookie tins\n- Candy wrappers\n\nThe notice does not say whether these items go in curbside recycling or to a depot. You can check where each item goes with the Recyclepedia at [slrd.bc.ca/recycling](https://slrd.bc.ca/recycling).\n\n## More information\n\nYou can [read the original notice](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/07a55aae9ffdfe4ef716b0f466dc737f/6cd9fbfbbbbeeabe00dc6e15657d2f75). For more local environment stories, see our [climate and environment](/issues/climate-and-environment/) page.",
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/07a55aae9ffdfe4ef716b0f466dc737f/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    6.2,
+    6.3,
+    6.7,
+    6.3
+   ],
+   "social": "Got broken plastic ornaments or a dead string of lights?\n\nBroken plastic decorations can't be recycled in B.C., but string lights and electronics are accepted at participating depots, and cookie tins, candy wrappers and paper decorations are recyclable. Find a depot at slrd.bc.ca/recycling",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/holiday-recycling-tips.jpg",
+    "alt": "Strands of white icicle-style string lights hanging from a building overhang at night",
+    "caption": "Strings of holiday lights, which can be taken to participating recycling depots.",
+    "credit": "Dietmar Rabich, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_K%C3%B6nigsplatz,_Weihnachtsbeleuchtung_--_2022_--_9527.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/holiday-recycling-tips-2.jpg",
+     "alt": "Close-up of a red ribbon bow tied on an evergreen branch with blurred golden lights behind",
+     "caption": "A holiday ribbon on an evergreen branch.",
+     "credit": "Dietmar Rabich, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_K%C3%B6nigsplatz,_Weihnachtsschmuck_--_2022_--_9531.jpg"
+    },
+    {
+     "file": "/news/photos/holiday-recycling-tips-3.jpg",
+     "alt": "Houses and trees wrapped in red and white Christmas string lights at night",
+     "caption": "Homes decorated with Christmas string lights.",
+     "credit": "Rhododendrites, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg"
+    }
+   ],
+   "og": "holiday-recycling-tips.png"
+  },
+  {
+   "slug": "highway-99-lane-lines-regional-board",
+   "s": "move",
+   "tier": "card",
+   "date": "2026-12-01",
+   "head": "Highway 99 lane lines in rain and at night go to regional district staff",
+   "dek": "No decision yet. The Squamish-Lillooet Regional District board received a letter asking it to push for more visible lane markings on Highway 99 in wet weather and at night. The board sent the letter to its staff.",
+   "gist": [
+    "A letter asked the regional district to push for lane lines on Highway 99 that are easier to see.",
+    "The concern covers the drive between Vancouver and Pemberton, which many Squamish people use.",
+    "Staff will look at the request, and no date is given for a report back.",
+    "The board will also think about asking for wider highway safety improvements across the region."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Road",
+     "v": "Highway 99, Vancouver to Pemberton"
+    },
+    {
+     "level": "mid",
+     "k": "Concern",
+     "v": "Lane lines in rain and at night"
+    },
+    {
+     "level": "mid",
+     "k": "Status",
+     "v": "With staff; no report date"
+    }
+   ],
+   "take": "The request is with regional district staff, and no date has been given for a report back to the board.",
+   "body": "[[glance]]\n\n## The request\n\nThe Squamish-Lillooet Regional District board looked at a letter about lane markings on Highway 99. The letter covers the stretch from Vancouver to Pemberton. It raises safety concerns about two kinds of driving:\n\n- in wet weather\n- at night\n\nThe letter asks the board for advocacy. That means pushing others to act, not repainting the road itself. The news release does not say who the board would ask.\n\n## Where it stands\n\nThe board received the letter and referred it to staff. The release also says the board will consider broader advocacy on highway safety and improvements throughout the regional district.\n\n## What is not known yet\n\nThe news release does not say:\n\n- who sent the letter\n- which parts of the highway worry the writer most\n- when staff will report back to the board\n\n## More on the highway\n\nThis request is before the regional district board, not Squamish council. Our [guide to how council works](/how-council-works/) has background on local government.\n\n- Stories on the highway and transit: [transit and Highway 99 issue page](/issues/transit-and-highway-99/)\n- Weather, Highway 99, river and air right now: [today page](/today/)\n- Source: [Squamish-Lillooet Regional District news release: Highway 99 road safety advocacy](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/20a44defac9f11e10bc6b0f466db99d4/6cd9fbfbbbbeeabe00dc6e15657d2f75)",
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/20a44defac9f11e10bc6b0f466db99d4/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    6,
+    5.8,
+    5.5,
+    6.8
+   ],
+   "social": "No decision yet, but a request for easier to see lane lines on Highway 99 is now with the Squamish-Lillooet Regional District.\n\nA letter raised safety concerns about the markings in wet weather and at night between Vancouver and Pemberton. The board sent it to staff, and there is no date for a report back. Where the request stands:",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "How easy is it for you to see Highway 99 lane lines on wet nights?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Often very hard to see",
+      "means": "You find the lane lines a regular problem in rain and darkness."
+     },
+     {
+      "key": "b",
+      "label": "Hard on some stretches",
+      "means": "You find the lines clear in places but poor in others."
+     },
+     {
+      "key": "c",
+      "label": "Usually easy to see",
+      "means": "You rarely have trouble seeing the lane lines."
+     },
+     {
+      "key": "d",
+      "label": "I don't drive it at night",
+      "means": "You don't drive Highway 99 on wet nights, so you can't judge the lines."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/highway-99-lane-lines-regional-board.jpg",
+    "alt": "Sea to Sky Highway curving past rock cuts and forest with snow-capped mountains behind, yellow and white lane lines visible",
+    "caption": "Highway 99, the Sea to Sky Highway, north of Squamish.",
+    "credit": "Vince Alongi from Delta, B.C., Canada, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Hwy_99_(5965627597).jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/highway-99-lane-lines-regional-board-2.jpg",
+     "alt": "Highway 99 winding along Howe Sound below a forested mountain, seen from the Porteau Road interchange",
+     "caption": "Highway 99 and Howe Sound at Porteau Road, south of Squamish.",
+     "credit": "Ruth Hartnup, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Sea_to_Sky_Highway_and_Howe_Sound_at_Porteau_Road.jpg"
+    },
+    {
+     "file": "/news/photos/highway-99-lane-lines-regional-board-3.jpg",
+     "alt": "Divided highway with painted lane lines running through a mountain valley near Squamish",
+     "caption": "Highway 99 near Squamish.",
+     "credit": "Gerdel, Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Hwy_99_Squamish_1.jpg"
+    }
+   ],
+   "og": "highway-99-lane-lines-regional-board.png"
+  },
+  {
    "slug": "squamish-sar-award-slhanay-cliff-rescue",
    "s": "community",
    "tier": "card",
