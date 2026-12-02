@@ -66,6 +66,117 @@
  ],
  "stories": [
   {
+   "slug": "survey-how-you-follow-squamish-council",
+   "s": "council",
+   "tier": "brief",
+   "date": "2026-12-02",
+   "head": "How do you keep up with Squamish council? A 3 minute survey wants to know",
+   "dek": "The Squamish Chamber of Commerce wants to know how you keep up with council. Its anonymous survey takes about 3 minutes. It is linked from the Chamber's website (squamishchamber.com).",
+   "gist": [
+    "The Squamish Chamber of Commerce has a short survey about how people follow local news and council.",
+    "It asks where you get updates, how informed you feel, and what makes it hard to keep up.",
+    "It needs no name, and answers are only reported as totals.",
+    "It is for people who live and work in Squamish, and it is linked from the Chamber's website."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Run by",
+     "v": "Squamish Chamber of Commerce"
+    },
+    {
+     "level": "mid",
+     "k": "Time needed",
+     "v": "About 3 minutes"
+    },
+    {
+     "level": "mid",
+     "k": "Your name",
+     "v": "Not needed"
+    },
+    {
+     "level": "mid",
+     "k": "Who can answer",
+     "v": "People who live and work in Squamish"
+    },
+    {
+     "level": "mid",
+     "k": "Closing date",
+     "v": "Not given"
+    }
+   ],
+   "take": "The Chamber has not said when the survey closes or how it will use the answers.",
+   "body": "[[glance]]\n\n## How to answer\n\nThe survey is linked from the [Squamish Chamber of Commerce website](https://www.squamishchamber.com/).\n\n- It is for people who live and work in Squamish.\n- You do not need to give your name.\n- Answers are only reported as totals, not one by one.\n\n## Other ways to follow council\n\nYour council is Mayor [Sean Easton](/council/sean-easton/) and councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/).\n\n- Coming meetings: a [special meeting on December 8](/meetings/2026-12-08-special/) and a [regular meeting on December 15](/meetings/2026-12-15-regular/), both in Council Chambers at Municipal Hall, 37955 Second Avenue.\n- Our [plain guide to council](/how-council-works/) explains how council works.\n- Our [scorecard](/scorecard/) checks every promise and campaign position against votes.\n- On [Have your say](/have-your-say/), residents vote on the questions before council does.\n\n## What the survey asks\n\nThe survey is about how people stay on top of local news and what Squamish council is doing. The questions cover:\n\n- Where you get your updates\n- How well informed you feel\n- What makes it hard to keep up\n\nThe Chamber has not said when the survey closes or how it will use the results.\n\nBecause people choose whether to answer, the results will only show the views of people who chose to answer, not all of Squamish.\n\n## Our poll\n\nWe ask a similar question at the bottom of this page.",
+   "visual": {
+    "type": "big",
+    "big": "3 min",
+    "small": "Time to finish the survey"
+   },
+   "src": [
+    "Squamish Chamber of Commerce",
+    "https://www.squamishchamber.com/"
+   ],
+   "review_scores": [
+    5.3,
+    6.8,
+    7.3,
+    6.3
+   ],
+   "social": "Do you know what Squamish council decided this week, or does it mostly pass you by?\n\nThe Squamish Chamber of Commerce is asking how people keep up with council and local news, how informed they feel and what makes it hard. It's anonymous and answers are only reported as totals. What it asks, and other ways to follow council:\nsquamishchamber.com",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "Where do you mostly learn what Squamish council is doing?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Straight from the District or meetings",
+      "means": "You follow council through its meetings, website or emails."
+     },
+     {
+      "key": "b",
+      "label": "Local news sites and papers",
+      "means": "You get council news through local reporters and outlets."
+     },
+     {
+      "key": "c",
+      "label": "Social media and word of mouth",
+      "means": "You hear about council through posts, friends and neighbours."
+     },
+     {
+      "key": "d",
+      "label": "I rarely hear what council is doing",
+      "means": "Council news mostly does not reach you."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/survey-how-you-follow-squamish-council.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/survey-how-you-follow-squamish-council-2.jpg",
+     "alt": "Stone marker reading Squamish Town Centre beside a road, with the granite face of the Stawamus Chief behind",
+     "caption": "The Squamish Town Centre marker, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    },
+    {
+     "file": "/news/photos/survey-how-you-follow-squamish-council-3.jpg",
+     "alt": "Downtown Squamish street lined with shops and parked cars, with a snow-capped mountain in the distance",
+     "caption": "Downtown Squamish, with snow-capped mountains in the distance.",
+     "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+    }
+   ],
+   "og": "survey-how-you-follow-squamish-council.png"
+  },
+  {
    "slug": "stoner-leads-howe-sound-biosphere",
    "s": "community",
    "tier": "card",
