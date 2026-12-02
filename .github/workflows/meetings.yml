@@ -56,7 +56,10 @@ jobs:
           git add data/meetings data/promises.json public/transcripts public/share
           if git diff --cached --quiet; then echo 'Nothing new'; exit 0; fi
           git commit -m "Meetings update $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase -q && git push
+          # The build step rewrites files we don't commit (api/_*.json), so stash them for the rebase. Separate lines so a
+          # failed pull or push fails the job; with && it failed silently and the Dec 2 minutes check was lost.
+          git pull --rebase --autostash -q
+          git push
           # Publish. Works once Vercel's GitHub app can see this repo; until then Jeff's Mac publishes (scripts/pipeline/mac/run.sh).
           curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}" || true
           gh workflow run indexnow.yml > /dev/null 2>&1 || true # tell Bing about the changed pages once live
