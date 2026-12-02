@@ -97,18 +97,31 @@
     "eric-andersen": "yes",
     "janice-desjardins": "yes",
     "sarah-ellis": "yes",
-    "luc-perreault": "unknown",
+    "luc-perreault": "yes",
     "laura-prosko": "yes",
     "shaun-veltkamp": "yes"
    },
-   "votes_confidence": "likely",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Housing",
    "related_q": [],
    "positions": [],
    "timestamp": "00:14:59",
    "video_url": "https://www.youtube.com/watch?v=yh0Zx629FBw&t=899s",
-   "votes_source": "video"
+   "votes_source": "minutes",
+   "corrected_from": {
+    "result": "passed",
+    "votes": {
+     "sean-easton": "yes",
+     "eric-andersen": "yes",
+     "janice-desjardins": "yes",
+     "sarah-ellis": "yes",
+     "luc-perreault": "unknown",
+     "laura-prosko": "yes",
+     "shaun-veltkamp": "yes"
+    }
+   },
+   "corrected_on": "2026-12-02"
   },
   {
    "title": "Meeting closed to the public for annual report discussion",
@@ -125,18 +138,31 @@
     "eric-andersen": "yes",
     "janice-desjardins": "yes",
     "sarah-ellis": "yes",
-    "luc-perreault": "unknown",
+    "luc-perreault": "yes",
     "laura-prosko": "yes",
     "shaun-veltkamp": "yes"
    },
-   "votes_confidence": "likely",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Governance",
    "related_q": [],
    "positions": [],
    "timestamp": "00:51:24",
    "video_url": "https://www.youtube.com/watch?v=yh0Zx629FBw&t=3084s",
-   "votes_source": "video"
+   "votes_source": "minutes",
+   "corrected_from": {
+    "result": "passed",
+    "votes": {
+     "sean-easton": "yes",
+     "eric-andersen": "yes",
+     "janice-desjardins": "yes",
+     "sarah-ellis": "yes",
+     "luc-perreault": "unknown",
+     "laura-prosko": "yes",
+     "shaun-veltkamp": "yes"
+    }
+   },
+   "corrected_on": "2026-12-02"
   }
  ],
  "video_url": "https://www.youtube.com/watch?v=yh0Zx629FBw",
@@ -146,5 +172,9 @@
   "model": "claude-opus-5-5",
   "from": "meeting audio and the agenda"
  },
- "promise_updates": []
+ "promise_updates": [],
+ "votes_source": "minutes",
+ "minutes_url": "https://squamish.civicweb.net/FileStorage/F16810A4F99F45AEBBDD99A0B8967EB1-1124%20COW%20Minutes%202026.pdf",
+ "minutes_checked": "2026-12-02T21:56:21.462Z",
+ "minutes_corrections": 2
 }
