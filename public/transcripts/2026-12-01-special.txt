@@ -1,0 +1,837 @@
+Transcript of the Special Business Meeting - 01 Dec 2026 AMENDED, District of Squamish, 2026-12-01.
+Made automatically from the meeting audio (transcribed by Whisper). It will contain mistakes; the official video and minutes are the record.
+
+[00:08:08] Are we good online, Russell?
+[00:08:10] Welcome back, everyone. We're here to resume the special business meeting for December 1st.
+[00:08:17] Please be advised that this council meeting is being live streamed, recorded, and will be available to the public to view on the District of Squamish website following the meeting.
+[00:08:27] If you have concerns, please notify the corporate officer present at the meeting.
+[00:08:31] And that takes us to staff reports, tying it all together. So I would like to hand it over to Mr. Turner.
+[00:08:41] Thank you. Through the chair, good afternoon, members of the community that are watching, council and of course staff that are in the room to support today.
+[00:09:12] Today, sorry, I'm mixing up my agenda items already. This is our tying it all together budget.
+[00:09:22] And what I wanted to introduce is today, this portion of today's meetings covers the actual content of the 2027-2036 draft financial plan that staff have been working on since March of this year.
+[00:09:38] And previous council have been through a number of different workshops to get us to this point. So tying it all together is our colloquial term for everything that has occurred in the workshops culminates in this presentation.
+[00:09:54] There are a few outstanding decisions for council to make.
+[00:09:58] We are obviously aware that there is a notice of motion or motions being considered this evening around council's decision with what to do with the budget.
+[00:10:09] Our ask is that that conversation occur this evening when that agenda item is on the agenda.
+[00:10:15] And this portion is all about the financial plan as it stands in draft form.
+[00:10:22] Regardless of the decision this evening, it's important that in advance of knowing what that looks like that the processes continue concurrently.
+[00:10:32] So we need to move the financial plan forward at the same time that council is considering their motion this evening.
+[00:10:39] So we are decoupling the two items on purpose. And if you could just focus, please, not just could, if council could please focus on the draft financial plan for the purpose of this conversation and then deal with the motions this evening around zero and the notice of motion.
+[00:10:58] Thank you.
+[00:10:59] Thank you, Ms. Glenday. Good afternoon, Mayor and Council. My name is Heather Boxford and I am the CFO and General Manager of Financial IT and Procurement Services.
+[00:11:09] I'm joined here today with Laura Turner, Director of Financial Planning and Reporting for the final phase of the workshop series.
+[00:11:17] As Ms. Glenday just mentioned, we have a big workshop today. Typically the Title Together Workshop, as its name implies, is the Wrap Up Workshop for the draft budget prior to public engagement evening event.
+[00:11:30] And we move into the final deliberations and through readings and adoption of the financial plan.
+[00:11:35] This workshop provides a summary of all of the workshops to date and addressing some final outstanding motions like previous council directed throughout the various workshops and the many weeks leading up to today.
+[00:11:47] As well, incorporated into the presentation is some just-in-time learning on the financial plan process and timeline.
+[00:11:55] The draft financial plan will be presented in three parts consistent with the budget workshops.
+[00:12:00] So, part one will focus on the utility funds, operating budget and special operating projects.
+[00:12:05] It's important to note that the 2027 utility fees are scheduled for three readings next Tuesday, December 8th with adoption on December 15th to ensure the rates are implemented starting January 2027.
+[00:12:18] And that is a requirement. Part two will focus on the general fund operating budget and SOP, so special operating projects.
+[00:12:25] And then part three, we will focus on the capital plan.
+[00:12:29] And lastly, staff will provide an update on next steps and Christina Moore, Director of Communications, will join us for discussion on the public engagement event.
+[00:12:39] We've built some breaks into the presentation for council to ask questions between each part. Joining us today in chambers are a number of the budget managers who are subject matter experts and are here to support council through some of the outstanding motions.
+[00:12:54] However, we imagine that council may have questions on projects or initiatives beyond financial questions that Ms. Turner and I consist with.
+[00:13:01] So, we will, what we'll do is Ms. Venge will compile those questions and then we will then pause at the end of the presentation today and have the budget managers associated with those questions come back and join us in council chambers.
+[00:13:14] It should be noted that there are a number of motions that staff gave direct that gave staff direction to bring back more information on various initiatives.
+[00:13:22] Please note that this does not indicate that these initiatives are of any less priority than others that have been endorsed to date. Rather, the previous council had requested further information to assist with the deliberations.
+[00:13:35] The requested information has been included in the report package and staff are here to assist council with any discussion and questions you have.
+[00:13:45] Shown here is the year's timeline, is this year's timeline rather for the 27 to 2036 financial plan.
+[00:13:52] Each year we work towards the adoption of the budget in December to enable staff to begin work on projects and programs right away in January of the following year.
+[00:14:01] Council budget workshop started in September, September 8th with a budget kickoff meeting.
+[00:14:07] September 22nd, staff presented the utility financial plan operating budgets and special operating projects, including utility rates increase increases proposed for 2027.
+[00:14:17] September 29th, staff presented the general fund operating budget and special operating projects, including the proposed increase to the 2027 tax revenue requirements.
+[00:14:28] October 6th, the capital committee presented the district's capital plan and funding sources.
+[00:14:33] Today, December 1st is the time it all together workshop. As noted, this is the final phase of the council workshops with the presentation of the draft 2027 to 2036 financial plan package, including any changes requested of council through each of the budget workshops.
+[00:14:50] Any outstanding items will also be addressed at this workshop.
+[00:14:55] The draft budget, if endorsed today, will move to the next stage of the financial planning process, which includes the public engagement event and 3 readings and adoption of the financial plan bylaw.
+[00:15:05] So the district relies on several planning documents that work together to guide decision making the strategic plan, the various master plans and financial plan.
+[00:15:15] The strategic plan identifies council's highest priorities and outcomes.
+[00:15:20] And outcomes the district aimed to achieve during the council's four year term.
+[00:15:25] It provides direction to staff and helps ensure that organizational efforts remain focused on council's priorities and needs of the community together with the delivery of ongoing municipal services.
+[00:15:34] The strategic plan helps shape the district's annual work plans and operational activities.
+[00:15:39] Master plans provide a long term perspective and range in length, depending on topic.
+[00:15:44] These assess current infrastructure, future growth, service demands and community needs, often looking 10, 20 or more years into the future.
+[00:15:53] Master plans serve as a road map that identify the investments, upgrades and improvements needed to maintain reliable services, manage risks and support community, the community over time.
+[00:16:03] The financial plan is council's funding plan, which is currently 10 years in length and includes 1 year budget and 9 years of forecast.
+[00:16:11] It identifies how the district will pay for ongoing municipal services and priorities established through the strategic plan.
+[00:16:17] Financial planning is the process of balancing community needs, council priorities, available funding and organizational capacity.
+[00:16:23] As best practice initiatives, including the financial plan should be informed by council strategic plan, previously approved master plans and the operational planning.
+[00:16:32] It's important to recognize that while master plans establish a long term road map, not every recommendation can be implemented immediately.
+[00:16:40] Funding limitations, capacity, grant opportunities and competing priorities often require projects to be phased over time.
+[00:16:47] When prioritizing projects and services for inclusion in the financial plan, the district places emphasis on addressing legislative requirements, life safety considerations, asset condition and service reliability in areas of significant financial or operational risk.
+[00:17:04] This graphic illustrates how strategic plan intersects with the financial planning cycle over council's 4 year term.
+[00:17:10] 1 revolution represents a year. The blue green layer represents the strategic plan and the purple layer presents a financial plan.
+[00:17:17] Council will develop the strategic plan during the 1st quarter and council's 1st year in office.
+[00:17:22] Work on the financial plan will begin shortly thereafter, allowing the strategic plan priorities to inform the next financial plan cycle.
+[00:17:30] This intersection is illustrated by the blue ribbon and flows into the cycle diagram.
+[00:17:35] Staff will then provide council and the community with strategic plan updates each year thereafter in March and September and council will do an annual check in workshop to review the strategic plan annually in January.
+[00:17:48] Over to the purple layer, which is the financial planning calendar, you will see that the municipal financial planning begins in March where individual departments prepare their draft budgets through to the end of May.
+[00:17:58] May through July consists of funding analysis, priority alignment, policy alignment, regulatory alignment, contract review and challenging underlying assumptions resulting in several iterations while tradeoffs are made, budgets are reduced, projects are removed, delayed or rescoped and funding is applied.
+[00:18:16] Once the financial plan is authorized by the CAO in August, the financial planning team will then prepare all reports, tools and packages for council financial planning workshops beginning in September.
+[00:18:27] Council has several workshops throughout the fall where council will deliberate the draft budget and provide staff with direction with the ultimate financial plan approval goal of adoption in December.
+[00:18:38] The district financial plan is broad, large, complex and sophisticated with over 40 departments, 275 sub projects, 230 capital projects, 415 GL accounts and 6000 budget input lines.
+[00:18:52] The 10 year operating budget is approximately $1 billion and the 10 year capital plan is approximately $359 million.
+[00:19:00] The financial planning process therefore takes approximately 9 months from preparation to adoption.
+[00:19:06] The yellow call out on the diagram illustrates when staff will provide quarterly financial and key project status updates to council and when the tax rate bylaw is adopted in May.
+[00:19:15] The financial year end audit runs January to March with the audit financial statements presented to council in May.
+[00:19:24] There are several ways for residents and businesses to learn and participate in the 27 to 36 financial plan process.
+[00:19:29] Let's talk Squamish services, the district's public engagement platform and will be the home for all materials that and community input opportunities relating to 27 to 2036 financial plans.
+[00:19:40] Links to interactive tools such as budget book.
+[00:19:43] As well as all reports being shared with council will be posted there.
+[00:19:48] Members of the public can learn about the budget, review background materials and read summaries of community feedback and find opportunities to participate in the budget process.
+[00:19:58] The newly implemented budget book provides the public with a detailed and transparent overview of the district's financial plan, including financial summaries policies, operating budgets, capital plans, reserve and debt information, major projects, unfunded projects and service level changes in plan over the financial plan period.
+[00:20:16] The completed 2026 budget book is posted on Let's Talk and 2027 budget book will be continued to be updated throughout the financial planning process.
+[00:20:25] As well, each year the district hosts a financial plan public engagement evening, which provides members of the public with an opportunity to learn about the post the proposed financial plans, speaking directly with council and staff, ask questions and share feedback on community priorities.
+[00:20:40] The session is intended to support transparency, increase understanding of the budget process and ensure community input is considered as council deliberates a financial plan.
+[00:20:48] As noted, Ms. Moore will speak to the public engagement evening later on in the presentation.
+[00:20:55] So together these resources support a transparent budget process and help ensure residents have meaningful opportunities to understand and contribute to the district's long term financial planning.
+[00:21:05] The district guides the district conducts its financial planning process as outlined in the long term financial plan guiding principles and financial plan policy with 4 principle categories that were developed to guide management and council in the financial planning process.
+[00:21:19] Stable and sufficient a priority to keep taxation and utility rates stable. They do not fluctuate greatly from year to year and balance with the increasing service requirements, reserve planning and infrastructure and facility investment.
+[00:21:31] Revenues are sufficient to support long term goals for the community.
+[00:21:35] Sustainable and equitable investment is sufficient to sustain the desired service levels indefinitely.
+[00:21:41] Everyone pays for an equitable amount of the services they receive and the cost recovery model model is equitable.
+[00:21:48] Perdint and flexible financial decisions aim to minimize risk and ensure future flexibility to adapt to opportunities or changing circumstances.
+[00:21:58] And then efficient and measurable services are provided in an efficient manner successes are made are measured using indicators and benchmarks.
+[00:22:07] Here it shown here is the structure of the district's financial plan, which includes 4 separate funds, the general fund and the 3 utility funds.
+[00:22:15] The general fund includes all revenues expenses and capital for a broad range of municipal services provided to the community broken down into 6 segments.
+[00:22:24] So the general fund, general government is the segment, the first segment, sorry, is finance, H.R.I.T. and communications corporate administration.
+[00:22:34] Protective services, including police, fire, emergency management, by-law services, transportation, transit, engineering and public works.
+[00:22:41] Community and economic development, which includes community planning and environmental management, parks and recreation and culture, including library services and the health and social housing, which includes the cemetery operations.
+[00:22:54] The general fund is primarily funded through property tax as well as revenues from grants, user fees, permits, licenses, and development related revenues and reserves or provisions.
+[00:23:06] In addition to the general fund, the district operates 3 utility funds, the water fund, the wastewater fund and the solid waste fund.
+[00:23:15] The utility funds operate on a cost recovery basis, which means each utility must be financially self-sustaining with user fees generating sufficient revenue to fund operating costs, debt servicing requirements and annual reserve contributions need to support infrastructure, renewal and replacement.
+[00:23:31] Each of the 4 funds just mentioned have 3 main financial plan components, an operating budget, special operating projects and a capital budget.
+[00:23:41] So starting with part 1 of the workshop today, we'll focus on the utility funds operating budget and special operating projects and includes all items endorsed at the September 22nd budget workshop.
+[00:23:59] There are a number of key elements of the utility fund financial plan to highlight. The district currently operates 3 separate utility funds, water, wastewater and solid waste, which are reported separately in the financial plan.
+[00:24:11] These utility funds operate on a cost recovery basis where the revenues generated by the utility must be sufficient to cover operating expenses of that fund.
+[00:24:21] Revenues are generated mainly through user fees, which are calculated based on projected increase in customer volume and rate increases.
+[00:24:28] Shared costs are allocated to the utilities from the general fund for support department operating budgets, such as finance, I.T., HR and communications.
+[00:24:37] Budgets for these departments are distributed across all 3 utilities on a prorated basis.
+[00:24:44] As well, each utility has its own reserve contributions into the reserve include revenues from the utility fund under the asset management reserve funding strategy, annual operating surplus and interest earnings.
+[00:24:55] Reserves are the primary funding source for the utility funds capital plan and when reserves are insufficient, borrowing is used.
+[00:25:02] Therefore, reserve building is a critical function to support utility infrastructure.
+[00:25:08] In September, 2023 council endorsed the asset management reserve funding strategy.
+[00:25:13] Which provides a target reserve contribution strategy that works towards sufficient and sustainable reserves for long term capital program.
+[00:25:20] The recommendation is to increase utility rates for reserve contributions by 1.8% for water.
+[00:25:26] 3.4% for wastewater and 0.2% for solid waste.
+[00:25:34] So, starting with the water utility, the water utility fund provides for all revenues, expenses and capital related to the operation of the district's water system.
+[00:25:43] The operating budget is funded primarily by user fees, which totals 7Million for 2027 and is an increase of 302,000 over 2026.
+[00:25:52] Increased revenue is required to fund pre committed cost increases, service level changes, support department costs and reserve contributions.
+[00:26:00] Pre committed cost increases total 177,000 and includes salary and benefit contract increases.
+[00:26:07] Escalating cost of supplies for water meters, hydrants and pressure reducing valves and other spell increases for licensing hydro fuel rentals and insurance.
+[00:26:17] These increases are offset by a reallocation of the SCADA equipment maintenance costs over to the wastewater fund.
+[00:26:23] Service level changes total 10,000 for water site, uninterruptible power supply.
+[00:26:29] The allocation for of general fund support department budgets to water increased 96,000.
+[00:26:36] And the net transfer to reserves totals 19,000, which includes an increase of 119,000 per the asset management reserve funding strategy.
+[00:26:45] Offset by a decrease in other transfers of 100,000.
+[00:26:52] As a result, a 1.8% water rate increase for 2027 is included in the financial plan consistent with 2026.
+[00:27:01] And aligned with the asset management reserve funding strategy.
+[00:27:04] This 1.8% increase will add approximately 118,000 to the current water capital reserve contribution.
+[00:27:11] For a total of 2.5Million in 2027.
+[00:27:14] No additional rate increases required as revenue generated from the projected increase in customer volume is sufficient to generate the additional revenue required.
+[00:27:27] Through the chair, will there be an impact, a budgeting impact when we start charging customers for water usage?
+[00:27:37] Will that help the district in some capacity?
+[00:27:41] Thank you.
+[00:27:42] Yeah, maybe I suggest council that we move through each section and then leave the questions to the end of the section. Does that work well?
+[00:27:49] Yeah, so hold that.
+[00:27:56] Moving on to the wastewater utility. So the wastewater utility includes all revenues and expenses related to the operations of the district's wastewater collection system and the wastewater treatment plan.
+[00:28:08] The operating budget is funded primarily by user fee revenues, which total 10.4Million for 2027 and is an increase of 1.1Million over 2026.
+[00:28:18] Increased revenues are required to cover pre committed costs, service level changes, allocation of support department budgets from the general fund and contributions to reserve.
+[00:28:27] Pre committed changes total 377,000 and consist of salary and benefit contract increases.
+[00:28:33] Increased cost of contracted services for biosolid disposal and sanny flushing.
+[00:28:38] Increased cost of supplies for lift stations, septic receiving stations and the allocation of the SKITA equipment maintenance from water.
+[00:28:47] And other increases across various accounts, which include increases for hydro licensing and permitting.
+[00:28:53] Service level changes total 49,000.
+[00:28:56] Which includes 20,000 for wastewater, uninterruptible power supply and the 29,000 operating budget for the IR24 lift station.
+[00:29:05] The allocation of general fund support department budgets to utilities increased 145,000.
+[00:29:11] And the net change in reserve transfers is an increase of 537,000.
+[00:29:20] As a result, an 8.8% wastewater rate increase for 2027 is included in the financial plan, compared to a 7.2% increase in 2026.
+[00:29:30] This increase includes a 3.4% increase to fund the asset management reserve funding strategy contributions.
+[00:29:36] Which will add approximately 318,000 to the reserve contribution for a total of 3.3Million in 2027.
+[00:29:43] And a 5.4% increase to support higher operating costs with additional revenue generated through increased customer volume.
+[00:29:57] The solid waste utility includes 2 primary operations, curbside collection services and the squamish landfill.
+[00:30:04] And each operation is intended to generate sufficient revenue to cover its share of operating costs.
+[00:30:09] For 2027 solid waste rates are facing significant pressure due to 3 major factors.
+[00:30:15] First, the district is experiencing reduced landfill revenues as waste disposal patterns have changed.
+[00:30:21] Customers are diverting waste to the lower mainland where fees are lower.
+[00:30:25] And private waste haulers are increasingly servicing commercial and multifamily properties and disposing of waste outside of squamish.
+[00:30:32] Second, future debt servicing costs of the landfill expansion.
+[00:30:35] The 2027 to 36 financial plan assumes the landfill expansion will be funded through borrowing with debt servicing costs of approximately 2.4Million starting in 2031.
+[00:30:46] Previous financial plans included annual rate increases to gradually build revenues ahead of these borrowing costs to achieve 2 things.
+[00:30:54] 1, ensure sufficient revenues meet future debt servicing requirements.
+[00:30:58] And 2, generate annual operating surpluses that could be transferred to reserves and used to reduce the total amount of borrowing required.
+[00:31:06] Unfortunately, due to the decreasing tipping fee revenues transfers of operating surpluses to reserve are now lower than anticipated and no longer sufficient to offset future borrowing requirements.
+[00:31:17] And the last pressure is the landfill post closure obligation.
+[00:31:21] In 2025, an updated asset retirement obligation identified approximately 1.5Million in additional future closure costs.
+[00:31:29] This unplanned expenditure was funded from the solid waste reserve, reducing the balance to zero and impacting the ability to fund future capital investments.
+[00:31:37] Reduced borrowing requirements and offset future debt servicing costs. These 3 pressures contribute to the current and future rate increases of this utility.
+[00:31:51] The solid waste operating budget is funded through a combination of revenue sources with curbside collection fees and landfill tipping fees generating approximately 6.6Million in 2027.
+[00:32:03] Operating expenditures are increasing by approximately 363,000.
+[00:32:07] Primarily due to pre committed costs of 336,000 for labor and benefit contract increases.
+[00:32:13] Higher costs under the GFL curbside collection contract, including organics, transportation and processing.
+[00:32:19] And increased landfill operating contracts, including scale operations and higher waste diversion costs.
+[00:32:25] In addition, allocations from the general fund support department to the solid waste utility are increasing by 27,000.
+[00:32:32] As a result, an 8.3% rate increase for 2027 is included in the financial plan.
+[00:32:44] Applied across all sizes, the recommended increase consists of 2 components 1st, a 3.3% increase to support utility operations.
+[00:32:54] Including 0.2% for reserve contributions under the asset management reserve funding strategy.
+[00:32:59] And 3.1% to fund increasing operating costs, including the impact of reduced landfill tipping fee revenues.
+[00:33:05] And 2nd, a 5% increase to prepare for future landfill expansion debt servicing costs.
+[00:33:12] As a reminder at the utilities budget workshop on September 22nd, staff provided council with 2 options for curbside collection rate increases.
+[00:33:20] 1, consistent with the district's guiding principles, staff recommended gradual increases for landfill debt starting at 7% in 2027.
+[00:33:29] And continuing to increase annually until 2032.
+[00:33:32] This approach provides stable and predictable user fee increases.
+[00:33:36] While building the revenue necessary to meet future landfill expansion debt obligations.
+[00:33:41] And the 2nd option included rate increases for operations only of 3.3%.
+[00:33:47] And no additional increase to build funding for future debt servicing costs of the landfill expansion.
+[00:33:52] Council directed staff to increase rates by 8.3%.
+[00:33:56] Which included the 3.3% for increased operating expenses and an additional 5% annually to build funding for future debt servicing.
+[00:34:03] As a result, curbside collection fees will see an increase of approximately 20%
+[00:34:08] In 2031, special operating projects are 1 time or non recurring projects that have a single year or multi year timeline have a defined start and end date and are outside the district's regular service operations.
+[00:34:27] Summarized here are the utilities special operating projects included in the financial plan, which total 1.8Million over the 10 years.
+[00:34:34] With 480,000 in 2027, mainly funded by reserves and development cost charges.
+[00:34:40] Notable projects in 2027 include the residual waste management, long term planning plateau, Thunderbird reservoir condition assessments and water supply trunk main assessment inspection.
+[00:34:50] Each of these projects have been deemed as critical for 2027.
+[00:34:54] Which is defined as resources or projects that have been committed via contract of a legal life safety or financial risk is necessary to complete an approved project or is critical to maintain current service levels.
+[00:35:10] And I'll pause here.
+[00:35:16] Well done.
+[00:35:21] Councillors, do we have questions, comments?
+[00:35:29] Thanks for the presentation.
+[00:35:31] Noting the in the report and in the comments that there's been a reduction in landfill tipping fee revenue because of diversion to outside squamish.
+[00:35:40] Has there been any discussion about reducing tipping fees?
+[00:35:45] If that would reduce diversion.
+[00:35:57] Thank you for the question.
+[00:35:58] I think it's probably best that we get the subject matter expert for this particular one that manages the tipping fees, which is Mrs. Mrs. Mrs. Mrs. Miss white.
+[00:36:07] And we'll just log that in and have her come back.
+[00:36:43] I just had a bit of.
+[00:36:44] You know, maybe a bit of a accounting question on page 7 of the report.
+[00:36:50] There's reference of like general fund support department allegations allocations and related to increase cost allocations from support departments.
+[00:37:01] I was hoping you could just help unwrap that. It was just referenced a few times throughout the report.
+[00:37:05] Sure.
+[00:37:08] Sure.
+[00:37:08] Through the chair.
+[00:37:08] So each year we do an analysis of the sort of pro-ration of the budget for each of the utilities as compared to the general fund.
+[00:37:17] And then we allocate an amount from the general fund to each of those utilities to cover support departments, like HR finance communications, just so that each of those departments that are utilizing that work, they are accounted for some of that budget and they're budgeted as well.
+[00:37:52] Let's keep going.
+[00:37:55] Okay, moving along to part 2. So part 2 of today's workshop presents the 2027 to 36 general fund operating budget, along with the 2027 tax revenue requirement, including all items endorsed at the budget workshop on September 29th.
+[00:38:10] As well, staff will address motions passed during the budget workshop, which have items pending council endorsement.
+[00:38:19] The district's general fund operating budget supports a wide range of services and activities delivered to the community.
+[00:38:24] These annual expenditures include employee salaries and benefits, facility and infrastructure maintenance, contracted services, supplies, utilities, debt servicing and contributions to reserve funds.
+[00:38:35] For 2027 general fund operating budget totals approximately 68 million and is funded through a variety of sources, including property tax, permits, licenses, fees and charges and government grants.
+[00:38:46] After all the revenue sources are applied, property taxation serves as the primary funding source for general fund operating costs.
+[00:38:53] As a result, municipal budget discussions typically focus on the changes to the tax revenue requirement.
+[00:39:02] The 2027 tax revenue requirement for operating expenditures and reserve contributions is 61 million, which is an increase of 11.6% over 2026 and equates to approximately 382 dollars per average residential taxpayer.
+[00:39:18] As shown here, the starting point for determining the 2027 tax revenue requirement is the 2026 tax revenue of 61.9 million.
+[00:39:27] And then consistent with the district's tax policy for 2026, the district set aside an amount equivalent to the general tax revenue received from single large business into reserve.
+[00:39:37] This approach reduces the district's reliance on a single revenue source to fund ongoing operations.
+[00:39:42] The tax revenue requirement is an increase to fund operating expenditures and contributions to reserve, which for 2027 consists of a 6.6% increase for pre committed changes.
+[00:39:53] A 2% increase for service level changes, a 0.6% increase for tax funded special operating projects and a 2.4% increase for contributions to reserve.
+[00:40:06] So, starting with pre committed changes, pre committed changes are considered non discretionary and are included in the base operating budget each year.
+[00:40:15] These costs are generally driven by contractual obligations, legislative requirements, regulatory changes, or prior council commitments.
+[00:40:24] Shown here is a breakdown of the pre committed costs that make up the 6.6% increase in revenue required for 2027, which total 3.6 million.
+[00:40:33] This includes increase for salary and benefits of 2.2%, which are costs resulting from collective agreement settlements, employee contracts and changes in benefit provider rates.
+[00:40:43] Increase for police services of 1.1% or 594,000, which are costs associated with the district's contract with the RCMP.
+[00:40:52] An increase for transit of 0.5% or 264,000.
+[00:40:56] Primarily due to increase base operating costs associated with transit service expansions approved in prior years.
+[00:41:03] Increase for chief edge of the barrier of 0.5% or 278,000. This reflects the tax funded annual contributions required to the operating maintenance and capital reserve and the post event restoration reserve.
+[00:41:17] Increase for debt servicing of 1.8% or 970,000.
+[00:41:21] Which includes increased principal and interest payments associated with borrowing for major capital projects, which for 2027 is primarily the new public works facility.
+[00:41:30] And lastly, increase for other costs of 0.6% or 322,000.
+[00:41:35] And this includes the impact of service level changes approved in previous financial plans.
+[00:41:40] Increased costs of facility maintenance contracts and technology contracts.
+[00:41:44] And other inflationary or contractual increases across various accounts, including rentals, utilities, insurance, licenses and permits.
+[00:41:56] Service level changes represent changes to the base budget to maintain enhance or take advantage of service opportunities.
+[00:42:03] Do we want to pause at the dental operating? Any questions?
+[00:42:09] Dallas, please. Can I ask, is there any carry over from 2026 into the general operating.
+[00:42:21] Like revenue? No, we don't carry forward budgets from the operating side over. One of the things that does sort of translate in there in the other category that I mentioned was prior year service level changes.
+[00:42:41] Have an impact on this year, so if we added half position last year and then the full position is actually in this year's budget, then you'll see that full 1. So that's sort of the carry carry over. I think.
+[00:42:53] Just 1 other point of clarification in the operating budget, the special operating projects do carry over, but the actual operating budget itself does not.
+[00:43:02] Did you have a question? Miss Oxford. Yeah, I guess, similar to that.
+[00:43:17] Is it common ever to come in under budget? Yeah, so it is possible to come in under budget and in that case surplus will be transferred into a reserve and then in the future could be used for emergencies are in a year where there's an opposite.
+[00:43:50] I just had a question about you mentioned the public works yard or the public works facility and the debt servicing on that being the primary difference increase over last year. How much debt do we have on that?
+[00:44:11] Thank you for the question to the chair. $20M was issued on the public works for debt.
+[00:44:18] And what Miss Turner is referring to is the debt servicing, which is the principle and interest payments when they come to you. That typically doesn't have to happen until either a major phase of a project is constructed or the end of the project.
+[00:44:32] Construction funding can be be funded construction funding over with short term.
+[00:44:38] I'm funding in lieu, or if there is in smaller projects cash flow management through the working capital.
+[00:44:47] And this might be nitty gritty. How much was there originally approved budget for the public works facility?
+[00:45:00] For the debt, it was always $20M from the debt portion of the public works facility.
+[00:45:09] I didn't, well, I guess I think my question was related more to the initially approved project budget.
+[00:45:17] I would have to go back for the exact numbers. It was over a number of years. It came in as a very preliminary cost estimate initially.
+[00:45:31] And then as it went through phases and changed circumstances, it did have budget amendments along the way or cost estimate increases. I should say, I don't have those numbers in front of me. We can certainly bring that back. It was public knowledge. It's also on the on the web page.
+[00:45:47] It's my understanding that it increased considerably due to scope change and a number of other factors.
+[00:45:53] And I guess want to make note that those changes have translated into, I guess, a significant impact on tax rate payers.
+[00:46:05] Councillor.
+[00:46:07] Through the chair, looking ahead, I appreciate in the report, there's
+[00:46:13] projections looking forward. So, 2027, 2028 and beyond and noted that there's an increase, a further increase in debt service in our contract within the the changes beyond 2027. I wonder if you could speak to where those projections are coming from.
+[00:46:33] Just for some clarity on the question through the RCMP. Is that what you said? Yeah, that would be our police services for 2028.
+[00:46:44] I'll see the chair. So there is an increase to police services.
+[00:46:58] Mostly due to utilizing the protective services provision in prior years to smooth in some of the costs. And so in 2028, as the using the provision to smooth it in is reduced the increase occurs there.
+[00:47:12] And then for the debt servicing that's due to new capital projects that have been funded by debt coming in in 2028. So that'd be, there's a few as the bank on.
+[00:47:22] There's a few as the bank on bridge deck resurfacing when it parks, see, like, um, squamish river, dike raising. So, thank you.
+[00:47:30] I do have 1 more question, but it's a massive report. I think this is in this section.
+[00:48:05] I just had questions about we have, uh, I believe it's in the service service level changes. Sorry. I believe it's in the service level changes related to municipal hall lease.
+[00:48:17] In the financial plan, just wanted some clarity on what that line item was in general.
+[00:48:25] And maybe I'm jumping ahead. I'm trying to find the exact place. So that came through the capital budget workshop. And so the, I believe the figures are in the report to council. And then when we.
+[00:48:43] We can have staff address that when we come back to that capital section.
+[00:48:47] Okay, I think we're ready to move on to.
+[00:49:02] The next section, I just wanted to pause for a second.
+[00:49:05] Yeah, thanks. Just for further record, noting, I'll be stepping out for discussion of service level changes because I'll be declaring a conflict related to items related to housing squamish as I'm still employed there through January 8th.
+[00:49:22] Thank you. We'll come grab you counselor.
+[00:49:35] Through the chair with respect to the line item for municipal lease.
+[00:49:42] Is that money that was approved to put aside with the idea of leasing a building for municipal.
+[00:49:49] Staff, or what exactly is that municipal lease line item?
+[00:49:54] Please, we'll come back with that information.
+[00:50:04] It's been, there is a period in which in the capital that we discussed this. So it's coming up in the future. So like, or future discussion.
+[00:50:21] Okay, so service level changes, service level changes represent changes to the base budget to maintain enhance or take advantage of service opportunities.
+[00:50:30] And are categorized as service level increases, which include new services that increase ongoing operating costs and are typically funded through taxation.
+[00:50:38] Service level maintenance, which are additional resources required to maintain existing service levels often driven by factors such as inflation contractual obligations or population growth.
+[00:50:49] And service level opportunities, which are new initiatives typically supported by external funding sources, such as grants or partnerships.
+[00:50:56] Due to the financial planning process, service level changes are presented to council in the following categories.
+[00:51:02] Previously endorsed or critical where critical is defined as services resources or projects that have been committed by a contract have a legal life safety or financial risk is necessary to complete an approved project or is critical to maintain current service levels.
+[00:51:16] And pending endorsement, which are proposed changes that require council approval before being incorporated into the financial plan.
+[00:51:23] Examples may include new staffing positions, expanded facility, operating hours, or new programs.
+[00:51:28] These categories help help provide transparency around budget changes, allowing council to clearly distinguish between maintaining existing services, investing in increasing service levels and considering new opportunities as part of annual financial planning.
+[00:51:43] Service level changes included in the 2027 taxation revenue requirement, total 1.1Million representing a 2% increase to the taxation revenue requirement.
+[00:51:52] This includes items endorsed previously endorsed or critical as well as items endorsed at the budget workshop on September 29.
+[00:51:58] Service level changes previously endorsed and critical are shown here, totaling 586,000.
+[00:52:07] This represents a 1.1% tax revenue requirement increase or $35 for the average residential taxpayer.
+[00:52:14] Previously endorsed items include 21,000 for transit expansion for seasonal service to Alice Lake.
+[00:52:20] And changes deemed critical total 564,000, including 2 new firefighter positions as identified in the 5 year fire services master plan, parks, labor and operating supplies.
+[00:52:31] AED for Brandon Park Pickleball and tennis courts and increased custodial services for the new public works facility.
+[00:52:42] Service level changes endorsed by council on September 29 total 486,000 representing a 0.9% tax revenue requirement increase or $29 to the average residential taxpayer.
+[00:52:54] This includes items such as additional personnel equipment and increased grant contributions under the community grant policy and community agreements policy.
+[00:53:07] Special operating projects are 1 time or non recurring initiatives that fall outside the district's regular day to day service delivery, but are included in the operating budget.
+[00:53:16] These projects are funded through a variety of sources, including grants taxation reserves or provisions.
+[00:53:22] For 2027 special operating projects of the general fund total 5.2Million and 13.8Million across the 10 year plan and includes critical projects.
+[00:53:31] Coaling 10.2Million over the 10 year plan with 4.1Million in 2027.
+[00:53:36] Critical projects for 2027 include integrated flood hazard management plan update.
+[00:53:42] The asset management plan update DCC bylaw update community satisfaction survey, public notification and evacuation route planning and storm water inventory data collection.
+[00:53:56] Shown here summarizes the 2027 to 36 special operating projects funded through taxation, which totals 408,000 in 2027 and represents a 0.6% tax revenue requirement increase.
+[00:54:09] Special operating projects deemed critical total 97,000 in 2027 and 529,000 over the 10 year plan.
+[00:54:17] This includes storm sewer use and storm sewer bylaw updates, 1a park seadite compensation monitoring, cemetery bylaw amendments, park use bylaw and fees update and public safety audit events.
+[00:54:29] In addition, special operating projects endorsed at the September 29 general fund budget workshop funded by tax total 311,000 in 2027 and 1.2Million over the 10 year financial plan.
+[00:54:47] Putting it together and looking forward, this slide illustrates the projected tax impact over the next 10 years.
+[00:54:52] As a reminder, the 10 year financial plan is a directional tool and includes several assumptions based on historical trends, labor contract forecasts, inflation and cost increases.
+[00:55:03] Notable increases in outer years are largely due to pre committed changes, including increased costs of RCMP and increased debt, debt servicing costs due to the completion of major capital projects funded by borrowing.
+[00:55:19] So, next on September 29, the general fund operating budget workshop council requested additional information on 2 outstanding budget proposals.
+[00:55:32] The community safety crisis response, just ask for a quick pause.
+[00:55:36] Uh, yeah, I went to council, I was just going to come back in so I can just hold it as we.
+[00:56:45] Great yeah, council, please go ahead.
+[00:56:51] Um, thanks through the chair. My question is to the service level changes and charges. Um, are they is council.
+[00:56:59] Is council, sorry.
+[00:57:06] Yeah, so what so we'll do it again before we move on. We'll just anything.
+[00:58:00] Any questions related to service level changes where council step out for conflict related specifically to that. Well.
+[00:58:08] Yeah, pause to have those questions now.
+[00:58:11] Council, the chair in regard to service level changes, are they updated to council quarterly or throughout the year or how does that information get presented to council.
+[00:58:31] Just for clarity, is it like a status on whether a position has been filled or just updates throughout the year. So, um, because this is our 1st budget deliberation, do they come forward quarterly to keep us apprised of what is coming down the pipe.
+[00:58:49] Due to expected growth, those kinds of things as well.
+[00:58:53] Thank you for the question through the chair, not specifically the service level changes once approved, they become part of the operating and the operating is does come back quarterly with the full quarterly report.
+[00:59:05] So you'll see various variances in the operating. You also see various variances in the various projects.
+[00:59:22] Is that a quick question on page 61 related to the service level increase for the labor relations advisor. So this is a new position.
+[00:59:35] And yeah, I'm just wondering if there's been anything like what measures have been taken to resolve this issue prior to increasing the budget through a new position.
+[00:59:54] Thank you through the merit just process what staff had planned was that questions would be collated and then staff can answer.
+[01:00:03] Yeah, I'm happy to be.
+[01:00:05] The challenge with that is this is a service level change, although it doesn't relate to the stated conflict. So can we answer this question about human resources service level change later with.
+[01:00:19] Yes, I would say so. It's always the counselors discretion to declare.
+[01:00:24] Yeah, happy.
+[01:00:28] That's great. Yeah, and so I appreciate that. So yeah, council is like, you know, we're going through the minutia here. So if you have questions, once again, it'll be like tracks collated and responded to a little bit later.
+[01:00:39] Any further questions on service level changes.
+[01:00:46] I add another further one.
+[01:00:52] Just related to the significant increase in the Squamish community foundation contribution.
+[01:00:59] Just happy to hear from that later.
+[01:01:04] That's that's me.
+[01:01:06] I can invite council back in unless there's any further questions. Thank you. Thanks. Council Anderson.
+[01:01:28] Please proceed. Thank you.
+[01:01:43] Just backing up a little, so the September 29th general fund operating budget workshop council requested additional information on 2 outstanding budget proposals.
+[01:01:52] The community safety crisis response and the capacity funding transition.
+[01:01:56] In response to growing community safety needs and concerns staff included a proposal for budget consideration that aims to understand and respond on the ground to broader community safety issues.
+[01:02:09] The proposal that was originally presented to council on September 29th included 3 components.
+[01:02:14] The delivery of a community safety plan.
+[01:02:17] 2 community liaison officer positions focused on homelessness response on the ground downtown Squamish and in other parts of the community.
+[01:02:25] And the financial project assistance to the temporary housing project under the program.
+[01:02:30] The previous council passed the motion shown on the slide here directing staff to connect with community partners on the proposal and return with a preferred approach for the financial plan.
+[01:02:39] Staff subsequently engaged representatives from housing, health, social service, tourism, business and vehicle resident organizations.
+[01:02:51] Consultation findings informed development of the proposed package included in the report to council.
+[01:02:56] Key themes from consultation included recognition that community safety challenges are linked to housing homelessness, health outreach and social service systems.
+[01:03:05] Broad agreement that a community safety needs assessment should form phase 1 of the community safety plan development.
+[01:03:11] Support for community safety plan development in general support for stronger outreach services and better coordination.
+[01:03:18] Service providers support for dedicated capacity to coordinate local government housing, health and community partners.
+[01:03:25] And importance of clearly defined roles communication, measurable outcomes and evidence based.
+[01:03:31] Evaluation the result of the consultation is a more balanced, nuanced and informed package that starts with the community safety needs assessment in 2027.
+[01:03:42] Which will inform the subsequent development of a community safety plan in 2028.
+[01:03:48] Led in house by a social development coordinator a function that's currently absent in the community.
+[01:03:55] The proposal will also was also revised to include 1 community liaison officer position, which would work with outreach resources and businesses, primarily downtown on homelessness and addressing public safety concerns.
+[01:04:08] There's also bridge funding for community organizations that provide outreach services in the amount of 50,000 per year.
+[01:04:14] It's noted that squamish helping hand societies have requested 100,000 in annual outreach funding staff proposed starting with the 50,000 funding amount for this pilot and utilizing the social development coordinator position to explore other funding partnerships and community.
+[01:04:30] I'm sure that our enough outreach resources until the community safety plan is developed.
+[01:04:35] And lastly, 30,000 is proposed to be added to the current budget for physical works related to encampment response and cleanup.
+[01:04:42] This would bring that budget amount to 60,000 annually.
+[01:04:45] The previously proposed hearth project support in 2027 remains in place as well with the revised proposal.
+[01:04:56] On September 29 council also directed that staff bring back a business case with clear outcomes and impacts.
+[01:05:02] For maintaining versus reducing the infrastructure housing and employment.
+[01:05:06] And service maintenance service level change as directed the 2 business cases have been included in the council agenda package.
+[01:05:13] Maintaining these service levels will preserve current performance improvements support housing infrastructure delivery maintain organizational capacity and service levels for residents and council and mitigate operational financial regulatory and service delivery risks.
+[01:05:27] Therefore, staff recommend council maintain these 2 service level changes in the financial plan.
+[01:05:32] 1st, the infrastructure housing and employment space service level change.
+[01:05:36] This includes services to support housing delivery, economic development and infrastructure investment throughout the community.
+[01:05:43] The loss of capacity and development permitting will result in the degradation of service delivery.
+[01:05:49] Resulting in operational financial and regulatory risk to the municipality.
+[01:05:53] The additional staffing has significantly improved service levels.
+[01:05:57] Building permit approval times have improved from 29 weeks to 11 weeks in 2026.
+[01:06:02] While engineering and environmental referral review times have also improved between 2022 and 2025 development projects facilitated through these services.
+[01:06:11] Delivered approximately 38.2Million in infrastructure assets.
+[01:06:15] Nearly 7Million in amenity contributions, 175 secured affordable housing units and 271 child care spaces.
+[01:06:23] The annual cost of these positions is approximately 577,000.
+[01:06:28] With 78% of that cost anticipated to the offset by increased revenue from permitting.
+[01:06:33] The net impact to the taxpayer is estimated to be 123,000 annually or 7 dollars per household.
+[01:06:41] And 2nd, the service maintenance service level change.
+[01:06:45] Capacity funding has enabled the district to maintain service levels within communications and information technology.
+[01:06:51] These services have become increasingly important as the community has grown and the district has assumed responsibility for more complex operational.
+[01:06:59] Technology and engagement requirements, the resources supported through capacity funding have contributed to the following outcomes.
+[01:07:05] Increased organizational responsiveness, enhanced communications and engagement with the community stronger. IT operations security and maintenance.
+[01:07:14] The service level change required to maintain support service levels totals 58,000 in 2027, representing a 0.1% tax increase or approximately 4 dollars for the average residential taxpayer.
+[01:07:26] The increase reflects the continuation of resources supporting communications and functions necessary to maintain current service levels without ongoing funding. This will result result in a reduction to services.
+[01:07:40] And I will pause here for discussion.
+[01:07:46] Chancellor Pasco.
+[01:07:49] Thank you for your report through the chair. I just had a question you mentioned.
+[01:07:53] Um, helping hands are under one roof for requesting 100,000 dollars, but they were allotted 50,000 dollars in the budget. How was that determined?
+[01:08:17] General manager of safety and development.
+[01:08:23] This is an ongoing conversation and.
+[01:08:28] We weren't able to wrap up this conversation, unfortunately, due to the recent emergency we had with flooding. So it's still ongoing with with our community partners. However.
+[01:08:41] Because we have the heart and heart program right now in town, BC housing is also funding outreach resources in town.
+[01:08:48] So, I think we want to make sure that we're leveraging the maximum amount of funding before the district fully commits.
+[01:08:56] To to a full full position with a community partner. So.
+[01:09:01] We proposed bridge funding and then working with our partners to make sure that that rest of that gap is filled.
+[01:09:09] There's a bit of a concern that if the district comes fully into this into funding and outreach position that maybe some of the other partners will relocate funding elsewhere.
+[01:09:20] So that's kind of the reason. Thanks through the chair. I have a couple questions. One is around the community safety needs assessment and appreciating that this hasn't happened yet.
+[01:09:42] But I wonder if there's some desired outcome that's going to be developed that will kind of target that that needs assessment. I see in the scope. It's developing an understanding of community safety conditions.
+[01:09:55] But given given that there's also quite a bit of resourcing going to this function, is there like a like outcome that will also be developed and targeted through this work?
+[01:10:07] Through the chair for the mayor, the outcome really would be preparation for the community safety plan.
+[01:10:14] So, sort of determining what are the service needs.
+[01:10:18] And the service gaps, which would include things like supportive housing in the community shelter space, the services that are currently available by other partners.
+[01:10:30] To have enough data to start working on the community safety plan. Originally, we proposed that as sort of one lump sum project with built into the community safety plan.
+[01:10:43] And in this proposal, we've split it out essentially into phase 1, which would be a needs assessment and then phase 2 would be the safety plan development.
+[01:10:51] I was interested to see that vehicle residents were part of the engagement and are part of the scope. And I wonder what some of their kind of interest was in this project and if there's any role contemplated for them or services as part of this work.
+[01:11:08] I will invite our public safety director, Darian Campbell to join us.
+[01:11:25] Good afternoon, Darian Campbell, Director of Public Safety. Yes, the Vehicle Residence Society was consulted as part of this process and they had a considerable amount of feedback.
+[01:11:35] Support very much for the needs assessment, a real interest in establishing a baseline of data, which has been outlined already as part of that needs assessment.
+[01:11:46] They also really had a strong interest in communication of information that would be gathered by the district around and through the community safety planning process.
+[01:11:59] So they were very engaged in that. They also were very interested in being involved in the planning as a community member going forward as well. So they certainly voiced that as well.
+[01:12:11] Thanks, I appreciate it. Sorry, one last question. Are all of these positions just one year or two years? I'm curious what's contemplated there for the pilot positions?
+[01:12:25] Through the Mayor, the intent is a pilot project. So it would be the pilot project essentially is two years until we develop the community safety plan and that would
+[01:12:39] define the way forward essentially what we need to what's the implementation of that safety plan and that would affect of course the positions as well in that space.
+[01:12:49] Thank you.
+[01:12:50] Councillor De Giorgio.
+[01:12:54] Through the Chair.
+[01:12:57] So I'm looking at the two people and the salaries for those two positions and I've done my own research in the city of Kelowna. They have what's called a social development manager, Colleen Kornack is her name.
+[01:13:15] And when I look at those two positions and I think about Squamish in terms of population and the amount of money when you combine those two salaries, it looks to me like there's an opportunity to combine that into one person.
+[01:13:31] I don't know why we would need two people to do social coordination and community liaison. Because if you look at the position in Kelowna, both are done, including liaison at local, provincial and federal levels.
+[01:13:49] It's quite a detailed thing and we're talking about a six figure income for one and 70 over 70,000 for the other and I just would invite you to take a look at the job description for Colleen Kornack in the city of Kelowna who
+[01:14:06] I mean, I had also a meeting with Lori Pine who's familiar with that and I am just thinking that between the resources we already have living in the community and one role that covers all of these things which are, I don't think we need two roles and I'm just inviting you to take another look at where you might save some money there and I'm happy to share this job description with you if you've never seen it before.
+[01:14:39] Through the Mayor, certainly appreciate any information you could share with us. We've spoken to a number of jurisdictions over the last year I would say looking at different models of how public safety is delivered, especially around homelessness supports.
+[01:15:00] So certainly can take that away. The idea here was that the public or sorry the community liaison officer is more of a role on the ground, sort of focused on downtown Squamish versus a coordinating position that works with all of the providers and I think
+[01:15:21] between the two of them, if we're going to be doing a community safety plan, that's going to be a huge undertaking for somebody.
+[01:15:32] And so then the question is, do we do it in house, or do we hire an external consultant to do it? And so we landed on a model that's doing it in house, but that would have to be resourced with somebody with, you know, a certain skill set and that skill set may be different than somebody who's
+[01:15:49] kind of boots on the ground, working with businesses and community partners. I could see how in a smaller jurisdiction, it could probably be possible but because we have this community safety plan development, that would be a real stretch.
+[01:16:04] But we are certainly take a look at the Kelowna case and report back to Council.
+[01:16:09] Sorry to pass that on to you, Jonas.
+[01:16:16] Just a clarifying question there. You mentioned deciding to do this in house, and I think it's great that we're responding to this growing need.
+[01:16:28] And there's been quite a bit of an investment in the last year, and some proposed further investments. And so, so I see here is $75,000 line item for that assessment.
+[01:16:43] But we're doing it in house, would that $75,000 I assume that represented consultants, but if we're have staff positions that are going to be doing this in house and like how is that justified.
+[01:16:59] That's a good question. We, the proposal is to do an assessment with support of someone, some external expertise, and then take that work and implement it in house with the development of the plan.
+[01:17:15] So it's a two step process. I think the first step definitely would involve a consultant to do the needs assessment.
+[01:17:25] Also support from the coordinators to kind of lead and manage the consultant and work with the community partners always works better when you have somebody internally working with with the partners and not just the consultant.
+[01:17:38] And so yeah, so the second part, writing the plan, working with the community partners would be done in house by the coordinator.
+[01:17:49] Yeah, it'd be interesting to like, there's good examples out there of like more grassroots initiatives that involve the people most impacted by the issues leading leading the charge.
+[01:17:59] And those particularly happened in instances where there's minimal funding to support those efforts where the need still great. So, yeah, just novel approaches.
+[01:18:14] Council and then I think we're going to move on pretty quick to stay on time.
+[01:18:19] Thanks. I'm through the chair, just a question about the community liaison officer pilot.
+[01:18:25] I'm curious, is there is the intent with this role to increase capacity within bylaw services or provide something different that that bylaw isn't already providing or both, you know, appreciating.
+[01:18:38] I understand the encampment is providing a new demand on bylaws is that responding to that or what's the intent.
+[01:18:48] I'll share exactly that bylaw is spending a fair amount of time and resources responding to homelessness, mental health, substance use across the district, including the encampment.
+[01:18:59] And our vision for this role is one similar to one that's been taken in a lot of different jurisdictions across the province is a role that is more focused on that sort of human size versus enforcement.
+[01:19:12] And I think that would work hand in hand and beside positions like a liaison officer or a liaison who is providing outreach and those kinds of things.
+[01:19:23] So it is in response to the more increased complexity that we're seeing in some of our vulnerable populations and having people who have that background a little more enhanced than we currently have as well.
+[01:19:38] So, let's go to the last question.
+[01:19:40] Thank you through the chair. Is it possible to work closely with under one roof on that role so that it marries between what the district needs are and then what a major stakeholder needs as well.
+[01:19:55] Thank you for the question. Question through the chair. Absolutely. Yes, our team currently works with under one roof in the squamish up on a regular basis.
+[01:20:04] So, we would certainly go forward in hand in hand with them around the needs of the population and have the position be informed by the different different stakeholders and service providers within the community.
+[01:20:24] Mr. I think we can continue on.
+[01:20:31] Thank you. Just in the interest of time, we'll try to pick up the pace here and we're, we're trying to cut where we can here. So, bear with us. So, the following section represents the twenty seven, twenty, thirty six capital plan.
+[01:20:42] And as a result of council direction in the budget workshop in October six.
+[01:20:46] So, early twenty, twenty five, the district established a cross departmental capital committee to bring up more coordinated and strategic approach capital planning across the organization.
+[01:20:56] The committee's main role is to help prioritize capital projects using a consistent set of evaluation criteria. This ensures funding is allocated to projects that address the highest risk, provide the greatest benefit of the community and best align with council priorities.
+[01:21:09] The committee also brings departments together to discuss upcoming infrastructure needs, coordinate resources and improve how the district plans and delivers capital projects under across the organization.
+[01:21:20] Another important focus is a long term financial sustainability. The committee helps improve forecasting of future infrastructure needs and supports reserve funding planning through the asset management reserve funding strategy.
+[01:21:31] This helps reduce infrastructure risk and better prepare for future replacements costs, which can help moderate future tax and utility pressures.
+[01:21:38] The committee also improves transparency around capital planning rather than projects competing against one another department by department.
+[01:21:46] The goal is to evaluate projects through a shared lens and make decisions based on overall community benefits. And finally, the committee services a form for sharing best practices lessons learned the guidance on capital planning and project delivery helping strengthen the district's overall capacity to manage the capital plan.
+[01:22:02] We're just going to skip that slide.
+[01:22:04] So, presented here is a high level summary of the 10 year capital plan. So, 2027 total of all projects is 25Million or 359Million over the 10 years.
+[01:22:17] Excluding major projects, it's 23Million in 2027 or 290Million over the 10 years with major being defined as having a total cost exceeding 5Million over the 10 years of the plan.
+[01:22:29] When looking at the high level summary of the plan, excluding these major projects, you can see a relatively steady spend year to year averaging around 29Million per year, excluding major projects with increases in years 2033 to 2036 to account for implementation of the transportation master plan projects.
+[01:22:51] Unlike operating expenditures, capital projects are not funded by taxation or user fees directly. Instead, capital projects in the financial plan are funded by various sources, including reserves, borrowing grants and development cost charges.
+[01:23:05] As demonstrated here is the total funding sources in 2027 as well as over the 10 year financial plan. The comparison shows that reserves continue to fund the majority of capital projects with 74% from reserves in 2027 and 70% over the 10 years of the financial plan.
+[01:23:21] The largest funding source is borrowing, which will fund 13% of project costs in 2027 and 20% of costs over the 10 year plan.
+[01:23:29] Borrowing will be used to fund major projects such as the Whittaker Sleep Pump Station, the landfill expansion and the wastewater treatment plant headworks building replacement.
+[01:23:37] Other funding sources include DCCs and grants, which combined make up the remaining funding in the financial plan.
+[01:23:50] As part of the financial planning process, reserve continuity schedules are reviewed to ensure adequate reserve balances are maintained to fund planned capital projects and respond to unforeseen emergencies.
+[01:24:01] Over the 10 year financial plan period, approximately 252Million in capital funding is projected to be provided from district reserves, with the majority coming from the district's capital, reserve, equipment reserve, community works fund and land sale reserve.
+[01:24:15] The continuity schedules are included in Council's budget package with the projected balances for the district's 4 capital reserves highlighted here.
+[01:24:23] As shown on this slide, each of the 4 capital reserves are projected to maintain positive balances throughout the 2027-36 financial plan, demonstrating that planned reserve funding, reserve funded capital investments are financially sustainable.
+[01:24:37] While several reserves are forecasted to remain below their long-term target balances for portions of the 10 year period, no reserve is projected to enter a deficit position, and future asset management reserve funding strategy updates will provide opportunities to reassess contribution levels and reserve funding strategies as required.
+[01:24:55] The district also funds capital projects from borrowing. During the construction phase of a capital project, the district utilizes working capital and temporary borrowing to finance projects.
+[01:25:05] Once a project is complete, long-term borrowing is issued. Issued borrowing is an operating cost or debt servicing cost and is funded by taxation or user fees.
+[01:25:14] To note, debt servicing is defined as annual, principal and interest payments. As a BC municipality, the district is required to borrow from municipal finance authority or MFA and is legislatively limited on how much borrowing it can have authorized at any point in time.
+[01:25:31] The community charter limits the district to 25% servicing limit. The district policy further limits the district's debt servicing limit to a maximum of 20%.
+[01:25:41] The district's debt servicing forecast is currently sitting at 14.8%, approximately $116 million in debt authorized and $65 million in debt space remaining.
+[01:25:52] MFA holds borrowing rates that are lower than can be achieved independently and municipalities have access to long-term fixed rate financing, which provides certainty for financial planning and protects against future interest rate increases.
+[01:26:04] MFA manages bond issuance, debt administration and sinking fund investments on behalf of the municipalities, reducing administrative costs and returns actuarial deductions, which reduces the municipality's debt servicing over time.
+[01:26:17] MFA's borrowing program is backed by what is called joint and several liability, which means that there is a mutual backstopping of all members in a regional district as the first layer of guarantee and then more broadly across the province, which gives MFA a AAA credit rating and affords at very low interest rates.
+[01:26:33] One thing to note from a financial planning perspective is that borrowing is an incredibly advantageous tool for municipalities to finance their capital program.
+[01:26:41] It allows for municipalities to access financing for large projects that would otherwise take years to save for and spreads those costs across the taxpayer that will benefit from the service, the facility or infrastructure, the service that the facility or infrastructure will provide, which is known as intergenerational equity.
+[01:27:00] Oring allows municipality to buy instead of lease assets, which is often more cost effective.
+[01:27:05] The unfunded project category was introduced in 2025 during the development of the 10 year financial plan to identify capital projects that are considered district priorities but do not yet have confirmed funding sources.
+[01:27:18] Projects may remain unfunded until financing is secured through sources, such as development, cost charges or DCCs, grants, reserves, borrowing and or other revenues.
+[01:27:28] While these projects are included in the budget documents to communicate the district's priorities to the community and the intent to pursue funding opportunities, they are not incorporated into the financial plan bylaw until they have approved funding sources that have been identified.
+[01:27:42] Staff are working to advance the projects included in the unfunded list by advancing design work or planning work to support future design activities.
+[01:27:55] As more information is available and additional data around the DCC collection is better understood, the projects are anticipated to move into the financial plan as funded projects in the future.
+[01:28:04] It's important to note that the Recreation Center Task Force is currently assessing long term infrastructure needs with this work anticipated to be completed in 2027.
+[01:28:13] The RCTF, Recreation Center Task Force, was formed to continue moving the real estate and facilities master plan recommendations forward in response to ongoing community requests for upgraded recreation amenities at Brennan Park.
+[01:28:25] Upon completion, project scope, cost and potential funding strategies will be developed and brought forward to council for consideration.
+[01:28:32] At this time, opportunities for including project costs within future updates to the 10 year financial plan or another appropriate mechanism could be considered.
+[01:28:41] Next.
+[01:28:48] At the Capital Budget Workshop on October 6, council passed the following motion.
+[01:28:53] I won't read it out. It's long.
+[01:28:56] But that staff be directed to bring back options for increasing contributions to the asset management funding strategy for council consideration at the Tying It All Together Budget Workshop to ensure we are adequately funding asset management reserves and in recognition that one update cycle of asset management reserve funding strategy was deferred.
+[01:29:14] In 2023, council endorsed the Asset Management Reserve Funding Strategy, which established target reserve contribution levels to support asset replacement, community growth and climate change investments with the goal of building sufficient and sustainable reserves to fund the district's long term capital program.
+[01:29:29] The next Asset Management Reserve Funding Strategy update is scheduled for 2028.
+[01:29:35] Following completion of the asset management plan update in 2027.
+[01:29:39] Illustrated here are the current funding targets expressed as a percentage increase of prior year taxation or user fees, and also shows the progress of increased contributions made annually since the funding strategy was endorsed.
+[01:29:52] As at the far right, you can see the target annual contribution is 32.7 for total for all reserves, leaving a funding gap of approximately 23 million per year.
+[01:30:01] The funding strategies intended to be updated every 2 to 3 years. However, one asset management reserve funding strategy update cycle was deferred to allocate resources toward the development of the district's 10 year financial plan.
+[01:30:13] It is not possible to update the Asset Management Reserve Funding Strategy in just a few weeks as requested by the motion. However, the reserves would certainly benefit from additional contributions.
+[01:30:23] Therefore, an alternative motion is provided in the report to council should council wish to include additional contributions within the 27 to 2036 financial plan.
+[01:30:35] In terms of next steps, when the financial plan is endorsed, the district hosts a financial planning public engagement evening. Ms. Moore will be here to discuss next. The general information on what the public engagement event typically involves how staff collect feedback and how we report to council.
+[01:30:49] Once those steps are complete and council has considered community feedback, the financial plan is brought forward for 3 readings and adoption.
+[01:31:09] Good evening, council. My name is Christina Moore. I'm the director of communications here at the district.
+[01:31:16] I just have a few slides, 3 slides, I'll be very quick, at a high level to take you through some of our budget engagement work that we undertake each year.
+[01:31:28] We work to engage the community in the lead up to and during budget discussions, inviting residents to get involved and learn about what is proposed.
+[01:31:38] We encourage them to provide feedback and then that feedback is compiled and reported back to council to assist in your decision making prior to budget adoption.
+[01:31:49] The budget is complex and is a substantial amount of information to consume. And so our efforts aim to find ways to bring residents into that process.
+[01:32:00] With these key objectives in mind, so as mentioned, generating feedback from the community to support your decision making, building trust through transparent budget materials and low barrier access to council and staff,
+[01:32:15] improving delivery of budget information each year. And this box spoke earlier about the budget book and the enhancements that have been made to that piece of software and the opportunities for information sharing.
+[01:32:31] And then building and understanding around how the district makes financial decisions, given the competing priorities and trade offs.
+[01:32:40] So, our online home for public engagement is letstalksquamish.ca at this hub.
+[01:32:52] Residents can find the searchable budget book, the timeline of the process, links to all the materials that you are reviewing, ways to provide feedback, FAQs, event information.
+[01:33:06] And in a typical year, there would be a series of in-person events in addition to the online portal that we provide.
+[01:33:20] And then ultimately, what we heard report that is developed once all the feedback is gathered and reported back.
+[01:33:31] So, each year we host a budget information night. This tends to be in mid November and it tends to be the culmination of a number of different events that we would have held through a typical budget year.
+[01:33:49] Of course, with the election mid process, this hasn't been a typical year for budget engagement.
+[01:33:56] But to give you an idea of some of the activities and opportunities we've provided to the public and that you can look forward to and we can build a plan for next year around things like coffee meetings with council, mayor's drop-in events, a council panel discussion where you have an opportunity to answer questions from the public.
+[01:34:17] We have had plans and thoughts around doing budget trivia, hasn't quite got off the ground yet, but still something we want to work towards.
+[01:34:27] And other ways and tactics that would meet council's interest and availability, because you're a key part in that budget engagement, of course.
+[01:34:38] So, the budget information night, we have held a number of different types of event. It's taken various forms over the years, depending on the year and depending on the council.
+[01:34:52] We've gone from fully online versions, of course, during COVID lockdowns to ones that are much more social.
+[01:35:03] We tend to have anywhere between 30 and 100 residents attend.
+[01:35:12] And the most recent one that's photographed above there, involved an open house style event with information boards that provided information on the various pieces of the budget.
+[01:35:27] Combined with a facilitated panel discussion where residents asked questions of council. Again, this format can change depending on the year.
+[01:35:44] So, the budget information night, as I mentioned, is typically held in mid-November. This year, there is still the potential to host a budget information night prior to the holiday period. If council wishes to provide that direction this evening.
+[01:36:00] Following a budget information night, we would compile the feedback that is gathered through the evening and through all of the online channels leading up to that night.
+[01:36:10] And then present a what we heard report back to council prior to you adopting the budget.
+[01:36:17] In closing, engaging regularly and meaningfully with the community is a key priority for the district to reflect the values, perceptions, needs and wants of Squamish residents through decision making.
+[01:36:31] Staff continuously learn from past engagements and readjust our goals and tactics to better align with the feedback from both the community and from council.
+[01:36:44] Thank you. And so that concludes our presentation. So at this point, I will pause and ask budget managers to join us to address specific questions that were asked throughout the presentation and turn it back to council for questions discussions and to address resolutions.
+[01:37:07] So who's going to walk us through the catalog of questions, and then obviously council has this opportunity to ask further questions on the presentation.
+[01:37:25] Did I catch Ms. Wangee you're going to help us? Thank you.
+[01:37:28] Thank you. Thank you. Through the chair. If I could ask. So the first question was, will there be a budgeting impact when we start charging customers from water meter usage?
+[01:37:45] So I have Heather and Laura and supported by David's in the room as well. Thank you for the question through the chair.
+[01:38:01] So I can start on the finance side of things. And if there's further questions, Mr. Rolston can assist. So the water and wastewater funds generally are meant to be cost recovery.
+[01:38:12] So there is no actual benefit necessarily. The benefit wouldn't be financial. If there is any benefit from it metering, it's usually around water consumption.
+[01:38:21] So reducing water consumption, which was one of the intents of that program initiative.
+[01:38:27] Great work, guys. Thanks for wearing the nice shirts.
+[01:38:39] Okay, through the chair. The second question was, has there been any discussion about reducing landfill tipping fees and whether that would reduce diversion?
+[01:38:51] Great. Thank you. Through the chair. My name is Shannon White. I'm the integrated solid waste specialist at the district of Squamish.
+[01:38:58] And so to date, there has been no discussion around reducing the landfill tipping fees to basically reduce the fees to increase the volume of garbage that's accepted at the landfill is kind of the concept there.
+[01:39:12] And it would require a specific tipping fee analysis to be conducted to see if that's a beneficial route to follow.
+[01:39:20] I just want to highlight that this Squamish landfill is on track to reach capacity by the end of 2029 or early 2030.
+[01:39:28] So we really are walking this fine line of making sure that we have the revenue needed to cover kind of future capital and operating costs while not overwhelming us with so much garbage that we fill up before we can build the lateral expansion.
+[01:39:43] So that is one consideration that would need to be taken into consideration with that.
+[01:39:50] Thanks.
+[01:39:51] Through the chair. The next question was in relation to the municipal hall lease item and a request for clarity on what the line item was.
+[01:40:07] Thank you. Through the chair, Megan Latimer, Deputy Chief Administrative Officer.
+[01:40:12] So the municipal hall item, this was identified as one of the critical facilities at end of life in the district's real estate and facilities master plan.
+[01:40:22] In addition to the firehalls and the public works building.
+[01:40:26] So the amount that's in the financial plan is intended to cover leased office space for staff as several components of municipal hall are failing.
+[01:40:35] That being said, staff are currently undertaking a building condition assessment of municipal hall to better understand what options are available for council to decide on whether renovation and revitalization of the current building is possible.
+[01:40:48] And if the return on investment would make sense, or if moving to a longer term lease space is the more prudent option, longer term.
+[01:40:56] So in addition to that, a space planning project is taking place to understand the district's overall space needs and space utilization and to look for efficiencies and also to inform future options that will be brought to council for decision.
+[01:41:10] And just one other point on that any lease would need to be brought forward to council for approval. So you would see that before any action was taken.
+[01:41:18] Thank you. Through the chair. The next question was in relation to the labour relations advisor.
+[01:41:30] And you position and the query was in relation to measures that have been taken to resolve the issues prior to this being included in the budget and smarten and reach our director to answer that question.
+[01:41:42] Thank you. Through the chair. And we are asking for an additional labor relations advisor because we have an increased volume of grievances in the last while.
+[01:41:52] What happens when we have an increased volume of grievances is all of our attention is taken to dealing with just grievances and investigations.
+[01:42:01] It means that we're not providing adequate service to the rest of the organization in things like attendance management in training in policy review and updating.
+[01:42:11] And so our attention is divided. Unfortunately, we also don't control the number of grievances or litigation coming in.
+[01:42:19] That is determined by the union and the number of filings that they take forward. We have tried to have meetings with the union to bring issues to conclusion and to streamline them.
+[01:42:33] But that has unfortunately not been successful. And so we're asking for an additional person to help manage the workload.
+[01:42:42] Can you give us just a quick breakdown of the current resources you have in your department and how and explain to us why they can't meet the needs and how why you need an additional staff. Is that adequate question?
+[01:43:01] Through the chair. Yes, that's a fair question. So my department currently consists of myself and three HR advisors.
+[01:43:10] There are two HR assistants who do sort of the background paper monitoring systems type work. So right now, I think we I'm guessing a little bit. We have thirty ish open grievances, which take
+[01:43:29] on average, I would say fifty to a hundred hours to investigate and get through the grievance process. Once those grievances get to litigation and arbitration, they take significant amounts of time and resources.
+[01:43:43] We do things like going back into boxes of documents from nineteen seventy seven to look for information. So right now we are managing the workload that we have by not, I think providing better service to the rest of the management group.
+[01:44:01] Could you just expand on on what limitations you're experiencing when you say that can you expand on the service you're having a hard time delivering through the chair? Thank you for the question.
+[01:44:22] We normally run management training series programs where we offer four to eight different training sessions every year. We've only been able to offer a couple this year.
+[01:44:33] We normally offer training sessions to our bargaining unit supervisors. I think we've only done one this year and we are delayed in our responses to both management and the union, which I think increases the frustration of getting things accomplished.
+[01:44:50] Thank you. Thank you. Miss Martin through the chair. The final bring back question was in relation to what is the reason for the increase in the management of the union?
+[01:45:08] In the Scottish community foundation contribution. So looking to Stephanie Parsons manager of cultural services and supported by Mr. J. Dio, director of recreation and culture.
+[01:45:23] Thank you for the question through the chair. Stephanie Parsons manager of cultural services. So, as per the community grants policy, the community grants are funded through one percent of previous years general tax revenue, which provides funding provisions for community enhancement grants and the arts and culture grants.
+[01:45:42] In 2026, Squamish community foundation was provided $151,000 by the district which funded the administration and community grants. So the 2027 request for the $159,000 is actually a 5% or an 8K increase from 2026, which supports the highly oversubscribed grant program.
+[01:46:04] The request is funded from the existing grants provision and does not actually result in any tax increase for 2027.
+[01:46:19] Through the chair, are we? No, Councillor belt camp. I see every hand raised.
+[01:46:33] Yeah, it was in relation to the HR commentary. Can I ask a question in relation to the HR commentary still or that time passed?
+[01:46:44] No, that's appropriate.
+[01:46:46] Through the chair, in relation to the HR grievances, what are the, like, what's the essential pie chart? What are the various various different grievances you would get through that through that percentage of what's called the 30 grievances that are current?
+[01:47:06] Through the chair, thank you for the question. I want to make sure I'm answering the right question. You're asking me for the variety of grievances being filed?
+[01:47:16] Just, yes, just some examples of the kind of grievances that we are dealing with within staff.
+[01:47:22] Thank you. Through the chair, they range in great variety. Some are collective agreement interpretations.
+[01:47:32] Some are allegations that the practice that we've engaged in for a number of years is not a valid practice and should be changed.
+[01:47:41] Some relate to employees who have been disciplined for misconduct. There are issues respecting whether employees should be a part of the bargaining unit or whether they should be exempt.
+[01:47:57] We have a number of arbitrations on that matter. We have, I'm trying to think of all of the various things.
+[01:48:06] We have employees who feel like they were not successful in a job competition unfairly, and so they are seeking to have that decision overturned and to be successful in the competition.
+[01:48:22] That's great. And that gives us a rough broad stroke. And that's just what I was trying to accomplish with the questions. So we're all aware of the kinds of different things that you're dealing with in HR for those grievances.
+[01:48:31] In relation to that, roughly what percentage will be resolved prior to going to litigation?
+[01:48:39] Thank you for the question through the chair. That is a, what's.
+[01:48:47] Yeah, just related to ongoing litigation. We have to be sensitive to this being an open meeting.
+[01:48:57] So is there a way you can reframe that to be more general Council Belkant?
+[01:49:02] No, I think I can ask this question another time. I'm not, I just more or less wanted to be clear on the different challenges that HR does have to deal with on a day to day in relation to grievances. So thank you for that.
+[01:49:29] Thank you.
+[01:49:30] Thank you. Through the chair, Julie Vengi, General Manager of Corporate Services, just to add some clarification to the issues under discussion. I just want to make sure that
+[01:49:42] Council is aware and the general public is aware is that the grievance process is a natural process born out of the collective agreement. And what it is is a dispute resolution process.
+[01:49:52] So whilst we use the term grievance, and that is quite unfortunate name, what it is is when the union doesn't agree with the way that something has happened or the management has done something, that is an actual process that we'd use to resolve those differences as well.
+[01:50:09] So it is quite a common process. We do just have some increased numbers of late.
+[01:50:17] Thanks for that clarification.
+[01:50:19] Well, Council, I want to ensure we have time to discuss. So if there's any
+[01:50:25] Council.
+[01:50:27] Yeah, through the chair, a question for for around the communication side of things.
+[01:50:33] I appreciated the update on the possibility of an open house, and I'm just curious how that would impact the adoption timeline if one were to happen before the end of the year.
+[01:50:47] I might ask Ms. Buck through address that actually.
+[01:50:51] Thank you for the question. So the typical or historically what we've done is we go into the public engagement and then we will typically have a follow up meeting with Council that is considered what we heard is what we call it.
+[01:51:03] And that is allowing Council to understand what we've collected at those public engagement events, as well as during the whole timeline on Let's Talk, etc.
+[01:51:16] And other collection areas. And then we would, if Council would choose to continue with the financial plan at that point, we then bring it to three readings and then the adoption after that.
+[01:51:30] So, at least a week has to be has to be incurred between this particular the wrapping up kind altogether financial plan workshop is sort of the blessing to move into that public engagement is where we're here to to say okay Council, are these are the outstanding resolutions?
+[01:51:49] And then we move into the public engagement event.
+[01:51:52] Can I just clarify staff are looking for direction from Council on whether to do that next engagement step? Where is that? There's no plan right now to do it?
+[01:52:03] At this point in time through the chair at this point in time, there is an opportunity, a small opportunity to to plan for and promote a public engagement event prior to the holidays.
+[01:52:18] We like to have at least two weeks notice to give notice to the public and of course we are running into the into the holidays, which makes it more challenging to to to get people's attention.
+[01:52:33] But there is a small window kind of in just about two weeks from now that could that could work.
+[01:52:52] Any last questions for staff?
+[01:53:00] Great.
+[01:53:20] Yeah, so we have some staff recommendations ahead of us right now up on the screen.
+[01:53:28] And so we can take a minute to look at that.
+[01:54:26] Thank you so much.
+[01:54:28] I really appreciate all the time that's went into all the this process, the reports, the, the people and expertise in this room, like really truly. Thank you.
+[01:54:39] I, you know, what you've done really well is explain why costs are increasing. And what I think I'm hearing from residents is they don't understand the value that it's providing.
+[01:54:56] And for that reason, I'd like to bring an alternative motion to the floor.
+[01:55:03] Whereas council believes that before approving a significant tax increase, residents should have confidence that the opportunities to improve value, increase efficiency and offset new costs have been meaningfully considered.
+[01:55:14] The motion is that council direct staff to defer adoption of the twenty twenty seven twenty thirty six financial plan by law until no later than March 31st, twenty, twenty seven.
+[01:55:25] And B, conduct a public budget engagement process, including a public town hall to gather resident feedback regarding whether residents believe they're receiving good value for their tax dollars to service priorities.
+[01:55:37] And three, acceptable trade offs.
+[01:55:41] C, seek input from the employees to the organization regarding opportunities to improve service delivery, increase efficiency, reduce costs, eliminate low value processes and better line services with resident needs.
+[01:55:53] And D, return to council with a report summarizing one resident feedback to employee feedback and three opportunities identified to offset proposed operating costs increases through efficiencies, innovations, reprioritization, revenue generation or expenditure reductions elsewhere in the operating budget.
+[01:56:17] Do I have a seconder?
+[01:56:19] Council Dejretta.
+[01:56:21] Counselors. So I would like to expand on my thinking. And once again, I have to give credit and thanks to all the work that's went into this process.
+[01:56:36] It's not unseen.
+[01:56:39] And I understand that this proposal is a deviation from the intended process and it comes from a place of desired outcomes.
+[01:56:58] And and ultimately what those outcomes are is good stewardship.
+[01:57:07] And so while there's been strong justifications for the budget and the changes, I think before we ask residents to pay more, we need to demonstrate that we've done everything again to ensure that our services are of high value.
+[01:57:27] So good stewardship means exhausting reasonable alternatives before increasing taxes.
+[01:57:32] And I'm not suggesting that efficiencies necessarily exist. I'm suggesting that residents deserve confidence that we've meaningfully looked into them before we're passing additional costs on the taxpayers.
+[01:57:48] Within the motion, I reference employee engagement and that's what it's supposed to do is recognize the lived in professional experience of those working within the district.
+[01:57:58] And that we can only create these outcomes by working with the people most close to the issues.
+[01:58:05] And so what this is meant to do is get a more fulsome picture from those that are closest to the services for residents.
+[01:58:16] Sitting before you is a substantially different council who repeatedly spoke about affordability, accountability, and value for money.
+[01:58:26] It's reasonable the budget process reflect those.
+[01:58:33] So if you open up to council, council dejardine seconded please take us off.
+[01:58:38] Yeah, so I ran on holding the line on property taxes and I still stand by that but I have learned that you don't get there by fighting over one big number at the last minute.
+[01:58:51] You get there by changing how the budget is built.
+[01:58:55] This budget was built for the last council. Our strategic plan runs out this year.
+[01:59:01] And we've had one presentation. If we approve it by December 15, we lock in priorities this council never got to set.
+[01:59:09] This budget adds 6.3 million to an operating budget of about 87 million. I'm not comfortable signing off on that after one briefing.
+[01:59:19] What residents told us at the door is people told me their taxes keep going up and they're not seeing better services for it.
+[01:59:27] So what I'm supporting I support receiving the staff report and moving the final adoption to March 31.
+[01:59:34] Let's use that time to review the budget one department at a time, hear from residents and show clearly what each dollar delivers.
+[01:59:43] I'd like short term committees, half councillors and half residents to look at specific areas like finance planning and a seniors plan.
+[01:59:53] On staff, this isn't about blaming staff frontline staff often know best where things could work better. So let's ask them.
+[02:00:01] The goal is to keep the services people count on and find savings carefully, not in a last minute scramble.
+[02:00:08] Residents just told us loud and clear they want things done differently. So taking three more months to get this right is how we should show them that we heard them.
+[02:00:19] Thank you.
+[02:00:22] Thank you.
+[02:00:23] Thank you.
+[02:00:24] Thank you.
+[02:00:25] Thank you.
+[02:00:26] Thank you.
+[02:00:27] Thank you.
+[02:00:28] Thank you.
+[02:00:29] I have a question for the mover.
+[02:00:31] So we've heard quite a bit, not so much in this conversation, but in some of the item, some of the staff comments for some of the evenings items just around realistic timelines for big revisions to the budget.
+[02:00:48] And I think that the question would be more generally related to value for tax dollars, priorities, etc. And I guess I am just wondering if you have a sense of how the timing of this town hall and engagement process would work to get actionable feedback that could be incorporated into a new budget in a quite a short timeline.
+[02:01:08] Yeah, I appreciate that question.
+[02:01:10] And then I would think, you know, appreciate working with staff on that, but the ultimately, you know, having, I appreciate Councillor Anderson's insight at a previous meeting that, you know, of eight budget workshops that have been conducted.
+[02:01:31] And I think that's a huge issue of them result in any meaningful change to the budget. And, and I think when presented with information in this way.
+[02:01:40] You know, and once again, it's like the particular the service level changes the special operating budgets, like, by no means am I an expert in criticizing or validating that and, and I think, you know, what I want, I think, fundamentally what we could just be asking is do people feel like they're getting value
+[02:02:00] in taxes. And I think that in and of itself is valuable enough information to provide input into our decision making.
+[02:02:14] And so I do think it could be as simple as that I do feel that there could be, you have to take in consideration the context and the constraints that you find yourselves in.
+[02:02:26] So I think it would be subtle tweaks and what that engagement process would typically look like already. And then as far as feedback from more people in the district, I think as simple as like a survey, just to start identifying and what, what both of these engagement things are supposed to do is.
+[02:02:48] Like, just really clearly with the residents, like, are we getting a value and engaging more staff is how can we create greater value? And I think the presentation that we've heard today in the staff report validates the proposed increase.
+[02:03:03] Well, what it doesn't do is speak to the value of the remaining budget.
+[02:03:11] And so.
+[02:03:13] Yeah.
+[02:03:20] Thank you.
+[02:03:23] I'll first of all, Mary Easton just comment on your reference to comments I've made and I've made them every year. It concerns me that we very rarely make any changes to the budget following public engagement feedback that has been the pattern it's one that has concerned me very rarely do we dive back into the budget after hearing from the public and that maybe a number of reasons for that but I think the optics aren't that great.
+[02:03:47] I have a question or two for you, Mary Easton. First of all, it's my assumption. We already have heard from the communications department that we have an event that might be planned.
+[02:03:58] And, but this the event that you are proposing that is a town hall event. This would be the without a prior endorsement, as we might do today of the budget presented by staff. Is that correct?
+[02:04:12] We won't be endorsing a budget before going to the town hall.
+[02:04:16] Yeah, I think that's a great comment. And just as I get more familiar with the process. And what I think what would do is it would be, you know, good engagement is like informed and prior and timely in a sense that people can contribute input.
+[02:04:34] And so I do feel that like a practical approach could be we could bring this as built, but not endorsed and waiting for and then at that point we could take that information into our decision whether to endorse and move forward to readings.
+[02:04:55] Thank you. Just a brief comment that the communications department is also informed us how many people are participating in these events.
+[02:05:03] In fact, we've done really good the last few years and one of the reasons is that we changed the timing. In the past budget information nights were held closer to Christmas.
+[02:05:13] We sometimes only had 13, 15 people attend and something that we should consider and we should also consider how we can work with the staff in designing a new type of event relative to how we can course budget.
+[02:05:27] Now, my other question.
+[02:05:29] In your motion, Mary, you have that we would seek input from employees throughout the organization regarding opportunities and so forth.
+[02:05:37] We have had staff and we have also discussed among ourselves the opportunity of an organizational and operational review, or they may those might be 2 reviews.
+[02:05:46] So that's a question and perhaps it's not for the this afternoon or this evening, but there's some conflicting action items here. Do we seek input from employees or do we look to undertake an organizational review and an operational view as we have in the past?
+[02:06:05] Those are substantial exercises that would need to be budgeted for. So what type of seeking input from employees might we consider?
+[02:06:13] I don't need an answer now, but it's something for us to consider. And finally, I'd like to make the comment that whether and when we go to the public, we're going to have to assess what information to provide and how to assess it.
+[02:06:28] We do also undertake a citizen satisfaction survey, which is a different, more detailed multi layered opportunity of gathering information.
+[02:06:38] I am concerned finally, that we're going to have difficulty explaining to the public unless we do it very organized way. What are the core and distress discretionary services at stake here?
+[02:06:53] It's going to be quite a challenge and important one for us to organize that public input. Thank you, Mary.
+[02:07:01] Just a couple quick comments. I think once again, you need to scope this relative to the constraints that we find ourselves in. So the gathering feedback is from staff is presuming that the proposed tax increase and the proposed budget is not approved.
+[02:07:22] And what that is encouraging is like innovation reparitization. And so I think the, yeah, and I, you know, and of note, like council received correspondence from the union president saying we like can do exactly this, like we are interested in, we have solutions.
+[02:07:45] And so, to me, it's about like, it's, it's about working with people to like, help make their jobs better, more effective. And, and so I by no means is that clause indicating anything of the magnitude of an organizational review, it is simple, simple feedback.
+[02:08:09] And then the, like, related to the residents, like understanding the budget, I think people understand the budget in visceral way in like financial way.
+[02:08:25] And, and I think that question around value is designed to tap into exactly that. And because I think what you'll find difficult is to be able to extract synthesized analysis from answering questions from the presentation that we saw tonight, as far as, you know, a unified perspective of residents.
+[02:08:48] But if we get back a question, people saying like, yeah, we think this brings value or we think it doesn't bring value like that is an abundance of information that we can use to inform our decisions.
+[02:09:07] Wait a second, Eric.
+[02:09:09] Councilor Anderson.
+[02:09:15] Through the chair.
+[02:09:18] I'm, I'm reluctant to move forward with this.
+[02:09:24] I'm not sure how many residents I'm concerned about the tax increase. It affects everyone. And I campaign supporting efficiencies reducing cost improving how we deliver our services. So we do owe it to taxpayers to look for a better way moving forward.
+[02:09:41] But we need to be careful not to mistake speed for progress.
+[02:09:46] Okay.
+[02:09:47] The, the achieving a tax relief quickly is should not be mistaken with with improving our organization and for to deliver services for the community we're asking staff to find savings, engage the public evaluate service identify efficiencies and potentially redesign how parts of the organization operate, all
+[02:10:13] while asking them to do it with less money and compress timeframe.
+[02:10:17] I'm, I'm, I'm weary that we just won't get a good result through this meaningful engagement takes time. Organizational improvements take time lasting savings take time.
+[02:10:30] If we rush the probe, the process we risk making decisions that look good in the short term, but that cost us in the long run.
+[02:10:40] Staff have have already worked really hard on this.
+[02:10:45] And and organizational improvements take time.
+[02:10:50] My goal is not to protect status quo by being reluctant on this. It's just to make sure we don't
+[02:11:00] create unintended consequences for us. If we're serious about reducing costs, we should be as serious about having a plan to do it.
+[02:11:14] So that that's that's why this is a big decision for us and and I'm almost still trying to figure it out on the spot. And these are all the things going through my mind right now.
+[02:11:27] Thank you.
+[02:11:28] Democracy in real time.
+[02:11:33] Yeah, and I think I should say, like, I think much of where we find ourselves, like why we find ourselves in this situation is the context of the timing of the election.
+[02:11:44] And like this cycle happens every four years and and so and to your point and the intention behind this motion is not to presume outcomes, but to support a process that allows us to justify your decisions.
+[02:12:01] And and that's that's what I'm interested in is being able to kind of extend by our decisions because this is of significance. So, council Velkam.
+[02:12:16] Here's a chair. I would like to echo counselor pros statement as well. But I also would like to point out the amazing work that our staff has done in relation to the entire year long plus process of providing this budgetary exercise,
+[02:12:33] culminating in a district of Squamish receiving governance Finance Officers Association distinguished budget presentation award this year, recognize that the highest honor in governmental budgeting.
+[02:12:45] That's a pretty massive thing. And I think that, you know, again, echoing counselor pros statements, the want to reorganize to find efficiencies is a time consuming process.
+[02:12:59] And there needs to be a plan for that it is fiscally irresponsible to just jump into that without a plan. So I will not be supporting this motion.
+[02:13:14] So I just want to reiterate that it isn't it isn't risky waiting until March 31st, there is time in the budget calendar to do this properly.
+[02:13:28] And residents would rather that we get it right then get it done fast. So, we can just do the cookie cutter what happens every single year or we can step up to what's
+[02:13:42] been expected from us and talked to by residents to us that they want they want us to involve them, they want us to give them an opportunity to participate.
+[02:13:57] Having a survey is not a full scale, you know, audit or anything like that. I think that there is opportunities to do what Mayor Easton was talking about which is a light short but engagement opportunity with residents and hearing that we have so many grievances
+[02:14:23] and keep the employees that are not happy and understanding that they really do want an opportunity and they have some ideas for solutions on operating better being a happier employment place.
+[02:14:40] I think that we, we owe it to them and to the residents of this community to give them an opportunity to participate. And I don't think waiting until March 31st is too much to ask and I actually think we can get that done sooner than then.
+[02:14:56] Thank you.
+[02:14:59] And then we can, we can move as fast as trust, and that's part of this is to move through a process that builds more trust.
+[02:15:09] Final comments, Councillor Roscoe.
+[02:15:13] Thank you through the chair.
+[02:15:15] Thank you very much to the staff for your presentation today and all your hard work.
+[02:15:20] I did want to say that I think that I'm a proponent of walking before I run here right now there's a big learning curve for all of us at Council, and there are some changes, I think that the community wants to see as well.
+[02:15:36] And I'm an advocate for public engagement and the hard work the communications team does do, but I understanding that it does take a while for all of that information to come back through a town hall or public engagement.
+[02:15:52] And we're creeping up on the holidays as well. So that could be a barrier to people actually coming out. So I do have a question about the timing of the budget, and instead of moving forward with it now, and having a town hall right now, as you spoke to in your motion,
+[02:16:11] is there a possibility for us to have more time with the budget through the holidays into the new year, and over the next 30 days or so, outline some ways that we can find efficiencies because I do believe it's not uncommon for a new government to come in and look at the budget.
+[02:16:32] We see it happening at the provincial level, we see it happening at federal levels all the time, we see it with other municipalities, I do think we owe that to the community, but I am mindful that it does take a lot of staff time to do public engagement and do it the right way.
+[02:16:47] We want to be fair with to our citizens as well. And we want to combine that with the staff work that they've already done putting together budget.
+[02:16:55] So is there a meeting in the middle, where we can look at some options and redefine the motion so that it is effective for both people, both parties that are for and against moving the budget forward tonight.
+[02:17:16] Thank you.
+[02:17:17] And I just want to just quickly note, we got to get our regular council meeting started at 630.
+[02:17:23] Yeah, by 630 exactly. Yeah, before 630 so.
+[02:17:28] And the intention of having it, like, approving no later than March 31st is to create flexibility as far as what that timeline looks like and then I think like projecting out, you know what that engagement and, you know, which meetings were proving what and, and so it can be done before.
+[02:17:45] And so, like, there's, I think there's opportunities to that in practice.
+[02:17:56] Okay, with that.
+[02:17:59] Final question.
+[02:18:00] Councillor Anderson.
+[02:18:02] Oh, a second. Okay. Thank you. Yes, not a question this time. I won't be supporting the motion.
+[02:18:10] This is not because I was part of the council that brought the package or endorse the package to this stage, but because I'm concerned about the product risk of project delays projects that are obviously important to the community.
+[02:18:23] And we suffer right a list of them there 2026 projects as well as once we were hoping to get started in 2027 economic development related their recreation and amenities related.
+[02:18:35] I do prefer the staff alternative approach that staff have advised maybe a possibility of of addressing these issues in the 2027 to 2036 financial plan. However, I do recognize we do have some time to play with here.
+[02:18:52] And my most my main concern is I don't want to delay to weather into the spring. I don't think that's a good idea. We're going to have to be busy to pull this off with as few risks as possible as optimally as possible.
+[02:19:04] Finally, staff, however, have also acknowledged that we're in an anomaly having this budget being presented to us in election year. I think all of us recognize that.
+[02:19:15] So I'm reluctantly wanting to to oppose this motion at this time. Mary Eason. Thank you.
+[02:19:23] Council.
+[02:19:24] Thanks. Thanks for bringing this forward. I agree with the intent of this motion. I share many of the same questions that I believe underscore why this is being brought forward.
+[02:19:36] But I do have concerns about the breadth of the scope of the questions that are being posed in our ability to really integrate them into a budget in the time that's that's that we have in front of us.
+[02:19:47] I see and I'm really feeling that the time constraint and the fact that this is really not our budget as a council and I'm struggling with that as well.
+[02:19:56] However, I think I'm also going to personally be opposing this motion. However, I would like these questions to be to come through at the beginning of the next budget process for 2028, which will really be our first budget as a council that will really be able to own and move forward.
+[02:20:16] Okay, with that, with that, I'd like to call the motion to question all in favor. All opposed.
+[02:20:26] Motion fails. Thanks so much.
+[02:20:29] Yeah, we had counselor pro counselor Ellis, council Velkamp and counselor Roscoe and counselor Anderson in opposition.
+[02:20:41] Thank you so much.
+[02:20:44] With that, did someone want to bring a motion to the floor.
+[02:20:50] I'm prepared to move.
+[02:20:54] Maybe a point of order.
+[02:20:56] Will we be splitting the staff recommendation can we split it into separate items. Yeah.
+[02:21:02] I'm prepared to move the staff recommendation one around the general operating special operating capital budgets being included in the 2027 2036 financial plan as presented in the report from financial services.
+[02:21:15] Do you have a seconder counselor pro.
+[02:21:24] I think we've got a bit of a time here so all in favor.
+[02:21:37] You didn't hear the.
+[02:21:39] Okay, so the motion is the recommended staff motion in front of us here. And so we're splitting it out into separate motions. And so we're looking, we have a motion and seconded for number one direct staff to include the general operating special operating and capital budgets in the 2027 2036 financial plan as presented in the report from financial services dated
+[02:21:58] December, first, 2026.
+[02:22:02] Call the question.
+[02:22:04] Is that recommended.
+[02:22:06] Yeah, yeah, council member.
+[02:22:08] Yeah, can I speak to it briefly.
+[02:22:10] That's great.
+[02:22:12] I appreciate the presentation from staff appreciating this is really our first time as a group, being able to walk through the details of this budget. I see that especially the general operating special operating and capital budgets have items that are deemed critical or contracted or asset management contributions that are really important to move forward.
+[02:22:33] Given the limited time we've had exposure to this. I feel comfortable moving this staff recommendation in consideration of time. I'm going to close off commentary on that.
+[02:22:49] Call the question all in favor.
+[02:22:53] Those opposed.
+[02:22:59] I just wanted to clarify because I think your handers went up a bit like you're in favor of that motion.
+[02:23:03] Yeah, thank you.
+[02:23:05] So counselor dejardin and Mary Easton opposed.
+[02:23:09] I would like.
+[02:23:12] Yeah, which I like to move. Number two.
+[02:23:16] Counselor Ellis, this is a conflict. Still, thank you so much.
+[02:23:21] We have a mover council Anderson, do a seconder.
+[02:23:26] Counsel pro.
+[02:23:29] I'm going to call to question all in favor.
+[02:23:33] I don't number two.
+[02:23:35] Any opposed.
+[02:23:39] All in favor.
+[02:23:42] Counsel dejardin Mary Easton opposed motion carries.
+[02:23:46] And will someone bring number three.
+[02:23:55] Do we have a mover for item number three.
+[02:24:00] Counsel Belkamp. Thank you very much. Seconded.
+[02:24:02] Counsel Anderson.
+[02:24:08] All in favor.
+[02:24:12] Opposed.
+[02:24:14] Counsel dejardin Mary Easton oppose.
+[02:24:16] Motion carries.
+[02:24:18] All right. That wraps it up.
+[02:24:20] Thank you.
+[02:24:22] Great.
+[02:24:24] Great work, everyone. Thank you for coming out tonight.
+[02:24:26] Really appreciate it.
+[02:24:29] Yeah. Tremendous effort.
+[02:24:30] And good work.
+[02:24:33] So with that, I am going to.
+[02:24:36] Call.
+[02:24:40] Terminate, terminate this meeting. Do I have a mover?
+[02:24:43] To terminate counselors move to terminate counselor Ellis seconded.
+[02:24:47] Counsel Proskow.
+[02:24:48] All in favor. Okay.
+[02:24:49] Thank you.
+
