@@ -181,14 +181,13 @@
    "s": "money",
    "tier": "lead",
    "date": "2026-12-01",
-   "head": "Council keeps 11.6% property tax rise in draft, rejects mayor's delay and 6.6% cap",
-   "dek": "The draft 2027 budget would mean about $382 more in property tax a year for an average Squamish home. On December 1, at a noon special meeting, council voted 5 to 2 to move it forward after turning down Mayor Sean Easton's motion to delay it to March. At the 6 p.m. regular meeting, council voted 4 to 3 against the mayor's motion to cap the increase at 6.6%. The budget is not final yet.",
+   "head": "Council says no twice as mayor tries to shrink 11.6% tax rise",
+   "dek": "Squamish property taxes are on track to go up about 11.6% next year, or about $382 for an average home. On December 1, Mayor Sean Easton tried twice to lower that, and council voted him down both times. Nothing is final yet.",
    "gist": [
-    "Squamish council voted to keep the draft 2027 budget moving, and it needs 11.6% more property tax money than this year.",
-    "For an average home that is about $382 more a year, and staff say most of it pays for costs already committed, like wages, police and transit.",
-    "At noon, the mayor's motion to wait until March and ask residents first failed 2 to 5.",
-    "At 6 p.m., the mayor swapped his 0% motion for a cap of 6.6%. It failed 4 to 3: Easton, DesJardins and Prosko for; Andersen, Ellis, Perreault and Veltkamp against.",
-    "The budget is not final, and staff hope to hold a public information night in about two weeks."
+    "The plan for next year collects about 11.6% more in property tax. For an average home, that's about $382 more a year, or $32 a month.",
+    "The mayor asked to hold off until March and hear from residents first. Council said no, 5 to 2.",
+    "Later that night, he asked to keep the rise to 6.6% or less. Council said no again, 4 to 3.",
+    "It's not final. A public information night is expected in about two weeks, before the holidays."
    ],
    "glance": [
     {
@@ -198,33 +197,28 @@
     },
     {
      "level": "mid",
-     "k": "Tax revenue rise",
-     "v": "11.6% more in 2027"
+     "k": "Tax rise in the plan",
+     "v": "About 11.6%"
     },
     {
      "level": "mid",
-     "k": "Delay motion",
-     "v": "Failed 2 to 5"
+     "k": "Wait until March?",
+     "v": "No, 5 to 2"
     },
     {
      "level": "mid",
-     "k": "6.6% cap motion",
-     "v": "Failed 3 to 4"
+     "k": "Keep it to 6.6%?",
+     "v": "No, 4 to 3"
     },
     {
      "level": "mid",
-     "k": "Budget vote",
-     "v": "Passed 5 to 2"
-    },
-    {
-     "level": "mid",
-     "k": "Info night",
-     "v": "In about 2 weeks, date not set"
+     "k": "Your say",
+     "v": "Info night in about 2 weeks"
     }
    ],
    "bars": {
     "rates": {
-     "title": "Proposed 2027 utility rate increases, per cent",
+     "title": "Other bills going up in 2027, per cent",
      "rows": [
       {
        "label": "Sewer",
@@ -246,10 +240,10 @@
      "note": "Source: District of Squamish, December 1, 2026 special council meeting"
     },
     "split": {
-     "title": "The $6.3 million property tax increase for 2027, $ millions",
+     "title": "Where the extra $6.3 million in property tax goes, $ millions",
      "rows": [
       {
-       "label": "Committed or outside council's control",
+       "label": "Already locked in (wages, police, transit, debt)",
        "v": 3.6,
        "say": "$3.6M",
        "hl": true
@@ -263,7 +257,7 @@
      "note": "Source: The Squamish Reporter, November 30, 2026; the rest of the increase is our arithmetic"
     },
     "history": {
-     "title": "Property tax revenue increase, per cent",
+     "title": "How much more property tax the District collects each year, per cent",
      "rows": [
       {
        "label": "2026 adopted",
@@ -276,7 +270,7 @@
        "say": "13%"
       },
       {
-       "label": "2027 draft, Dec 1",
+       "label": "2027 plan, as of Dec 1",
        "v": 11.6,
        "say": "11.6%",
        "hl": true
@@ -285,12 +279,12 @@
      "note": "Sources: Squamish Chief (2026 budget; July 2026 reader letter citing the last council's plan); District of Squamish, December 1, 2026 meeting"
     }
    },
-   "take": "The 2027 budget is not final: staff plan a public budget information night in about two weeks, and you can read the draft now on the District's Let's Talk Budget 2027 page.",
-   "body": "[[glance]]\n\n**Updated December 2:** this story first covered only the noon special meeting. It now includes the 6 p.m. regular meeting, where council voted 4 to 3 against Mayor Easton's motion to cap the 2027 increase at 6.6%.\n\nSquamish council met twice on December 1. At a noon special meeting, council voted 5 to 2 to move forward the draft 2027 to 2036 financial plan, the District's 10 year budget. It needs 11.6% more property tax money in 2027, about $382 more a year for an average home. Council first turned down Mayor Sean Easton's motion to delay the budget to March. At the 6 p.m. regular meeting, council also voted down the mayor's motion to cap the increase at 6.6%.\n\nStaff build the draft budget each fall in workshops with council. This year the election came in the middle of those workshops, so the new council saw the whole draft for the first time at this meeting.\n\n## What it means for you\n\nThe $382 is for an average home, which staff based on a $1.2 million assessment, about $32 a month. Any increase applies to the total the District collects, so individual bills could still change ([The Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/)). In 2026 the rise was [12.8% ($6.4 million), also about $382 for the average taxpayer](https://www.squamishchief.com/highlights/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524). Property taxes funded [27% of the District's General Operating and Capital Plan in 2026](https://letstalksquamish.ca/budget-2027).\n\n- Read the draft on the District's [Let's Talk Budget 2027 page](https://letstalksquamish.ca/budget-2027).\n- Staff see a small window for a public budget information night in about two weeks, before the holidays. No date or place has been announced.\n- Utility increases are separate: water 1.8%, sewer 8.8%, garbage 8.3%. Utility rate bylaws come up [December 8](/meetings/2026-12-08-special/) and [December 15](/meetings/2026-12-15-regular/).\n\n[[bars rates]]\n## Who voted how\n\nAt the noon [special council meeting](/meetings/2026-12-01-special/):\n\n- Delay to March 2027: failed 2 to 5. [Mayor Sean Easton](/council/sean-easton/) moved it and [Councillor Janice DesJardins](/council/janice-desjardins/) seconded it. Councillors [Eric Andersen](/council/eric-andersen/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/) voted against.\n- Operating and capital budgets: passed 5 to 2. Easton and DesJardins voted against.\n- New or expanded services and staff: passed 4 to 2. Easton and DesJardins voted against. Ellis was out of the room for this vote because of a conflict of interest linked to her job at Housing Squamish. In October, staff said service level changes previously endorsed or deemed critical [totalled $711,000 for 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n- One time projects: passed. Easton and DesJardins voted against. In October, staff said that if all were endorsed, they would total [$14.1 million, with $5.5 million in 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n\nAt the 6 p.m. [regular council meeting](/meetings/2026-12-01-regular/):\n\n- Cap the 2027 property tax increase at 6.6%: failed 3 to 4. [Mayor Sean Easton](/council/sean-easton/), [Janice DesJardins](/council/janice-desjardins/) and [Laura Prosko](/council/laura-prosko/) voted for it. [Eric Andersen](/council/eric-andersen/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/) and [Shaun Veltkamp](/council/shaun-veltkamp/) voted against. Easton brought this motion in place of his earlier notice of motion for a 0% increase, which was not voted on. It asked staff for a revised budget with an increase of no more than 6.6%, allowing for costs already committed, while keeping services at least as good as in 2026. [Watch the vote](https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3414s).\n\n## The debate\n\nThe delay would also have held a public town hall on value for tax dollars and asked District employees for ideas to save money. Easton said staff had explained why costs are going up, but residents tell him they do not see the value. DesJardins said the budget was built for the last council and three more months would show residents they were heard. Both [ran on no tax increases](https://www.squamishreporter.com/2026/09/14/desjardins-squamish-council-platform/). Easton won with [3,681 votes to Jenna Stoner's 3,506](https://squamish.ca/government-and-administration/council/election/), on [45.33% turnout](https://www.squamishchief.com/local-news/update-official-squamish-election-results-confirm-sean-easton-as-mayor-12906562).\n\nAndersen said lasting savings and good public engagement take time. Veltkamp said reorganizing without a plan would not be responsible. One councillor suggested bringing these questions into the 2028 budget, which would be the first budget this council builds from the start.\n\nAt the evening meeting, Easton said residents tell him they are not getting good value for their taxes. DesJardins said savings can be found, and Prosko suggested putting off the yearly payment into the asset management reserve, the District's savings for repairing roads, pipes and buildings. Staff said a 6.6% target would take about as much work as a 0% one and would delay other work until at least March. The four councillors against spoke about strain on staff, project delays and cutting savings for future repairs. Ellis said she wants council to set tax increase targets starting in 2028.\n\n## The numbers\n\nThe draft calls for about [$61 million in property tax revenue, up $6.3 million, with $3.6 million already committed or outside council's control](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/).\n\n[[bars split]]\nStaff named wages, the RCMP contract, transit and debt on the new public works building, which has a [$37 million budget, with up to $20.2 million in borrowing approved in 2023](https://squamish.ca/yourgovernment/projects-and-initiatives/facilities/public-works/). A July reader letter said the last council's plan had [projected 13% for 2027 and 12.9% for 2028](https://www.squamishchief.com/opinion/squamish-letter-the-pain-is-yourssquamish-business-owner-blasts-districts-double-digit-tax-hikes-12525456). In mid November, [Easton's motion described the draft as needing 10.4%](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416); we found no explanation for the change.\n\n[[bars history]]\nStaff also brought back a revised community safety package: a needs study in 2027, a community safety plan in 2028, a new community liaison officer focused on homelessness downtown, $50,000 a year in bridge funding for outreach groups and $30,000 more for encampment cleanup. In September, staff had proposed [$580,000 for safety and housing work, about 1.1% or roughly $35 for the average taxpayer](https://www.squamishreporter.com/2026/09/27/squamish-budget-proposes-580000-for-encampment-response/). Staff also want a new labour relations advisor, citing about 30 open grievances (formal workplace disputes).\n\nIn spring 2026, council put [tax money from Woodfibre LNG (liquefied natural gas) into reserves rather than operations. The LNG tax came in $5.8 million above the $1.5 million expected](https://www.squamishchief.com/local-news/squamish-council-amends-10-year-financial-plan-boosts-reserves-with-woodfibre-lng-tax-windfall-12189221).\n\n## What comes next\n\n- At the [regular meeting that evening](/meetings/2026-12-01-regular/), the mayor's 0% motion was replaced by a 6.6% cap, which failed 3 to 4. The draft 2027 budget now goes to public input and then back to council. Staff had said they [\"cannot determine at this time whether a $0 operating budget tax revenue increase is achievable by March 31st, 2027\" and estimated a full review would take about a year](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/). Municipalities [must adopt a balanced budget and cannot run a deficit](https://www.squamishchief.com/local-news/squamish-council-previews-debate-over-mayors-proposal-to-scrap-2027-budget-13035079).\n- The budget bylaw needs three readings and adoption. The financial plan must come before the tax rate bylaw, [which must be adopted before May 15](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). In 2026, council adopted the 10 year plan [in January](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416).\n\nWatch the [noon meeting](https://www.youtube.com/watch?v=S6C-BwenVBo) and the [evening meeting](https://www.youtube.com/watch?v=sjVJDC1B6TI) on YouTube. More on [property taxes](/issues/property-taxes/).",
+   "take": "It's not final: a public information night is expected in about two weeks, and you can read the plan now on the District's Let's Talk Budget 2027 page.",
+   "body": "[[glance]]\n\n**Updated December 2:** our first version only covered the noon meeting and missed the mayor's 6.6% motion at the evening meeting. It's added now. Thanks to the readers who flagged it.\n\n## What happened\n\n**At noon,** the mayor asked council to put the budget on hold until March, hold a town hall, and ask District staff for ways to save money. That lost 5 to 2. Council then voted 5 to 2 to keep the budget moving as it stands.\n\n**At 6 p.m.,** the mayor dropped his original idea of no tax increase at all. Instead he asked staff to rework the budget so the increase is 6.6% or less, without cutting services. That lost 4 to 3.\n\n## Who voted how\n\n[[table votes]]\n\nProsko is the swing vote: she was against waiting, but for a lower cap.\n\nAt the noon meeting, council also approved the rest of the budget plan, with Easton and DesJardins voting against each part:\n\n- The day to day and building budgets: passed 5 to 2.\n- New or bigger services and new staff: passed 4 to 2. Ellis left the room because of her job at Housing Squamish. In October, staff put these at [about $711,000 for 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n- One time projects: passed. In October, staff said these could total [$14.1 million, with $5.5 million in 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n\n## Why the mayor wanted it lower\n\nEaston said people tell him they don't feel they get good value for their taxes. DesJardins said savings can be found, and that this budget was built for the last council. Prosko suggested putting off this year's payment into the District's savings for fixing roads, pipes and buildings. Easton and DesJardins both [ran on no tax increases](https://www.squamishreporter.com/2026/09/14/desjardins-squamish-council-platform/).\n\n## Why most of council said no\n\nStaff said a 6.6% target would take about as much work as 0%, and would push other work back until at least March. Andersen said real savings take time. Veltkamp said reorganizing without a plan wouldn't be responsible. Others worried about project delays and dipping into savings meant for future repairs. Ellis said she wants council to set tax targets starting with the 2028 budget, the first one this council builds from scratch.\n\n## Where the money goes\n\nThe plan collects about [$61 million in property tax, up $6.3 million. About $3.6 million of that is already locked in or out of council's hands](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/), like staff wages, the RCMP contract, transit and the loan for the new [public works building](https://squamish.ca/yourgovernment/projects-and-initiatives/facilities/public-works/).\n\n[[bars split]]\nFor comparison, taxes went up [12.8% this year, also about $382 for an average home](https://www.squamishchief.com/highlights/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524). In mid November, the mayor's motion said the plan needed [10.4%](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). We haven't found out why it's now 11.6%.\n\n[[bars history]]\nThe plan also includes a new community safety package: a study next year, a safety plan in 2028, a new staff member focused on homelessness downtown, $50,000 a year for outreach groups and $30,000 more for cleaning up encampments.\n\n## Your other bills\n\nWater, sewer and garbage are billed separately, and those are going up too: sewer 8.8%, garbage 8.3% and water 1.8%. Council votes on those [December 8](/meetings/2026-12-08-special/) and [December 15](/meetings/2026-12-15-regular/).\n\n[[bars rates]]\n## What it means for you\n\nThe $382 is for an average home assessed at about $1.2 million. Your own bill could go up more or less, depending on your home's value ([The Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/)).\n\n- **Read the plan:** the District's [Let's Talk Budget 2027 page](https://letstalksquamish.ca/budget-2027).\n- **Have your say:** staff expect a public information night in about two weeks, before the holidays. No date or place yet.\n\n## What comes next\n\nCouncil has to pass the budget and set tax rates [before May 15](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). By law, the District [can't run a deficit](https://www.squamishchief.com/local-news/squamish-council-previews-debate-over-mayors-proposal-to-scrap-2027-budget-13035079), so any cut to the tax rise has to come from savings or other fees.\n\nWatch the [noon meeting](https://www.youtube.com/watch?v=S6C-BwenVBo) and the [evening meeting](https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3414s) on YouTube. More on [property taxes](/issues/property-taxes/).",
    "visual": {
     "type": "big",
     "big": "11.6%",
-    "small": "Property tax revenue rise in draft 2027 budget"
+    "small": "Property tax rise in the 2027 plan"
    },
    "src": [
     "Tuesday, December 1, 2026 special (noon) and regular (6 p.m.) council meetings (District of Squamish)",
@@ -307,7 +301,7 @@
     7.3
    ],
    "researched": true,
-   "social": "About $382 more a year on an average Squamish home. That is what the draft 2027 budget would add to property tax, and council voted 5 to 2 on Tuesday to keep it moving.\n\nAt the noon meeting, the mayor's bid to wait until March failed 2 to 5. At the 6 p.m. meeting, his motion to cap the increase at 6.6% failed 4 to 3 (Easton, DesJardins and Prosko for). The budget is not final. Who voted how and what comes next:",
+   "social": "Your property tax will likely go up about 11.6% next year, about $382 more for an average home.\n\nMayor Easton tried twice on Tuesday to lower it. Council said no both times: 5 to 2 on waiting until March, and 4 to 3 on keeping it to 6.6% or less. Nothing is final yet. Who voted how:",
    "share": 4,
    "auto": true,
    "poll": {
@@ -359,7 +353,63 @@
     }
    ],
    "og": "council-moves-2027-budget-11-6-tax-rise.png",
-   "updated": "2026-12-02"
+   "updated": "2026-12-02",
+   "og_v": 5,
+   "tables": {
+    "votes": {
+     "caption": "How each council member voted on December 1",
+     "head": [
+      "",
+      "Wait until March?",
+      "Keep it to 6.6% or less?"
+     ],
+     "rows": [
+      [
+       "[Mayor Sean Easton](/council/sean-easton/)",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "[Janice DesJardins](/council/janice-desjardins/)",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "[Laura Prosko](/council/laura-prosko/)",
+       "No",
+       "Yes"
+      ],
+      [
+       "[Eric Andersen](/council/eric-andersen/)",
+       "No",
+       "No"
+      ],
+      [
+       "[Sarah Ellis](/council/sarah-ellis/)",
+       "No",
+       "No"
+      ],
+      [
+       "[Luc Perreault](/council/luc-perreault/)",
+       "No",
+       "No"
+      ],
+      [
+       "[Shaun Veltkamp](/council/shaun-veltkamp/)",
+       "No",
+       "No"
+      ],
+      [
+       "Result",
+       "Lost 2 to 5",
+       "Lost 3 to 4"
+      ]
+     ],
+     "hl": [
+      2
+     ]
+    }
+   }
   },
   {
    "slug": "stoner-leads-howe-sound-biosphere",
