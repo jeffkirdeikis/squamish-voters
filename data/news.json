@@ -409,7 +409,11 @@
       2
      ]
     }
-   }
+   },
+   "checked_meetings": [
+    "2026-12-01-special@2026-12-02T15:10:12.017Z",
+    "2026-12-01-regular@2026-12-02T18:53:32.334Z"
+   ]
   },
   {
    "slug": "stoner-leads-howe-sound-biosphere",

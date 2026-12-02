@@ -133,16 +133,28 @@ const SOURCES = {
     const KIND = { regular: 'council meeting', cow: 'council workshop (Committee of the Whole, no final votes)', hearing: 'public hearing', inaugural: 'inaugural council meeting', special: 'special council meeting' };
     const day = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-CA', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
     const out = [];
-    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
-      const m = readJson(path.join(dir, f));
-      if (!m || m.status === 'cancelled' || m.closed_only) continue;
+    const all = fs.readdirSync(dir).filter((x) => x.endsWith('.json')).map((f) => readJson(path.join(dir, f))).filter((m) => m && m.status !== 'cancelled' && !m.closed_only);
+    const stories = readJson(path.join(ROOT, 'data', 'news.json'), { stories: [] }).stories || [];
+    for (const m of all) {
       const kind = KIND[m.type] || 'council meeting', more = ['Full meeting page', `/meetings/${m.id}/`];
-      // Skip the results item when a story dated on or after the meeting already covers it (written by hand from the video).
-      const covered = (readJson(path.join(ROOT, 'data', 'news.json'), { stories: [] }).stories || []).some((st) => st.more?.[1] === `/meetings/${m.id}/` && st.date >= m.date);
+      // Two meetings on one day (Dec 1 2026: a noon budget meeting, then the 6 p.m. meeting where the mayor's 6.6% motion
+      // failed) get ONE results story, written only once both are summarized. A story about the first alone went out the
+      // next morning and missed the bigger vote. We wait up to 2 days for the other summary, or until it's marked not streamed.
+      const sibs = all.filter((x) => x.date === m.date && x.id !== m.id);
+      const waiting = sibs.filter((x) => !x.summary && !x.no_stream && Date.now() < Date.parse(`${x.date}T23:59:00-08:00`) + 2 * 864e5);
+      const dayMeets = [m, ...sibs.filter((x) => x.summary)].sort((a, b) => String(a.time || '').localeCompare(String(b.time || '')));
+      // Skip the results item when a story dated on or after the meeting already covers any meeting that day (written by hand from the video).
+      const covered = stories.some((st) => dayMeets.some((x) => st.more?.[1] === `/meetings/${x.id}/`) && st.date >= m.date);
       if (m.summary && !covered && m.date >= recent && m.date <= t) {
-        const S = m.summary, dec = (m.decisions || []).filter((d) => !d.consent_agenda && d.result !== 'info');
-        out.push({ key: `meet-result-${m.id}`, source: 'meetings', label: `${day(m.date)} ${kind} (District of Squamish)`, url: m.minutes_url || m.video_url || m.agenda_url, more, title: `What council decided on ${day(m.date)}`, date: m.date,
-          text: `This is what Squamish council decided at its ${kind} on ${day(m.date)}. It is newsworthy: write it up as a council story, section "council" unless the main decision is clearly about money, housing or getting around.\n\n${S.headline}\n\n${(S.key_points || []).map((x) => '- ' + x).join('\n')}\n\n${(S.explainer || []).join('\n\n')}\n\nDecisions:\n${dec.map((d) => `- ${d.title} (${d.result}): ${d.what}`).join('\n')}` });
+        if (waiting.length) { log(`holding ${m.id}: waiting for the ${waiting.map((x) => x.id).join(', ')} summary first`); continue; }
+        if (dayMeets[0].id !== m.id) continue; // one item per day, made by the day's first meeting
+        const both = dayMeets.length > 1, at = (x) => (x.time ? ` at ${x.time} (24 hour clock)` : '');
+        const part = (x) => { const S = x.summary, dec = (x.decisions || []).filter((d) => !d.consent_agenda && d.result !== 'info');
+          return `${both ? `=== ${KIND[x.type] || 'council meeting'}${at(x)}, page /meetings/${x.id}/, video ${x.video_url || 'none'} ===\n` : ''}${S.headline}\n\n${(S.key_points || []).map((k) => '- ' + k).join('\n')}\n\n${(S.explainer || []).join('\n\n')}\n\nDecisions:\n${dec.map((d) => `- ${d.title} (${d.result}): ${d.what}`).join('\n')}`; };
+        const main = both ? dayMeets.find((x) => x.type === 'regular') || dayMeets[dayMeets.length - 1] : m;
+        out.push({ key: both ? `meet-result-day-${m.date}` : `meet-result-${m.id}`, source: 'meetings', label: `${day(m.date)} ${both ? 'council meetings' : kind} (District of Squamish)`, url: main.minutes_url || main.video_url || main.agenda_url, more: ['Full meeting page', `/meetings/${main.id}/`], title: `What council decided on ${day(m.date)}`, date: m.date,
+          meetings: dayMeets.map((x) => `${x.id}@${x.generated?.at || ''}`),
+          text: `This is what Squamish council decided ${both ? `at its ${dayMeets.length} meetings` : `at its ${kind}`} on ${day(m.date)}. It is newsworthy: write it up as ${both ? 'ONE council story covering every meeting that day, saying plainly which vote happened at which meeting, leading with the most important decision of the day whichever meeting it came from, and linking each meeting page' : 'a council story'}, section "council" unless the main decision is clearly about money, housing or getting around.\n\n${dayMeets.map(part).join('\n\n')}` });
       } else if (!m.summary && (m.agenda_items || []).length && m.date >= t && m.date <= soon) {
         out.push({ key: `meet-agenda-${m.id}`, source: 'meetings', label: `${day(m.date)} ${kind} agenda (District of Squamish)`, url: m.agenda_url, more, title: `Agenda posted for the ${day(m.date)} ${kind}`, date: t,
           text: `The District of Squamish has posted the agenda for its ${kind} on ${day(m.date)}${m.time ? ' at ' + m.time + ' (24 hour clock)' : ''}, ${m.place || 'Council Chambers, Municipal Hall'}. Meetings are open to the public and streamed on the District's YouTube channel. Write it as a preview of what council will decide (this is not a routine meeting notice; skip only if every item is routine paperwork). Section "council" unless one item clearly dominates. Use the meeting date as the visual if nothing bigger stands out.${m.has_public_hearing ? ' It includes a public hearing where residents can speak.' : ''}\n\nOverview: ${m.preview || ''}\n\nAgenda items:\n${m.agenda_items.map((a) => `- ${a.plain}${a.for_you ? ' For residents: ' + a.for_you : ''}${(a.facts || []).length ? ' Facts: ' + a.facts.join('; ') : ''}`).join('\n')}\n\nOFFICIAL AGENDA TEXT (for exact details: venue, ceremony, how to watch or take part):\n${(() => { try { return fs.readFileSync(path.join(dir, 'raw', `${m.id}-agenda.txt`), 'utf8').slice(0, 7000); } catch { return ''; } })()}` });
@@ -252,6 +264,7 @@ const SYSTEM = `You write short local news for Squamish Voters, an independent, 
 You get one item from a public source. Decide whether Squamish residents would want to know about it, and if so write a short story in your own words.
 Rules:
 - Use only facts in the source text. Never add facts, guesses, quotes or numbers that are not there.
+- Never publish a gap about something that has already happened. Do not write that a result, vote or decision is "not confirmed", "unknown", "not yet reported" or "still to come" when it has already taken place: leave that part out entirely. (Dec 2 2026: a story said the evening budget vote was "not confirmed", and readers took the whole story as wrong.)
 - Neutral and factual. No opinion, no praise or blame, no "big test", no predictions, no calls to action except practical ones (a deadline, how to apply, a road closure).
 - Plain words a 12-year-old could follow. Canadian spelling. Short sentences.
 - Never use em dashes or en dashes. Avoid hyphenated compound words where a plain phrase works. Spell out abbreviations (except B.C., BC in party or agency names, RCMP).
@@ -538,6 +551,63 @@ function storyVisuals(d) {
 
 const news = readJson(NEWS_FILE);
 let publishedCount = 0;
+
+// ---------- keep stories current when a meeting they link to is summarized ----------
+// Dec 2 2026: the budget story linked the 6 p.m. meeting and said its result was "not confirmed". The meeting bot
+// had the result a few hours later (the 6.6% cap failed 4 to 3), but nothing went back to the story. Now every
+// recent story that links a meeting page is checked once per summary of that meeting, and updated in plain words
+// with an "Updated" line when the summary adds or changes facts. Jeff gets an email for every update.
+const REFRESH = `You keep a published local news story on Squamish Voters current. You get the story as it stands and the summary of a council meeting the story links to, which came out after the story was written.
+Decide whether the meeting summary changes the story: a result the story says is unknown or still to come, a vote the story doesn't have, a fact the story now gets wrong, or a big decision the story's readers would expect to find. If nothing a reader needs is missing or wrong, set changed to false and leave the other fields empty.
+If it does, rewrite only what needs to change and keep everything else word for word, including links, [[...]] lines, section headings and the story's voice:
+- body: the full new body. Right after any [[glance]] line, put one line "**Updated <Month day>:** <one plain sentence saying what was added or fixed>". Replace any line that says a result is unknown. Say plainly which vote happened at which meeting. Link the meeting page (/meetings/<id>/).
+- head, dek, social, gist (exactly 4 sentences), glance (3 to 5 tiles, k under 5 words, v under 60 characters): new versions only if the old ones are now incomplete or misleading, otherwise return them unchanged.
+- note: one sentence for the editor on what changed.
+Rules: use only facts in the story and the summary. Plain words a 12 year old could follow, Canadian spelling, short sentences, no em or en dashes, neutral, no opinion.`;
+const REFRESH_SCHEMA = { type: 'object', additionalProperties: false, required: ['changed', 'note', 'head', 'dek', 'social', 'gist', 'glance', 'body'],
+  properties: { changed: { type: 'boolean' }, note: { type: 'string' }, head: { type: 'string' }, dek: { type: 'string' }, social: { type: 'string' }, body: { type: 'string' },
+    gist: { type: 'array', items: { type: 'string' } }, glance: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['k', 'v'], properties: { k: { type: 'string' }, v: { type: 'string' } } } } } };
+async function refreshStories() {
+  const since = new Date(Date.now() - 10 * 864e5).toISOString().slice(0, 10);
+  const meets = Object.fromEntries(fs.readdirSync(path.join(ROOT, 'data', 'meetings')).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(ROOT, 'data', 'meetings', f)))
+    .filter((m) => m && m.summary && m.generated?.at && m.date >= since).map((m) => [m.id, m]));
+  const updates = [];
+  let calls = 0;
+  for (const st of news.stories.filter((s) => s.date >= since)) {
+    const linked = [...new Set([...(`${st.body || ''} ${st.more?.[1] || ''}`).matchAll(/\/meetings\/([0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z]+)\//g)].map((x) => x[1]))].filter((id) => meets[id]);
+    for (const id of linked) {
+      const m = meets[id], tag = `${id}@${m.generated.at}`;
+      if ((st.checked_meetings || []).includes(tag)) continue;
+      if (calls >= 3) break; // a few per pass, so one big summary can't stall the news
+      calls++;
+      try {
+        const S = m.summary, dec = (m.decisions || []).filter((d) => !d.consent_agenda && d.result !== 'info');
+        const r = await claudeJson({ system: REFRESH, schema: REFRESH_SCHEMA, effort: 'medium', maxTokens: 16000,
+          content: `Today is ${today()}.\n\nSTORY (published ${st.date}, /news/${st.slug}/)\nHeadline: ${st.head}\nDek: ${st.dek}\nSocial: ${st.social || ''}\nGist: ${JSON.stringify(st.gist || [])}\nGlance: ${JSON.stringify((st.glance || []).map(({ k, v }) => ({ k, v })))}\n\nBody:\n${st.body || ''}\n\nMEETING SUMMARY: ${m.type} council meeting ${m.date}${m.time ? ' at ' + m.time : ''}, page /meetings/${m.id}/, video ${m.video_url || 'none'}\n${S.headline}\n\n${(S.key_points || []).map((k) => '- ' + k).join('\n')}\n\n${(S.explainer || []).join('\n\n')}\n\nDecisions:\n${dec.map((d) => `- ${d.title} (${d.result}): ${d.what}`).join('\n')}` });
+        st.checked_meetings = [...(st.checked_meetings || []).filter((x) => !x.startsWith(id + '@')), tag];
+        if (!r.changed || !clean(r.body)) { log(`refresh ${st.slug} with ${id}: no change`); continue; }
+        const oldHead = st.head;
+        st.body = String(r.body).replace(/\s*[—–]\s*/g, ', ').trim();
+        for (const k of ['head', 'dek']) if (clean(r[k])) st[k] = clean(r[k]);
+        if (clean(r.social)) st.social = String(r.social).replace(/\s*[—–]\s*/g, ', ').trim().slice(0, 600);
+        if ((r.gist || []).length === 4) st.gist = r.gist.map(clean);
+        const g = (r.glance || []).filter((x) => x.k && x.v).slice(0, 5).map((x) => ({ level: 'mid', k: clean(x.k), v: clean(x.v) }));
+        if (g.length >= 2) st.glance = g;
+        st.updated = today();
+        if (st.head !== oldHead && st.og?.endsWith('.png')) { st.og = ogImage(st) || st.og; st.og_v = (st.og_v || 4) + 1; }
+        updates.push({ st, m, note: clean(r.note), oldHead });
+        log(`refreshed ${st.slug} with ${id}: ${r.note}`);
+      } catch (e) { log(`refresh ${st.slug} with ${id} failed: ${e.message}`); calls--; }
+    }
+  }
+  if (calls) writeJson(NEWS_FILE, news);
+  const to = process.env.NEWS_REVIEW_TO;
+  if (!updates.length || !to || !process.env.RESEND_API_KEY) return;
+  const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ from: process.env.EMAIL_FROM, to: [to], subject: `Squamish Voters: ${updates.length === 1 ? 'a story was' : updates.length + ' stories were'} updated with new meeting results`,
+      text: updates.map((u) => `${u.st.head}${u.st.head !== u.oldHead ? `\n(was: ${u.oldHead})` : ''}\n${ORIGIN}/news/${u.st.slug}/\nFrom the ${u.m.date} ${u.m.type} meeting: ${u.note}\nIf you shared it on Facebook, the post's text may need the same change.`).join('\n\n') }) }).catch((e) => ({ ok: false, statusText: e.message }));
+  log(r.ok ? 'story update email sent' : `story update email failed: ${r.statusText}`);
+}
 async function publishApproved() {
 const REMOVED = new Set(readJson(path.join(ROOT, 'api', '_removed.json'), { slugs: [] }).slugs || []); // stories taken down by hand
 const approved = (await sql`SELECT * FROM sv_news WHERE status = 'approved' ORDER BY decided_at`).filter((r) => !REMOVED.has(r.draft?.slug));
@@ -548,6 +618,7 @@ for (const r of approved) {
     slug, s: d.section, tier: { big: 'lead', normal: 'card', brief: 'brief' }[d.weight] || 'card', date: it.date && it.date <= today() ? it.date : today(),
     head: d.head, dek: d.dek, ...((d.gist || []).length ? { gist: d.gist.slice(0, 4).map(clean).filter(Boolean) } : {}), ...storyVisuals(d), ...(d.take ? { take: esc(d.take) } : {}), ...(d.body ? { body: d.body } : {}),
     ...(d.visual_big ? { visual: { type: 'big', big: d.visual_big, small: d.visual_small } } : {}),
+    ...((it.meetings || []).length ? { checked_meetings: it.meetings } : {}), // already written from these summaries; refreshStories skips them
     src: [it.label, it.url], ...(it.more ? { more: it.more } : {}), ...((d.review_scores || []).length ? { review_scores: d.review_scores } : {}), ...(d.researched ? { researched: true } : {}), ...(d.social ? { social: d.social } : {}), ...(d.share ? { share: Math.min(5, Math.max(1, Math.round(d.share))) } : {}), auto: true, ...(d.areas && d.areas.length ? { areas: d.areas } : {}),
     // The vote under the story (build.mjs pollHtml): answer keys a, b, c, d; readers' own answers get x keys in the database.
     ...(d.poll && clean(d.poll.q) && (d.poll.options || []).length >= 2 ? { poll: { q: clean(d.poll.q), options: d.poll.options.slice(0, 4).map((o, i) => ({ key: 'abcd'[i], label: clean(o.label), means: clean(o.means) })) } } : {}),
@@ -578,6 +649,8 @@ publishedCount += approved.length;
 }
 await publishApproved(); // anything approved by hand since the last pass
 const AUTO = process.env.NEWS_APPROVAL !== '1';
+// Words that mean the draft is publishing a hole: a result it says it doesn't have yet.
+const UNSURE = /\bwe (have not|haven't|could not|couldn't|did not|didn't) (yet )?(confirm|find out|verify|see)|\b(results?|outcomes?|votes?|decisions?)\b[^.]{0,60}\b(not|un)\s*(yet\s*)?(confirmed|known|reported|clear|available)\b|\b(not|un)\s*(yet\s*)?(confirmed|known|reported)\b[^.]{0,40}\b(results?|outcomes?|votes?|decisions?)\b/i;
 
 // ---------- 2. scan for new items ----------
 const [{ n: known }] = await sql`SELECT count(*)::int AS n FROM sv_news`;
@@ -612,11 +685,14 @@ for (const i of fresh) {
     }
     Object.assign(d, await findPhotos(d));
     const token = crypto.randomBytes(18).toString('base64url');
-    const auto = AUTO && !i.tip; // tips come from anyone, so they always wait for Jeff's OK
+    // A draft that admits a result is missing never goes out on its own: it waits for Jeff's OK by email.
+    const unsure = UNSURE.test([d.head, d.dek, d.take, d.social, d.body, ...(d.gist || [])].join(' \n'));
+    if (unsure) log('held for review (says a result is unconfirmed):', d.head);
+    const auto = AUTO && !i.tip && !unsure; // tips come from anyone, so they always wait for Jeff's OK
     const status = auto ? 'approved' : 'pending';
     await sql`INSERT INTO sv_news (id, source, source_url, title, status, token, item, draft, decided_at) VALUES (${id}, ${i.source}, ${i.url}, ${i.title}, ${status}, ${token}, ${JSON.stringify(i)}, ${JSON.stringify(d)}, ${auto ? new Date().toISOString() : null})
       ON CONFLICT (id) DO UPDATE SET status = EXCLUDED.status, token = EXCLUDED.token, draft = EXCLUDED.draft, decided_at = EXCLUDED.decided_at`;
-    drafted.push({ id, token, item: i, draft: d });
+    drafted.push({ id, token, item: i, draft: d, hold: unsure });
     draftedHeads.push(`${d.head}. ${String(d.dek || '').slice(0, 200)}`);
     log('drafted:', d.head);
   } catch (e) { log('draft failed:', i.title, e.message); failures.push({ i, msg: String(e.message || e).slice(0, 400) }); }
@@ -633,7 +709,8 @@ for (const f of failures) {
       text: `The News scanner has failed to write this story 3 passes in a row (about 30 minutes), so nothing new is publishing for it.\n\nStory: ${f.i.title}\nSource: ${f.i.label} ${f.i.url}\nError: ${f.msg}\n\nLogs: https://github.com/jeffkirdeikis/squamish-voters/actions/workflows/news.yml\nAsk Claude to look at it.` }) }).catch((e) => ({ ok: false, statusText: e.message }));
   log(r.ok ? `alarm emailed: ${f.i.title}` : `alarm email failed: ${r.statusText}`);
 }
-const toEmail = drafted.filter((r) => !AUTO || r.item.tip);
+const toEmail = drafted.filter((r) => !AUTO || r.item.tip || r.hold);
 if (toEmail.length) await emailDrafts(toEmail);
 if (AUTO) await publishApproved(); // straight onto the site this pass
+await refreshStories();
 log(`done: ${publishedCount} published, ${drafted.length} drafted`);
