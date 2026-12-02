@@ -238,5 +238,348 @@
   }
  ],
  "agenda_hash": "9a69dac8702e03cf",
- "agenda_checked": "2026-12-01T02:52:27.928Z"
+ "agenda_checked": "2026-12-01T02:52:27.928Z",
+ "summary": {
+  "headline": "On December 1, 2026, Squamish council voted 4 to 3 against Mayor Easton's motion to ask staff for a revised 2027 budget that would cap the property tax increase at 6.6%.",
+  "key_points": [
+   "Mayor Easton replaced his earlier proposal for a 0% property tax increase in 2027 with a motion to cap the increase at 6.6%. It failed. Mayor Easton and Councillors DesJardins and Prosko voted for it. Councillors Perreault, Ellis, Andersen and Veltkamp voted against it.",
+   "According to Councillor Ellis, the draft 2027 budget now going out for public input shows a property tax revenue increase of at least 11.6%. That number is not final.",
+   "Council gave final approval to new business licence rules for co-living (homes where people rent rooms and share living space). Mayor Easton stepped out because of a conflict of interest.",
+   "Council also asked staff for reports 6 and 12 months from now on how the co-living rules are working, including parking, neighbourhood effects and fire safety.",
+   "Council gave final approval to a rezoning (changing what can be built or done on a piece of land) at 38320 Westway Avenue in Valleycliffe, so the whole house can become a child care centre.",
+   "Council gave three readings to a bylaw that fixes mistakes in District fees, including a cemetery fee and a Brennan Park rental fee, and adds a $900 yearly family pass for Brennan Park.",
+   "Council agreed to send a letter to MP Patrick Weiler asking for help to repair the Darrell Bay tide monitoring station, which stopped working.",
+   "Council recognized the 16 Days of Activism Against Gender-Based Violence and gave $250 for a holiday tree at the Squamish Adventure Centre."
+  ],
+  "explainer": [
+   "The biggest debate was about the 2027 budget. At the November 17 meeting, Mayor Easton gave notice of a motion asking staff to rewrite the draft budget with no property tax increase over 2026. Staff wrote a memo on how long that would take and what it would cost. At this meeting, Mayor Easton put forward a different motion instead. It asked staff to bring back a budget with a property tax increase of no more than 6.6%, allowing for costs already committed, subject to public input, while keeping services at least as good as in 2026.",
+   "Mayor Easton said residents tell him they are not getting good value for their taxes and that the District is in financial trouble. Councillor DesJardins said residents need relief and that savings can be found. Councillor Prosko supported the motion and suggested putting off the yearly payment into the asset management reserve (savings to repair and replace roads, pipes and buildings).",
+   "Staff told council that a 6.6% target would take about the same amount of work as a 0% target and would delay other staff work until at least March. Councillors Perreault, Andersen, Veltkamp and Ellis voted against. They spoke about strain on staff, delays to projects such as public safety and infrastructure planning, the risk of cutting savings for future repairs, and higher costs from delays. Several said they would rather set tax targets through council's upcoming strategic plan and next year's budget. Councillor Ellis said she wants council to set targets for tax increases starting in 2028.",
+   "With the motion defeated, the draft 2027 budget goes ahead through the public input process council approved earlier that day, and then comes back to council for decisions.",
+   "On co-living, Councillor DesJardins asked for reports at 6 and 12 months on how many co-living licences are issued, where, how many rooms, effects on parking and neighbourhoods, and any fire safety concerns, along with options to change the rules if needed. Council supported this without opposition."
+  ]
+ },
+ "decisions": [
+  {
+   "title": "Motion to cap the 2027 property tax increase at 6.6%",
+   "what": "Squamish council voted against Mayor Easton's motion asking staff to bring back a revised draft 2027 budget with a property tax increase of no more than 6.6%. The vote was 4 to 3, with Councillors Perreault, Ellis, Andersen and Veltkamp opposed. The motion replaced the mayor's earlier notice of motion for a 0% increase, which was not voted on.",
+   "why_it_matters": "It shapes how much property taxes may rise in 2027, and staff said the extra budget work would have delayed other District projects until at least March.",
+   "for_you": "According to Councillor Ellis, the draft 2027 budget still shows a property tax revenue increase of at least 11.6%, which is not final.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "failed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "no",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "no",
+    "luc-perreault": "no",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "no"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Budget and taxes",
+   "related_q": [
+    {
+     "q": "q7",
+     "yes_is": 1
+    }
+   ],
+   "positions": [
+    {
+     "id": "sean-easton-s-a708c1",
+     "yes_is": 1
+    },
+    {
+     "id": "laura-prosko-s-b6e420",
+     "yes_is": 1
+    },
+    {
+     "id": "janice-desjardins-s-3967e2",
+     "yes_is": 1
+    },
+    {
+     "id": "janice-desjardins-o-bdcf66",
+     "yes_is": 1
+    }
+   ],
+   "timestamp": "00:56:54",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3414s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Final approval of new business licence rules for co-living",
+   "what": "Squamish council adopted (gave final approval to) changes to the Business Licence Bylaw that update the rules for co-living, where people rent rooms and share living space. Mayor Easton stepped out because he is a director of a non-profit with an interest in a property that has co-living, and Councillor Andersen chaired this part.",
+   "why_it_matters": "It sets the licence rules for renting out rooms in shared homes, a new kind of housing for Squamish.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "recused",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Housing",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:41:00",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=2460s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Reports on how the co-living rules are working",
+   "what": "Squamish council asked staff for a report 6 months after the co-living rules took effect and a full report at 12 months. The reports will cover how many co-living applications and licences there are, where and how many rooms, parking and neighbourhood effects, and any fire safety concerns about room limits, with options to change the rules if needed. Councillor DesJardins moved it and Councillor Prosko seconded it.",
+   "why_it_matters": "Neighbours and renters will get public information on whether the new co-living rules cause parking or safety problems.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "recused",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Housing",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:43:47",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=2627s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Rezoning for a child care centre at 38320 Westway Avenue",
+   "what": "Squamish council adopted (gave final approval to) a rezoning at 38320 Westway Avenue in Valleycliffe so the house can be used entirely as a child care centre. The home already has a licensed home child care for 16 children aged 2 and a half to 5. The owner met the one condition by agreeing to pay for crosswalk improvements at Westway Avenue and Juniper Crescent.",
+   "why_it_matters": "It could add child care spaces in a town that staff say is below its child care target, though the owner is not required to add them.",
+   "for_you": "Affects the area around Westway Avenue and Juniper Crescent in Valleycliffe. Staff received 44 public comments: 43 for and 1 against.",
+   "areas": [
+    "valleycliffe"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Child care",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:27:44",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=1664s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Fixing mistakes in the District fees bylaw",
+   "what": "Squamish council gave first, second and third readings to a bylaw that fixes an error where changes council asked for earlier were left out of the fees bylaw. It sets a cemetery fee at $600 instead of $6,000, lowers a Brennan Park rental fee from $124 to $93.50, adds a 12 month Brennan Park family pass for $900, and lets business licence fees take effect in time for early online payment. It comes back for final approval at the next regular meeting.",
+   "why_it_matters": "It sets some fees residents pay for recreation, cemetery services and business licences.",
+   "for_you": "A 12 month Brennan Park family pass would cost $900. Staff said no wrong fees were charged.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "brennan-park"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Fees",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:18:38",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=1118s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Letter asking for repair of the Darrell Bay tide monitoring station",
+   "what": "Squamish council agreed that Mayor Easton will send a letter to MP Patrick Weiler before December 23, 2026, asking for urgent help to repair the Darrell Bay tide monitoring station. Mayor Easton said the station, normally run by Fisheries and Oceans Canada, stopped working and is no longer funded.",
+   "why_it_matters": "The station helps the District track high tides, which caused flooding during recent king tides.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "flood-protection"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Flooding",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:50:14",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3014s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Urban forest strategy update received",
+   "what": "Squamish council received a staff memo on the Urban Forest Management Strategy after Councillor Andersen pulled it from the consent agenda to talk about it. He said public input runs January to March, with a survey, mapping, tree nominations, youth activities, pop ups and an open house, and that the Let's Talk Squamish page is already live.",
+   "why_it_matters": "Residents can help shape how the District looks after trees and forests in town.",
+   "for_you": "Public input on the urban forest strategy runs January to March.",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Environment",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:52:10",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3130s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Recognizing the 16 Days of Activism Against Gender-Based Violence",
+   "what": "Squamish council formally recognized November 25 to December 10, 2026, as the 16 Days of Activism Against Gender-Based Violence. Councillor Prosko brought it forward and Councillor DesJardins seconded it. Councillor Prosko noted that a local support group will hold a vigil on December 6 at 5 p.m.",
+   "why_it_matters": "",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Community",
+   "related_q": [
+    {
+     "q": "q34",
+     "yes_is": 1
+    }
+   ],
+   "positions": [],
+   "timestamp": "00:12:57",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=777s",
+   "votes_source": "video"
+  },
+  {
+   "title": "$250 for a holiday tree at the Squamish Adventure Centre",
+   "what": "Squamish council voted to give $250 from the 2026 council contingency fund as a donation for a holiday tree at the Squamish Adventure Centre. Councillor Prosko brought it forward.",
+   "why_it_matters": "",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "likely",
+   "consent_agenda": false,
+   "topic": "Community",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "01:23:00",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=4980s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Consent agenda: minutes and correspondence",
+   "what": "Squamish council approved the consent agenda (routine items passed together in one vote), including minutes of the November 17 and November 24 meetings and a letter received for information.",
+   "why_it_matters": "",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": true,
+   "topic": "Routine business",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:17:36",
+   "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI&t=1056s",
+   "votes_source": "video"
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=sjVJDC1B6TI",
+ "transcript": true,
+ "generated": {
+  "at": "2026-12-02T18:53:32.334Z",
+  "model": "claude-opus-5-5",
+  "from": "meeting video’s automatic captions and the agenda"
+ },
+ "promise_updates": []
 }
