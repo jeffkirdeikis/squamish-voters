@@ -66,6 +66,154 @@
  ],
  "stories": [
   {
+   "slug": "downtown-squamish-fire-third-winnipeg",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Downtown building fire at Third and Winnipeg; RCMP investigates",
+   "dek": "The smoke seen across Squamish on Wednesday night took 34 firefighters about two hours to put out, and no nearby homes or buildings were affected.",
+   "gist": [
+    "A building caught fire at Third Avenue and Winnipeg Street downtown around 9 p.m. on Wednesday, December 2.",
+    "Smoke could be seen across town, and 34 firefighters had the fire out by about 11 p.m.",
+    "No nearby homes or buildings were harmed, and the RCMP is investigating, but no cause or details about the building have been released.",
+    "Winnipeg Street was closed between Third and Fourth avenues for a time, and people were asked to stay away from the area."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Call to out",
+     "v": "9 p.m. to about 11 p.m., Dec. 2"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Third Avenue and Winnipeg Street"
+    },
+    {
+     "level": "mid",
+     "k": "Crew",
+     "v": "34 firefighters, 6 trucks and vehicles"
+    },
+    {
+     "level": "mid",
+     "k": "Nearby buildings",
+     "v": "None affected"
+    },
+    {
+     "level": "mid",
+     "k": "Investigation",
+     "v": "RCMP"
+    }
+   ],
+   "bars": {
+    "crew": {
+     "title": "Squamish Fire Rescue members, compared with this fire",
+     "rows": [
+      {
+       "label": "Total listed in 2024 (at least)",
+       "v": 67,
+       "say": "67 or more"
+      },
+      {
+       "label": "Paid on call and volunteer",
+       "v": 50,
+       "say": "More than 50"
+      },
+      {
+       "label": "Full time firefighters",
+       "v": 13,
+       "say": "13"
+      },
+      {
+       "label": "Fire chiefs",
+       "v": 3,
+       "say": "3"
+      },
+      {
+       "label": "At the Dec. 2 fire",
+       "v": 34,
+       "say": "34",
+       "hl": true
+      }
+     ],
+     "note": "District of Squamish, Our Fire Rescue Team (2024 figures); Squamish Chief, Dec. 3, 2026. The on call bar shows 50 because the District lists more than 50; the total of at least 67 (more than 50, plus 13, plus 3) is our arithmetic."
+    },
+    "calls": {
+     "title": "Squamish Fire Rescue calls per year",
+     "rows": [
+      {
+       "label": "2015",
+       "v": 726,
+       "say": "726"
+      },
+      {
+       "label": "2019",
+       "v": 730,
+       "say": "730"
+      },
+      {
+       "label": "2020",
+       "v": 692,
+       "say": "692"
+      },
+      {
+       "label": "2021",
+       "v": 945,
+       "say": "945"
+      },
+      {
+       "label": "District's stated yearly average",
+       "v": 1200,
+       "say": "More than 1,200",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief, 2016; Squamish Reporter, Aug. 16, 2022; District of Squamish. 2016 to 2018 are not reported. The last bar is the District's stated average of more than 1,200 incidents a year; it counts incidents, not calls, and gives no year."
+    }
+   },
+   "take": "No police appeal for witnesses has been reported for this fire, but anyone who saw it or has video can contact Squamish RCMP; no file number has been released.",
+   "body": "[[glance]]\n\n## What happened\n\nSquamish Fire Rescue was called to a building fire at Third Avenue and Winnipeg Street at about 9 p.m. on Wednesday, Dec. 2, and the fire was out by about 11 p.m.\n\nSmoke from the fire could be seen from many parts of town. No other homes or buildings close by were affected. Winnipeg Street was closed between Third Avenue and Fourth Avenue for a time, and people were asked to stay away from the area.\n\n## What police have said\n\nThe RCMP is investigating. Reports so far have not said what kind of building burned, whether anyone was hurt, how much damage was done or what caused the fire. The [Squamish Chief](https://www.squamishchief.com/local-news/rcmp-investigating-structure-fire-in-downtown-squamish-13087735) says it has asked police for more details.\n\nNo police appeal for witnesses has been reported for this fire, but anyone who saw it or has video can contact Squamish RCMP. No file number has been released.\n\n## Who responded\n\nChristina Moore of the District of Squamish said the fire department sent:\n\n- 34 firefighters\n- 6 fire trucks and other department vehicles\n\nIn 2024 the District listed 13 full time firefighters, more than 50 paid on call and volunteer members and 3 fire chiefs, according to its [fire rescue team page](https://squamish.ca/public-safety-services/fire-rescue/our-fire-rescue-team/). That adds up to at least 67 people, so 34 is about half (our arithmetic). The department was founded in 1912 as an all volunteer department and serves about 29,500 people. It [hires paid on call firefighters](https://www.squamishreporter.com/2023/08/28/squamish-fire-rescue-hiring-paid-on-call-firefighters-3/) from among permanent residents.\n\n[[bars crew]]\nThe District says the department handles [more than 1,200 incidents a year on average](https://squamish.ca/public-safety-services/fire-rescue/our-fire-rescue-team/). Calls were 726 in 2015, and only 69 of those were fire calls, according to the [Squamish Chief](https://www.squamishchief.com/local-news/non-fire-calls-increase-as-squamish-grows-3346312). There were 945 calls in 2021, according to the [Squamish Reporter](https://www.squamishreporter.com/2022/08/16/squamish-to-have-12-full-time-firefighters-in-2023/).\n\n[[bars calls]]\n## Other recent fires\n\nThis is at least the second fire police are investigating in nine days. A November 23 fire at a business in the 1800 block of Mamquam Road in Garibaldi Estates was [treated as a possible arson](https://www.richmond-news.com/bc-news/possible-arson-investigation-underway-at-squamish-business-13051660), and police asked for dashcam or video footage under file 2026-10289. Cloudburst Cafe had small fires on two mornings in a row, and crews were called again at 4:33 a.m. on November 24. Nobody has said any of these cases are connected.\n\nDowntown has seen fires near this corner before:\n\n- September 18, 2026: a fire and propane tank ignitions at the encampment behind Under One Roof, at Third Avenue and Main Street, led the District to [close that site for good](https://www.squamishreporter.com/2026/10/09/district-to-permanently-closes-downtown-squamish-encampment-site/).\n- 2018: a 2 a.m. fire in the 38000 block of Fourth Avenue sent one person to intensive care and spread to a house next door where eight people lived. Third Avenue between Winnipeg and Victoria was closed during that response ([Squamish Chief](https://squamishchief.com/news/local-news/updated-one-person-in-hospital-with-serious-injuries-after-large-house-fire-on-4th-avenue-1.23351416)).\n- April 2019: a fire near Third Avenue and Vancouver Street destroyed a building with a cannabis grow operation and led to an [evacuation order](https://dailyhive.com/vancouver/structure-fire-evacuation-downtown-squamish-april-2019). Police and fire later said it was [not suspicious](https://www.nsnews.com/local-news/downtown-squamish-grow-op-fire-deemed-not-suspicious-3097863).\n\nSee our [policing and safety](/issues/policing-and-safety/) page for more.",
+   "visual": {
+    "type": "big",
+    "big": "34",
+    "small": "Firefighters at the fire, about half the department"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/rcmp-investigating-structure-fire-in-downtown-squamish-13087735"
+   ],
+   "review_scores": [
+    6,
+    7,
+    7,
+    6.7
+   ],
+   "researched": true,
+   "social": "If you saw smoke rising over town Wednesday night, this is where it came from.\n\nA building at Third Avenue and Winnipeg Street caught fire around 9 p.m., and 34 firefighters had it out by about 11 p.m. No nearby homes or buildings were affected. The RCMP is investigating. Here's what police and the District have and haven't said:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/downtown-squamish-fire-third-winnipeg.jpg",
+    "alt": "Downtown Squamish street lined with shops and parked cars under a clear blue sky, with snow-capped Mount Garibaldi in the distance",
+    "caption": "Downtown Squamish, with Mount Garibaldi in the background.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/downtown-squamish-fire-third-winnipeg-2.jpg",
+     "alt": "Granite sign reading Squamish Town Centre beside a road, with the Stawamus Chief rising behind",
+     "caption": "The entrance to downtown Squamish, below the Stawamus Chief.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    }
+   ],
+   "og": "downtown-squamish-fire-third-winnipeg.png"
+  },
+  {
    "slug": "co-living-rules-final-six-month-report",
    "s": "housing",
    "tier": "card",
