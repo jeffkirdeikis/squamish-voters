@@ -66,6 +66,190 @@
  ],
  "stories": [
   {
+   "slug": "council-2027-utility-rates-vote-dec-8",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Council votes Dec. 8 on 2027 water, sewer and garbage rates",
+   "dek": "Council votes Tuesday, Dec. 8 at 6 p.m. on three of four readings of the 2027 water, sewer and garbage rates. A final vote comes at a later meeting.",
+   "gist": [
+    "Squamish council votes Tuesday, December 8 at 6 p.m. on what the District charges for water, sewer and garbage in 2027.",
+    "The 2027 dollar amounts for a typical home are in a staff report with the agenda, and our sources do not give them.",
+    "Staff proposed a 10.3 per cent garbage rise, and in September a councillor moved 8.3 per cent instead, with a final vote on the rates coming at a later meeting.",
+    "There is no public comment time, but you can attend at Municipal Hall, watch online, or call in by phone."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Meeting",
+     "v": "Tue, Dec 8, 6 p.m., Municipal Hall"
+    },
+    {
+     "level": "mid",
+     "k": "Main vote",
+     "v": "2027 water, sewer, garbage rates"
+    },
+    {
+     "level": "mid",
+     "k": "Garbage 2027",
+     "v": "Staff 10.3%; Stoner moved 8.3%"
+    },
+    {
+     "level": "mid",
+     "k": "Public comment",
+     "v": "None on the agenda"
+    }
+   ],
+   "bars": {
+    "garbage": {
+     "title": "Garbage rate rise by year (per cent)",
+     "rows": [
+      {
+       "label": "2025",
+       "v": 5.2,
+       "say": "5.2%"
+      },
+      {
+       "label": "2026",
+       "v": 5.2,
+       "say": "5.2%"
+      },
+      {
+       "label": "2027 staff proposal",
+       "v": 10.3,
+       "say": "10.3%",
+       "hl": true
+      },
+      {
+       "label": "2027 Stoner motion",
+       "v": 8.3,
+       "say": "8.3%"
+      }
+     ],
+     "note": "Sources: Squamish Reporter, December 2024; Squamish Chief, January and September 2026"
+    },
+    "reserves": {
+     "title": "Extra 2027 rises proposed to build reserves (per cent)",
+     "rows": [
+      {
+       "label": "Sewer",
+       "v": 3.4,
+       "say": "3.4%",
+       "hl": true
+      },
+      {
+       "label": "Water",
+       "v": 1.8,
+       "say": "1.8%"
+      },
+      {
+       "label": "Garbage",
+       "v": 0.2,
+       "say": "0.2%"
+      }
+     ],
+     "note": "Source: Squamish Chief, September 2026"
+    },
+    "rises": {
+     "title": "How much utility rates rose in 2026 (per cent)",
+     "rows": [
+      {
+       "label": "Sewer",
+       "v": 7.2,
+       "say": "7.2%",
+       "hl": true
+      },
+      {
+       "label": "Garbage",
+       "v": 5.2,
+       "say": "5.2%"
+      },
+      {
+       "label": "Water",
+       "v": 1.8,
+       "say": "1.8%"
+      }
+     ],
+     "note": "Source: Squamish Chief, January 2026"
+    }
+   },
+   "take": "Council votes on 2027 water, sewer and garbage rates Tuesday, December 8 at 6 p.m.; there is no public comment item, but you can watch on YouTube or call 1-604-449-3026 with access code 2773 519 7595.",
+   "body": "[[glance]]\n\n## What council will decide\n\nSquamish council holds a short special meeting on Tuesday, December 8, with two items.\n\n- **Your 2027 utility rates.** Council votes on what the District charges for water, sewer and garbage in 2027.\n- **A backup seat on the regional board.** Council votes to appoint [Councillor DesJardins](/council/janice-desjardins/) as an alternate representative on the Squamish-Lillooet Regional District Board.\n\nA bylaw passes in steps called readings. Staff recommend first, second and third reading on December 8, and the bylaw needs a final adoption vote at a later meeting. The change is Amendment Bylaw (2027 Utility Rates) No. 3290, 2026, to Fees and Charges Bylaw No. 3185, 2025. The 2026 rates were set the same way ([District minutes](https://squamish.civicweb.net/document/261602/)).\n\n## What was proposed for 2027\n\nIn September, the outgoing council approved bigger 2027 increases than in past years ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-2027-budget-process-council-works-to-save-taxpayers-a-few-bucks-on-totes-12827374)):\n\n- Staff proposed raising garbage rates by 10.3%.\n- Then-councillor Jenna Stoner moved an 8.3% garbage rise instead.\n- Staff recommended a 1.8% water rise, the same as 2026.\n- Staff recommended continued gradual garbage rises from 2027 to 2032.\n\n[[bars garbage]]\nStaff also proposed extra rises to build up reserves, money set aside for future work: 1.8% for water, 3.4% for sewer and 0.2% for garbage.\n\n[[bars reserves]]\nOur sources do not give the combined 2027 total for each fee. The staff report attached to the agenda has the details. The new council, [sworn in November 3](https://www.squamishchief.com/local-news/a-new-era-begins-for-squamish-as-new-council-is-sworn-in-12977130), now casts the votes.\n\n## How rates have climbed\n\nIn 2026, sewer rose 7.2%, garbage 5.2% for all tote sizes and water 1.8% ([Squamish Chief](https://www.squamishchief.com/local-news/update-tough-budget-squamish-council-adopts-first-decade-long-financial-plan-11710524)).\n\n[[bars rises]]\nIn 2025, the flat home water rate went from $500 to $509 and sewer from $635 to $671 ([District of Squamish](https://squamish.ca/assets/2025-budget/Proposed-Utility-Rates.pdf)). Garbage rose 5.2%, with the District pointing to higher fees at the organics facility ([Squamish Reporter](https://www.squamishreporter.com/2024/12/03/district-proposes-increase-in-utility-rates-for-2025/)).\n\n## What the fees pay for\n\nUtility fees cover sewer, water, and curbside garbage, organics and recycling ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)). The rates pay for growth and for replacing aging infrastructure ([2025 utilities insert](https://squamish.ca/assets/2025-budget/2025-Utilities-insert.pdf)). The garbage fund also covers the Squamish Landfill. The District's first financial plan covering 10 years includes big utility rate increases to pay for growth ([Squamish Chief](https://www.squamishchief.com/opinion/editorial-residents-should-brace-for-higher-bills-as-squamish-accomodates-growth-11471967)). Property taxes are separate; see our [property taxes](/issues/property-taxes/) page.\n\n## The regional board seat\n\nThe regional board has 11 members. Squamish's three directors are [Mayor Sean Easton](/council/sean-easton/), [Eric Andersen](/council/eric-andersen/) and [Sarah Ellis](/council/sarah-ellis/). Pemberton Mayor Mike Richman became chair on November 26 ([Squamish-Lillooet Regional District](https://www.slrd.bc.ca/inside-slrd/news-notices/regional-district-board-elects-chair-and-vice-chair-1)). DesJardins won her seat on October 17 with 3,688 votes ([District of Squamish](https://squamish.ca/government-and-administration/council/election/)).\n\n## What the agenda doesn't say\n\n- The 2027 dollar amounts for a typical home, and the 2027 base sewer increase.\n- Whether business rates are part of this bylaw.\n- When the final vote happens, and when new rates show up on bills.\n- Why a backup board member is being named now.\n\n## How to take part\n\n- **When:** Tuesday, December 8, 2026, at 6 p.m.\n- **Where:** Council Chambers, Municipal Hall, 37955 Second Avenue\n- **Open to the public:** yes. No public comment item.\n- **Watch live:** [District of Squamish YouTube streams](https://www.youtube.com/@DistrictofSquamish/streams)\n- **Join online:** WebEx, via the [participating in meetings page](https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/)\n- **Call in:** 1-604-449-3026, access code 2773 519 7595\n- **Agenda and staff report:** [full agenda](https://squamish.civicweb.net/document/272638/)\n- **Our meeting page:** [December 8 special meeting](/meetings/2026-12-08-special/)\n- **Separately, for 2026 bills:** any utility balance unpaid after December 31, 2026 moves to your property taxes as arrears (overdue amounts) and earns daily interest ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 8",
+    "small": "Council votes on 2027 utility rates"
+   },
+   "src": [
+    "Tuesday, December 8, 2026 special council meeting agenda (District of Squamish)",
+    "https://squamish.civicweb.net/document/272638/"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2026-12-08-special/"
+   ],
+   "review_scores": [
+    5.8,
+    6,
+    5.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "District staff proposed raising Squamish garbage rates 10.3 per cent for 2027. In September, then-councillor Jenna Stoner moved 8.3 per cent instead.\n\nThe new council votes on the 2027 water, sewer and garbage rates Tuesday, December 8 at 6 p.m. What was proposed, how rates have climbed, and how to watch or call in:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How should Squamish set 2027 water, sewer and garbage rates?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Keep raising rates steadily as planned",
+      "means": "Bills rise each year to fund growth and repairs."
+     },
+     {
+      "key": "b",
+      "label": "Smaller garbage rise (8.3%, not 10.3%)",
+      "means": "Garbage bills rise less in 2027, with less money for that fund."
+     },
+     {
+      "key": "c",
+      "label": "Skip the extra reserve rises",
+      "means": "Bills rise less now, but savings for future work grow more slowly."
+     },
+     {
+      "key": "d",
+      "label": "Bigger rises now to build savings faster",
+      "means": "Bills rise more now so reserves grow sooner."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/council-2027-utility-rates-vote-dec-8.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/council-2027-utility-rates-vote-dec-8-2.jpg",
+     "alt": "Aerial view of Squamish neighbourhoods spread through a forested valley with snow-capped mountains behind",
+     "caption": "Squamish neighbourhoods and the valley, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    },
+    {
+     "file": "/news/photos/council-2027-utility-rates-vote-dec-8-3.jpg",
+     "alt": "Squamish Town Centre stone marker on a landscaped median with the Stawamus Chief rising behind",
+     "caption": "The Squamish Town Centre sign, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    }
+   ],
+   "og": "council-2027-utility-rates-vote-dec-8.png"
+  },
+  {
    "slug": "woman-65-dies-downtown-house-fire",
    "s": "safety",
    "tier": "card",
