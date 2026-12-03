@@ -66,6 +66,156 @@
  ],
  "stories": [
   {
+   "slug": "co-living-rules-final-six-month-report",
+   "s": "housing",
+   "tier": "card",
+   "date": "2026-12-02",
+   "head": "Squamish co-living homes face a $130 licence. What council checks next",
+   "dek": "Staff reports will track how many co-living homes get licensed, where, how many rooms they have, and the effects on parking, neighbours and fire safety. Council adopted the last co-living bylaw on December 1, with Mayor Sean Easton recused. The sources do not say when existing operators must be licensed, and the final room limit is not confirmed.",
+   "gist": [
+    "Squamish council adopted the last piece of its co-living rules on December 1, a business licence for homes where people rent bedrooms and share space.",
+    "The licence costs $130 a year, rising to $160 in 2027, and lets the District check zoning, health and fire rules.",
+    "Staff will report six months after adoption and again at 12 months on licences, locations, room counts, parking and effects on neighbours.",
+    "No meeting dates are set for the reports, and you can follow the project on the District's Let's Talk Squamish page or write to council."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Licence fee",
+     "v": "$130 a year, $160 in 2027"
+    },
+    {
+     "level": "mid",
+     "k": "First report",
+     "v": "Around June 2027, date not set"
+    },
+    {
+     "level": "mid",
+     "k": "Known projects in March",
+     "v": "2, in duplexes"
+    },
+    {
+     "level": "mid",
+     "k": "Minimum stay",
+     "v": "90 days (March proposal)"
+    },
+    {
+     "level": "mid",
+     "k": "If a unit has six bedrooms",
+     "v": "3 to 6 parking spaces"
+    }
+   ],
+   "bars": {
+    "charges": {
+     "title": "Charges per co-living bedroom, in dollars (proposed, final not confirmed)",
+     "rows": [
+      {
+       "label": "Development cost charges",
+       "v": 11603,
+       "say": "$11,603"
+      },
+      {
+       "label": "Amenity cost charges",
+       "v": 5090,
+       "say": "$5,090"
+      },
+      {
+       "label": "Total",
+       "v": 16693,
+       "say": "$16,693",
+       "hl": true
+      }
+     ],
+     "note": "Source: Squamish Reporter, Oct. 5, 2026. Proposed rates reported the day before the Oct. 6 adoption vote."
+    },
+    "votes": {
+     "title": "Council votes against each co-living bylaw step (number of votes)",
+     "rows": [
+      {
+       "label": "July 21 readings",
+       "v": 1,
+       "say": "6 for, 1 against"
+      },
+      {
+       "label": "Oct. 6 adoption",
+       "v": 1,
+       "say": "5 for, 1 against"
+      },
+      {
+       "label": "Nov. 17 readings",
+       "v": 2,
+       "say": "4 for, 2 against"
+      },
+      {
+       "label": "Dec. 1 adoption",
+       "v": 0,
+       "say": "6 for, 0 against",
+       "hl": true
+      }
+     ],
+     "note": "Source: The Squamish Chief. Each bar counts votes against that step. The Nov. 17 tally is our arithmetic from the reported vote, with the mayor recused."
+    }
+   },
+   "take": "Co-living homes will need a $130 yearly District business licence ($160 in 2027), and staff report back to council about six months after the December 1 adoption.",
+   "body": "[[glance]]\n\nSquamish council adopted the co-living business licence bylaw on December 1. Co-living homes will need a District business licence that costs $130 a year, rising to $160 in 2027. The sources do not say when existing co-living operators must be licensed, whether there is a grace period, or what the penalties are.\n\n## What co-living is and where it is allowed\n\nIn a co-living home, people rent bedrooms and share indoor space and laundry. Before these rules, the zoning bylaw did not define co-living, so these homes were usually treated as houses with a single unit ([Let's Talk Squamish](https://letstalksquamish.ca/co-living)). The definition now also covers rooming and boarding.\n\n- Allowed in the R-1, R-4 and R-5 zones, with up to four dwelling units per lot depending on lot size ([Urban Development Institute](https://udi.org/advocacy/updates/district-of-squamish-co-living-units)). The sources do not describe what these zone codes cover.\n- Not allowed on the Cheekeye Fan, historically treated as a higher hazard area ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-adopts-new-bylaws-to-regulate-co-living-developments-12060866))\n- In March, two co-living projects were running in duplexes, and staff said they drew few complaints ([Squamish Reporter](https://www.squamishreporter.com/2026/03/23/squamish-looks-to-close-zoning-gap-on-co-living-housing/))\n\n## What council will check\n\nIn November, Councillor [Janice DesJardins](/council/janice-desjardins/) raised concerns about how many co-living homes could be built, their impact on established neighbourhoods, a lack of public engagement, parking, and fire safety. On December 1 she moved that staff report six months after adoption (around June 2027) and at 12 months (around December 2027). No meeting dates are set. Councillor [Laura Prosko](/council/laura-prosko/) seconded, and council backed it. The reports must cover:\n\n- Applications received and licences issued\n- Locations and room counts\n- Parking and neighbourhood impacts\n- Any life safety concerns Squamish Fire Rescue finds about room limits\n- Options for changing the rules if needed\n\nCouncillor [Luc Perreault](/council/luc-perreault/) called it \"a small safeguard\" for something new that could have impacts \"we're not thinking of right now.\"\n\n## The vote and the licence\n\nCouncillor [Sarah Ellis](/council/sarah-ellis/) moved adoption at the [December 1 meeting](/meetings/2026-12-01-regular/) and Perreault seconded. It passed unanimously, with the mayor recused. Mayor [Sean Easton](/council/sean-easton/) is a director of DWIFT Housing Society, which has a contract to buy land with a co-living building on it. Councillor [Eric Andersen](/council/eric-andersen/) chaired. Six of the seven council members are new to local government ([CBC](https://www.cbc.ca/news/canada/british-columbia/new-squamish-mayor-council-sworn-in-9.7411065)).\n\nThe licence lets the District check zoning, health authority permits and fire and safety rules. Earlier Chief coverage said staff would bring a new co-living licence category to council in 2027 ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-adopts-new-bylaws-to-regulate-co-living-developments-12060866)). It is unclear whether the December 1 bylaw replaces that plan.\n\n## What the wider rules say\n\n- Parking: at least one space per two bedrooms, and no more than one per bedroom ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-adopts-new-bylaws-to-regulate-co-living-developments-12060866))\n- One bike space per bedroom, at least 25 square metres of shared indoor space and shared laundry per unit ([Squamish Reporter](https://www.squamishreporter.com/2026/10/05/squamish-co-living-development-charges/))\n- The March proposal set a minimum stay of 90 days ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-moves-toward-rules-for-co-living-as-council-debates-what-to-call-it-12060866))\n- Room limit: Chief coverage says staff recommended six bedrooms per unit after review with Squamish Fire Rescue, and also looked at 10 ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-sets-six-month-progress-report-for-new-co-living-housing-rules-12060866)). In November, DesJardins spoke of fire safety \"with 10 units allowed.\" The final limit, 6 or 10, is not confirmed.\n\nThe proposed charges were $11,603 in development cost charges plus $5,090 in amenity cost charges, or $16,693 per bedroom ([Squamish Reporter](https://www.squamishreporter.com/2026/10/05/squamish-co-living-development-charges/)). Final rates are not confirmed. Ellis said the higher charges will make co-living harder to build than before.\n\n[[bars charges]]\n## How it got here\n\n- July 21: three readings, 6 to 1 ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-sets-six-month-progress-report-for-new-co-living-housing-rules-12060866))\n- October 6: zoning and charge bylaws adopted, each 5 to 1. Councillor Chris Pettingill voted against and Mayor Armand Hurford was absent ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-adopts-new-bylaws-to-regulate-co-living-developments-12060866))\n- [November 17](/meetings/2026-11-17-regular/): DesJardins moved to send the issue to strategic planning, saying \"let's do it with our residents, not around them.\" It failed 2 to 4. Ellis then won three readings, 4 to 2, saying the rules try to support housing \"in a community that's facing an extreme housing shortage.\"\n\n[[bars votes]]\n## How to have your say\n\n- Follow the [Let's Talk Squamish](https://letstalksquamish.ca/co-living) project page\n- Write to council: see [Sean Easton](/council/sean-easton/), [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/)\n- Speak when the six month report comes to council, around June 2027\n\nSource: [The Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-sets-six-month-progress-report-for-new-co-living-housing-rules-12060866). More on our [housing page](/issues/housing/).",
+   "visual": {
+    "type": "big",
+    "big": "$130",
+    "small": "Yearly co-living licence fee"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/update-squamish-council-sets-six-month-progress-report-for-new-co-living-housing-rules-12060866"
+   ],
+   "review_scores": [
+    6.2,
+    6.2,
+    6.1,
+    6.7
+   ],
+   "researched": true,
+   "social": "Co-living homes in Squamish, where people rent bedrooms and share indoor space and laundry, will need a District business licence. It costs $130 a year, rising to $160 in 2027.\n\nCouncil adopted the last co-living bylaw on December 1 and asked staff for reports at six and 12 months on parking, neighbours and fire safety. Read what the rules cover, where co-living is allowed and how each council member voted.",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How should Squamish handle co-living housing from here?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Keep the rules and wait for the reports",
+      "means": "The rules stay as they are until staff report about six months after adoption."
+     },
+     {
+      "key": "b",
+      "label": "Make co-living easier to build",
+      "means": "Council would loosen costs or rules so more co-living homes get built."
+     },
+     {
+      "key": "c",
+      "label": "Tighten the rules now",
+      "means": "Council would add limits such as fewer rooms or more parking before the reports."
+     },
+     {
+      "key": "d",
+      "label": "Reopen the rules with public input",
+      "means": "Council would consult residents again and could rewrite the rules."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/co-living-rules-final-six-month-report.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "co-living-rules-final-six-month-report.png",
+   "checked_meetings": [
+    "2026-12-01-regular@2026-12-02T18:53:32.334Z"
+   ]
+  },
+  {
    "slug": "survey-how-you-follow-squamish-council",
    "s": "council",
    "tier": "brief",
