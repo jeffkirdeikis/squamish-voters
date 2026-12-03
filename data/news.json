@@ -66,6 +66,129 @@
  ],
  "stories": [
   {
+   "slug": "pokemon-card-show-returns-jan-9",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Pokémon card show returns Jan. 9 after about 200 turn out downtown",
+   "dek": "A Pokémon card show billed by organizers as Squamish's first drew about 200 people in November and stayed open an extra hour, so a second one is set. It runs Saturday, January 9, 2027, from noon to 4 p.m. at Roundhouse Martial Arts & Fitness, 38147 Cleveland Ave. This time there will be a room just for trading.",
+   "gist": [
+    "A second Pokémon card show comes to downtown Squamish on Saturday, January 9, 2027, from noon to 4 p.m.",
+    "The first show on November 7 drew about 200 people, the organizer says, and stayed open an hour longer than planned.",
+    "The new show adds a separate room where people can only trade cards.",
+    "Entry was free in November, and the price for January has not been announced."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "When",
+     "v": "Sat., Jan. 9, noon to 4 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "38147 Cleveland Ave., 2nd floor"
+    },
+    {
+     "level": "mid",
+     "k": "Hours",
+     "v": "Nov. planned 3, ran 4; Jan. set for 4"
+    },
+    {
+     "level": "mid",
+     "k": "New this time",
+     "v": "A trading only room"
+    },
+    {
+     "level": "mid",
+     "k": "Entry",
+     "v": "Free in Nov.; Jan. not stated"
+    }
+   ],
+   "bars": {
+    "turnout": {
+     "title": "People at Roundhouse events, organizer counts",
+     "rows": [
+      {
+       "label": "Card show, Nov. 7, 2026",
+       "v": 200,
+       "say": "about 200",
+       "hl": true
+      },
+      {
+       "label": "Fight Night, Totem Hall, Mar. 28, 2026",
+       "v": 400,
+       "say": "over 400"
+      }
+     ],
+     "note": "Organizer estimates at different venues, reported by the Squamish Chief, Dec. 3, 2026, and the Squamish Chief via Penticton Herald, April 2026"
+    },
+    "prices": {
+     "title": "Card prices compared (dollars)",
+     "rows": [
+      {
+       "label": "Gengar ex average, TCGplayer",
+       "v": 1.02,
+       "say": "$1.02"
+      },
+      {
+       "label": "Top of Smith's target range",
+       "v": 50,
+       "say": "$5 to $50",
+       "hl": true
+      },
+      {
+       "label": "Card Smith didn't want",
+       "v": 3000,
+       "say": "$3,000"
+      }
+     ],
+     "note": "Cole Smith, quoted in the Squamish Chief, Oct. 27, 2026; Gengar ex average as reported by TCGplayer for November 2026"
+    }
+   },
+   "take": "The second Pokémon card show runs Saturday, January 9, 2027, from noon to 4 p.m. on the second floor of 38147 Cleveland Ave., with a room set aside for trading only.",
+   "body": "[[glance]]\n\n## What's new for January\n\nThe show is for anyone with Pokémon cards: kids of all ages, people with a stack of old cards in a shoebox, people who have never collected but want to start, and avid collectors.\n\nThe big change this time is a separate room set aside only for trading cards, according to organizer Cole Smith. He and his partner Candace Fan own Roundhouse Martial Arts & Fitness, and they are hosting the show at their gym again.\n\nSmith called the first show on November 7 a \"massive success.\" About 200 people came, by the organizer's estimate, and it was so busy it stayed open an hour past the planned closing time. \"People were really looking forward to the next one,\" Smith said ([Squamish Chief](https://www.squamishchief.com/local-news/success-of-first-squamish-pokemon-show-leads-to-january-encore-12941202)).\n\n[[bars turnout]]\n## How the first show worked\n\nThe November show was billed by organizers as Squamish's first Pokémon card show. Smith planned it as a small test. \"The first one, I just kind of want to see how people react to it,\" he said before it opened. A few vendors from the city had already shown interest. Half the space went to vendors and the other half to trading for kids of all ages.\n\nSmith said he wanted cards that locals could afford, at $5, $10, $15, $20 or maybe $50, rather than rare ones. \"I don't want vendors with their $3,000 card,\" he said ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-pokemon-collectible-card-show-on-nov-7-12941202)).\n\n[[bars prices]]\nThat is far from the top of the market. In February 2026, a single Pokémon card sold for $16.492 million, as reported by [Parade](https://parade.com/entertainment/pokemon-trading-card-game-30th-anniversary-record-sale). Cheap cards are still easy to find: a common card from the new 30th Celebration set, a Gengar ex, averaged $1.02 in November, as reported by [TCGplayer](https://seller.tcgplayer.com/blog/top-selling-pok%C3%A9mon-cards-on-tcgplayer-november-2026). In town, the downtown shop [Arrowwood Games](https://arrowwoodgames.com/store) sells Pokémon cards, and [SeaToSky TCG (trading card game)](https://seatoskytcg.com/) is an online card shop based in Squamish.\n\n## Who is behind it\n\nSmith is a former Ultimate Fighting Championship fighter who opened Roundhouse with Fan ([Squamish Chief](https://www.squamishchief.com/in-the-community/ufc-vet-cole-smith-opens-new-martial-arts-studio-in-squamish-7160811)). He was in Grade 4 when Pokémon came out. His mom had kept his old cards in a bin, and he came back to the hobby as an adult \"before the big craze happened,\" so he was able to get \"a lot of the good cards.\" The couple, new parents of a baby daughter, also collect Pokémon stuffed animals when they travel.\n\nSmith credits the marketing for keeping Pokémon popular. \"They had 151 Pokémon, and that was it,\" he said. Then more were added, so each new group of kids gets its own Pokémon to grow up with.\n\n## Where it could go\n\nSmith has said that if one or two small shows prove demand, he would like to move to Totem Hall and hold a larger convention with sports cards and anime collectibles, not just Pokémon. His gym has held its Fight Night at Totem Hall, 1380 Stawamus Rd., which drew over 400 people on March 28, 2026, Smith said ([Squamish Chief via Penticton Herald](https://www.pentictonherald.ca/spare_news/article_fd3c656a-9335-5ce3-9ce2-6909224df2ab.html)). Totem Hall belongs to the Squamish Nation. An older Nation booking page says rentals are for Nation Members only ([Squamish Nation](https://www.squamish.net/divisions/community-services/squamish-valley-operations/administration/)). No date has been given for a Totem Hall card show.\n\nPokémon turns 30 this year, and Guinness World Records says the franchise grossed an estimated $147 billion as of April 2024 ([Guinness World Records](https://www.guinnessworldrecords.com/news/2026/3/best-selling-media-franchise-pokemon-celebrates-its-30th-anniversary)).\n\n## Where and when\n\n- Date: Saturday, January 9, 2027\n- Time: noon to 4 p.m.\n- Place: Roundhouse Martial Arts & Fitness, second floor, 38147 Cleveland Ave., downtown Squamish\n- What's there: a new trading only room (the November show also had vendors; January vendors not stated)\n- Not stated: entry price, vendor sign-up, elevator access to the second floor\n- Vendors: no contact given; Roundhouse lists events on [Eventbrite](https://www.eventbrite.com/o/roundhouse-martial-arts-fitness-69673684513)",
+   "visual": {
+    "type": "big",
+    "big": "Jan. 9",
+    "small": "Pokémon card show, noon to 4 p.m."
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/success-of-first-squamish-pokemon-show-leads-to-january-encore-12941202"
+   ],
+   "review_scores": [
+    6.7,
+    7,
+    6.8,
+    7.8
+   ],
+   "researched": true,
+   "social": "Got a shoebox of old Pokémon cards in the closet, or a kid who can't stop talking about them?\n\nA second downtown Squamish Pokémon card show runs Saturday, Jan. 9, noon to 4 p.m., at 38147 Cleveland Ave. (2nd floor), now with a room just for trading. About 200 people came in November, so many it stayed open an extra hour. November was free. January's price hasn't been announced. What's new and who's behind it:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/pokemon-card-show-returns-jan-9.jpg",
+    "alt": "Downtown Squamish street lined with shops and parked cars, with a snow-capped mountain under a clear blue sky in the distance",
+    "caption": "Downtown Squamish, looking north toward the mountains.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/pokemon-card-show-returns-jan-9-2.jpg",
+     "alt": "Stone marker reading Squamish Town Centre beside a road with flowering shrubs, with the Stawamus Chief granite cliffs behind",
+     "caption": "The Squamish Town Centre sign, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    }
+   ],
+   "og": "pokemon-card-show-returns-jan-9.png"
+  },
+  {
    "slug": "squamish-staff-grievances-hr-budget",
    "s": "council",
    "tier": "card",
