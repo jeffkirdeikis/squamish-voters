@@ -3243,3 +3243,8 @@ html.sv-back .hero-cc .cc-main h1 { text-wrap: balance; }
 }
 .mm-meta span { white-space: nowrap; }
 .mm-sum { margin: 0; font-size: .9rem; line-height: 1.45; color: var(--ink-2); }
+
+/* [[video]] narrated recap in a news story: vertical phone video, centred, never wider than a phone */
+.nw-video{margin:1.5rem auto;max-width:360px}
+.nw-video figcaption{margin-bottom:.5rem;text-align:center}
+.nw-video video{display:block;width:100%;aspect-ratio:9/16;background:#0a2c22;border-radius:14px}
