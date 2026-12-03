@@ -66,6 +66,120 @@
  ],
  "stories": [
   {
+   "slug": "woman-65-dies-downtown-house-fire",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Squamish woman, 65, dies in Third Avenue fire; RCMP seek dashcam video",
+   "dek": "A 65-year-old Squamish woman died after the downtown home she was in caught fire Wednesday night, RCMP say. She was found inside the home in the 38000 block of Third Avenue, at Winnipeg Street. Police, the coroner and fire investigators are looking for the cause.",
+   "gist": [
+    "A 65-year-old Squamish woman died in a house fire downtown on Wednesday night, December 2.",
+    "No other homes were affected, and the area was fully open again by December 3.",
+    "Expect police at the home on Third Avenue over the next few days.",
+    "Anyone with dashcam or security video, or who saw the fire, can call Squamish RCMP at 604-892-6100."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Who died",
+     "v": "Squamish woman, 65"
+    },
+    {
+     "level": "mid",
+     "k": "Fire Rescue responded",
+     "v": "9:08 p.m., Wed. Dec. 2"
+    },
+    {
+     "level": "mid",
+     "k": "Crews",
+     "v": "34 firefighters, 6 vehicles"
+    },
+    {
+     "level": "mid",
+     "k": "Tips to RCMP",
+     "v": "604-892-6100"
+    },
+    {
+     "level": "mid",
+     "k": "Smoke alarms",
+     "v": "Cut risk of dying in a home fire by 54%"
+    }
+   ],
+   "bars": {
+    "response": {
+     "title": "Who responded to the Third Avenue fire, Dec. 2",
+     "rows": [
+      {
+       "label": "Firefighters",
+       "v": 34,
+       "say": "34",
+       "hl": true
+      },
+      {
+       "label": "Fire trucks and vehicles",
+       "v": 6,
+       "say": "6"
+      },
+      {
+       "label": "Ambulances",
+       "v": 2,
+       "say": "2"
+      }
+     ],
+     "note": "Source: Squamish Chief (District of Squamish and BC Emergency Health Services figures)."
+    },
+    "deaths": {
+     "title": "Fire deaths in B.C. in 2022, by type of fire",
+     "rows": [
+      {
+       "label": "Structure fires",
+       "v": 52,
+       "say": "52 deaths",
+       "hl": true
+      },
+      {
+       "label": "All other fires",
+       "v": 34,
+       "say": "34 deaths"
+      }
+     ],
+     "note": "Source: Cranbrook Daily Townsman, 2023. All other fires is our arithmetic (86 minus 52)."
+    }
+   },
+   "take": "If you have dashcam or security video of the fire, or saw it, call Squamish RCMP at 604-892-6100; expect police at the home over the next few days.",
+   "body": "[[glance]]\n\n## What happened\n\nA 65-year-old Squamish woman has died after the house she was in, at Third Avenue and Winnipeg Street, caught fire on Wednesday night, December 2, RCMP said in a news release [reported by the Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-woman-65-dies-in-downtown-house-fire-13087735). She was found inside the downtown home. Squamish Fire Rescue and BC Ambulance Service crews tried to save her, but she died at the scene. Police have not said whether the fire is suspicious.\n\n## How you can help\n\n- Police want surveillance video, dashcam video or witnesses of the fire.\n- If you saw something or know something, call Squamish RCMP at 604-892-6100.\n- Expect to see police in the area and at the home in the 38000 block of Third Avenue over the next few days.\n\n## The fire and the response\n\n- 9:08 p.m.: Squamish Fire Rescue responded, [CBC News reported](https://www.cbc.ca/news/canada/british-columbia/house-fire-squamish-third-avenue-9.7447013) (the Chief said about 9 p.m.).\n- 9:09 p.m.: BC Emergency Health Services got a call about a building fire.\n- About 11 p.m.: the fire was out and the scene under control.\n\nSix fire trucks and fire department vehicles, and 34 firefighters, fought the blaze, according to the District's Christina Moore. Two ambulances went to the home. No one was taken to hospital. No other homes or buildings nearby were affected.\n\n[[bars response]]\nWinnipeg Street was closed between Third and Fourth Avenues for a time. The area was fully open again on December 3.\n\n## Who is investigating\n\nSquamish RCMP, the BC Coroners Service, Squamish Fire Rescue and fire investigators will work out what caused the fire and whether any crime was committed. The coroner looks into all unnatural, sudden and unexpected, unexplained or unattended deaths in the province. Because the investigation is open, the coroner says it cannot share more.\n\nAs of December 3, officials have not shared the woman's name, whether anyone else lived in the home, where or how the fire started, how much damage was done, or when they will give an update.\n\n## Fire deaths and smoke alarms\n\nIn 2021, the BC Office of the Fire Commissioner recorded 9,166 fires of all kinds and 59 fire deaths, according to its [annual report](https://www2.gov.bc.ca/assets/gov/public-safety-and-emergency-services/public-safety/fire-safety/fire-reporting/office_of_the_fire_commissioner_2021_annual_report.pdf). In 2022, B.C. had 3,287 structure fires, and structure fires caused 52 of the 86 fire deaths that year, [the Cranbrook Daily Townsman reported](https://www.cranbrooktownsman.com/news/fire-related-deaths-in-b-c-up-207-since-2018-according-to-latest-data/). The two years come from different sources, so they should not be compared directly.\n\n[[bars deaths]]\nSquamish has lost residents to house fires before. Mélissande Thomas, who was hurt in a June 28 fire at a downtown Squamish home, died that August, [the Chief reported on Aug. 7, 2018](https://www.squamishchief.com/local-news/woman-injured-in-downtown-squamish-house-fire-dies-3080887).\n\nThe [District of Squamish says](https://squamish.ca/public-safety-services/fire-rescue/firesafety/) smoke alarms cut the risk of dying in a home fire by more than half (54 per cent). It advises:\n\n- Test smoke alarms at least once a month by pushing the test button.\n- Replace all smoke alarms when they are 10 years old.\n\nMore local safety news: [policing and safety](/issues/policing-and-safety/).",
+   "visual": {
+    "type": "big",
+    "big": "604-892-6100",
+    "small": "Squamish RCMP line for video or witnesses"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/update-squamish-woman-65-dies-in-downtown-house-fire-13087735"
+   ],
+   "review_scores": [
+    6.8,
+    7.4,
+    7.7,
+    7.8
+   ],
+   "researched": true,
+   "social": "Were you near Third Avenue and Winnipeg Street around 9 p.m. on Wednesday? A 65-year-old Squamish woman died in the house fire there.\n\nPolice, the coroner and fire investigators are looking into the cause, and RCMP want dashcam or security video. Call Squamish RCMP at 604-892-6100. No other homes were affected and the area is open again. What we know so far and how the night unfolded:",
+   "share": 4,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/woman-65-dies-downtown-house-fire.jpg",
+    "alt": "Main street in Squamish with snowy peaks behind",
+    "caption": "Downtown Squamish.",
+    "credit": "Damieng (English Wikipedia), CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "og": "woman-65-dies-downtown-house-fire.png"
+  },
+  {
    "slug": "pokemon-card-show-returns-jan-9",
    "s": "community",
    "tier": "card",
