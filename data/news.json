@@ -66,6 +66,537 @@
  ],
  "stories": [
   {
+   "slug": "squamish-eagle-season-when-where-to-look",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Squamish counted 1,397 eagles last January. Here's when and where to look",
+   "dek": "Volunteers counted 1,397 bald eagles in Squamish last January, the most since 2007, and the birds are back for the winter. Tourism Squamish shares the best times and places to look and how to watch without disturbing them. There are also ways to help count this season.",
+   "gist": [
+    "Bald eagles spend the winter along the rivers in Squamish, and last January volunteers counted 1,397 of them.",
+    "Early morning and mid afternoon are the best times to look, and Eagle Run Dyke and Tenderfoot Creek Hatchery are good places to watch.",
+    "Keep your distance, leave drones at home, stay on the dykes and keep dogs on a leash so the eagles keep coming back.",
+    "Register ahead to help count on Sunday, January 3, 2027 (expected, not yet announced), or visit Cheakamus Centre's viewing day on January 2."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Best times",
+     "v": "Early morning, and 2:30 to 3:30 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Viewing day",
+     "v": "Jan. 2, 2027, Cheakamus Centre"
+    },
+    {
+     "level": "mid",
+     "k": "Record count",
+     "v": "3,769 eagles, Jan. 9, 1994"
+    },
+    {
+     "level": "mid",
+     "k": "Count area",
+     "v": "About 20 zones, 64+ km"
+    },
+    {
+     "level": "mid",
+     "k": "Eagle park",
+     "v": "755 hectares, no winter access"
+    }
+   ],
+   "bars": {
+    "counts": {
+     "title": "Bald eagles counted each January, 2023 to 2026",
+     "rows": [
+      {
+       "label": "2023",
+       "v": 916,
+       "say": "916"
+      },
+      {
+       "label": "2024",
+       "v": 996,
+       "say": "996"
+      },
+      {
+       "label": "2025",
+       "v": 1288,
+       "say": "1,288"
+      },
+      {
+       "label": "2026",
+       "v": 1397,
+       "say": "1,397",
+       "hl": true
+      }
+     ],
+     "note": "Source: Squamish Environment Society. The Coast Reporter reports 17 zones were counted in 2025. In 2026 a washout blocked the north zone."
+    },
+    "record": {
+     "title": "Bald eagles counted: record, 40 year average and 2026",
+     "rows": [
+      {
+       "label": "Record, 1994",
+       "v": 3769,
+       "say": "3,769"
+      },
+      {
+       "label": "40 year average",
+       "v": 1320,
+       "say": "1,320"
+      },
+      {
+       "label": "2026",
+       "v": 1397,
+       "say": "1,397",
+       "hl": true
+      }
+     ],
+     "note": "Sources: Tourism Squamish (1994 record), Squamish Environment Society (40 year average, 2026 count)."
+    }
+   },
+   "take": "Watch from the dykes with dogs on a leash, and register ahead if you want to help with the January eagle count.",
+   "body": "[[glance]]\n\nOn January 4, 2026, volunteers at the 40th Brackendale Winter Eagle Count found [1,397 bald eagles](https://www.squamishenvironment.ca/results-for-the-40th-brackendale-winter-eagle-count-january-4-2026/), the most since 2007 and above the 40 year average of 1,320. The birds are back for the winter, and Tourism Squamish has tips on seeing them without disturbing them.\n\n## When to look\n\n- **Early morning**, when eagles look for food after a long, cold night.\n- **Between 2:30 and 3:30 p.m.**, when eagles leave their feeding areas and fly to the trees where they rest for the night.\n\n[BC Parks](https://bcparks.ca/brackendale-eagles-park/) says viewing peaks in November and December, with good numbers possible into January. Tourism Squamish's [park page](https://www.exploresquamish.com/things-to-do/areas-lakes-parks/brackendale-eagles-provincial-park/) gives December to February.\n\n## Where to look\n\n- **Tall trees.** Eagles spend most of their time sitting in them.\n- **Eagle Run Dyke:** the [shelter across from the Easter Seals Camp, 41015 Government Road](https://bcparks.ca/brackendale-eagles-park/), looking across the river to Brackendale Eagles Provincial Park. On weekends in peak season, [volunteers with spotting scopes](https://www.exploresquamish.com/things-to-do/areas-lakes-parks/brackendale-eagles-provincial-park/) help visitors.\n- **Tenderfoot Creek Hatchery:** open seven days a week, 9 a.m. to 3 p.m. You can see eagles and salmon; [chinook, coho and chum](https://psf.ca/blog/salmon-spotting-metro-vancouver/) return each fall.\n\nThe park has [no road or river crossing](https://bcparks.ca/brackendale-eagles-park/), and [winter access is not allowed](https://bcbirdtrail.ca/field-notes/bald-eagle-encounters-along-the-squamish-river/).\n\n## How to watch without harming the eagles\n\n- **Keep your distance** from an eagle feeding on the shore. If it leaves its food it may not return, and it needs its energy to survive the winter.\n- **No drones.** Use binoculars or a telephoto lens.\n- **Stay on the dykes,** off the gravel bars and private land.\n- **Keep dogs on a leash** so they don't chase wildlife.\n\n## How many eagles come\n\nThe 2026 total was probably low: a washout blocked the northern area, which usually adds about 200 eagles, and no one counted from rafts. [Salmon returns were good in late fall](https://www.squamishenvironment.ca/results-for-the-40th-brackendale-winter-eagle-count-january-4-2026/). [Nature Squamish organized the count](https://www.squamishchief.com/local-news/theres-one-squamish-birders-turn-out-for-record-eagle-count-11695924) after a fall with flooding, and thanked the Brackendale Art Gallery and the Squamish Nation for letting counters onto their land. A washout blocked part of the count area in 2026; current river levels are on our [today page](/today/).\n\nCounts have [swung widely](https://www.squamishenvironment.ca/category/events/birdcounts/): 916 in 2023, 996 in 2024 and 1,288 in 2025. The 2026 total was about half again as many as 2023 (our arithmetic). In 2025, [64 volunteers counted on a sunny day](https://www.coastreporter.net/animal-stories/brackendales-eagles-soar-again-almost-1300-spotted-in-annual-count-10037702).\n\n[[bars counts]]\nCounters cover [about 20 areas over 64 km or more](https://www.squamishchief.com/local-news/theres-one-squamish-birders-turn-out-for-record-eagle-count-11695924), from the Elaho Valley to downtown, so [one quiet visit to the dyke](https://theecologistsnotebook.substack.com/p/keeping-count) doesn't show what the whole valley is doing.\n\nThe count [began in 1986](https://theecologistsnotebook.substack.com/p/keeping-count). On January 9, 1994, counters found 3,769 eagles, which Tourism Squamish calls a world record. Tourism Squamish says about 1,300 have been counted on average since then. After that count, Thor Froslev of the Brackendale Art Gallery and his friend Len Goldsmith came up with the idea of an eagle reserve. The 755 hectare reserve was approved as a protected area in October 1996 and [formally became a provincial park in 1999](https://ecoreserves.bc.ca/1999/05/05/brackendale-eagles-provincial-park-background-document-bc-parks-1999/).\n\n[[bars record]]\n## How to take part\n\n- **EagleWatch**, [running since the 1995-96 season](https://www.squamishenvironment.ca/celebrating-thirty-years-of-eaglewatch/): volunteers count [twice a day at Eagle Run](https://theecologistsnotebook.substack.com/p/keeping-count) from November 7 to January 2. No minimum shifts or experience; training is given and binoculars may be lent.\n- **Eagle Viewing day**, Cheakamus Centre in Paradise Valley, [January 2, 2027](https://cheakamuscentre.ca/): bannock making by the fire, the teaching Coast Salish Longhouse, the Indigenous Cultural team, displays, farm activities and a buffet lunch with a warm drink. We could not find 2027 times or prices; in 2025 the day [ran 10:30 a.m. to 3 p.m. and cost $0 to $30](https://www.exploresquamish.com/event/cheakamus-centre-winter-eagle-viewing-day/).\n- **Winter Eagle Count:** the first Sunday after New Year's Day, by our arithmetic Sunday, January 3, 2027 (not yet announced). Volunteers must [register ahead and sign a waiver](https://www.squamishenvironment.ca/programs/winter-eagle-count/).\n\nTips from the [Tourism Squamish eagle season guide](https://www.exploresquamish.com/news/everything-you-need-to-know-about-eagle-season-in-squamish/), posted Nov. 27.",
+   "visual": {
+    "type": "big",
+    "big": "1,397",
+    "small": "Eagles counted on January 4, 2026"
+   },
+   "src": [
+    "Tourism Squamish",
+    "https://www.exploresquamish.com/news/everything-you-need-to-know-about-eagle-season-in-squamish/"
+   ],
+   "review_scores": [
+    6.7,
+    7.6,
+    7.3,
+    7.2
+   ],
+   "researched": true,
+   "social": "Bald eagles leave their feeding spots and fly to the trees for the night between 2:30 and 3:30 p.m. The Eagle Run dyke in Brackendale is one of the best places to watch.\n\nStay on the dyke, keep dogs on a leash and leave the drone at home. Last January volunteers counted 1,397 eagles, the most since 2007. Where else to look and how you can help count this winter:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "brackendale"
+   ],
+   "poll": {
+    "q": "Will you take part in eagle season this winter?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, I'll help with the January count",
+      "means": "You would register ahead and sign a waiver to count on the day."
+     },
+     {
+      "key": "b",
+      "label": "Yes, I'll volunteer with EagleWatch",
+      "means": "You would join the twice daily counts at Eagle Run, with training given."
+     },
+     {
+      "key": "c",
+      "label": "I'll go watch from the dyke",
+      "means": "You would view the eagles from Eagle Run or another public spot."
+     },
+     {
+      "key": "d",
+      "label": "Not this year",
+      "means": "You would skip eagle viewing this winter."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-eagle-season-when-where-to-look.jpg",
+    "alt": "Wide green river flowing past brushy banks and tall evergreen forest",
+    "caption": "The Cheakamus River, one of the waterways near Squamish where eagles gather in winter.",
+    "credit": "Sealnice, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Cheakamus_river.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-eagle-season-when-where-to-look-2.jpg",
+     "alt": "Aerial view of a rocky river in a forested canyon with a railway bridge crossing it",
+     "caption": "The Cheakamus River winding through Cheakamus Canyon north of Squamish.",
+     "credit": "Kevin Teague, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Cheakamus_Canyon_with_view_of_rail_that_goes_over_Cheakamus_River.jpg"
+    }
+   ],
+   "og": "squamish-eagle-season-when-where-to-look.png"
+  },
+  {
+   "slug": "farmers-market-last-saturdays-dec-19",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Squamish Farmers' Market has three Saturdays left before its winter break",
+   "dek": "The downtown market's last Saturday of the year is December 19, and winter hours start an hour later than summer. It runs 10 a.m. to 2 p.m. at Junction Park on December 5, 12 and 19. It returns March 6, 2027.",
+   "gist": [
+    "The Squamish Farmers' Market is open on three more Saturdays this year: December 5, 12 and 19.",
+    "In winter it runs 10 a.m. to 2 p.m. at Junction Park on Cleveland Avenue, an hour later than the summer start.",
+    "A tourism guide says about 60 vendors come to a typical market, but it does not say how many come in winter.",
+    "After December 19 the market takes a break and comes back on Saturday, March 6, 2027."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Winter market",
+     "v": "Saturdays Dec 5, 12 and 19"
+    },
+    {
+     "level": "mid",
+     "k": "Winter hours",
+     "v": "10 a.m. to 2 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Junction Park, 37950 Cleveland Ave."
+    },
+    {
+     "level": "mid",
+     "k": "Spring season",
+     "v": "March 6 to April 24, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Food coupons",
+     "v": "$27 a week for 16 weeks"
+    }
+   ],
+   "bars": {
+    "daily": {
+     "title": "Vendors at a typical Squamish market day, about 2021 and in today's guide",
+     "rows": [
+      {
+       "label": "About 2021",
+       "v": 35,
+       "say": "35 vendors"
+      },
+      {
+       "label": "Guide's typical market (season unstated)",
+       "v": 60,
+       "say": "About 60",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief, about 2021; Tourism Squamish guide, December 2026 (season not stated)"
+    },
+    "pool": {
+     "title": "Total vendor pool, about 2021 and advertised now",
+     "rows": [
+      {
+       "label": "Pool, about 2021",
+       "v": 95,
+       "say": "95 vendors"
+      },
+      {
+       "label": "Advertised (BC Ale Trail)",
+       "v": 150,
+       "say": "Over 150",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief, about 2021; BC Ale Trail listing, about September 2026. Reading the BC Ale Trail figure as the whole season's pool is our interpretation."
+    }
+   },
+   "take": "The market is open Saturdays December 5, 12 and 19 from 10 a.m. to 2 p.m. at Junction Park, then closes until March 6, 2027.",
+   "body": "[[glance]]\n\n## Where and when\n\nThe Squamish Farmers' Market has three Saturdays left this year. The winter market started November 7 and ends December 19, says the [market's Marketspread listing](https://marketspread.com/market/32573/squamish-farmers-market/).\n\n- Saturday, December 5\n- Saturday, December 12\n- Saturday, December 19\n- Hours: 10 a.m. to 2 p.m.\n- Place: Junction Park and O'Siyam Pavilion, 37950 Cleveland Ave., downtown ([Waze](https://www.waze.com/live-map/directions/ca/bc/squamish/junction-park-and-osiyam-pavilion?to=place.ChIJT-Y5EBf4hlQRTdxHJQYAPZs))\n- O'Siyam Pavilion is an outdoor performance structure on District of Squamish land ([Formline Architecture](https://www.formline.ca/portfolio/osyiam-pavilion/))\n- Listed as dog friendly and wheelchair accessible, with a kids' area and seating ([BC Farmers' Market Trail](https://bcfarmersmarkettrail.com/market/squamish-farmers-market/))\n\n## Check the start time\n\nThe market opens at 10 a.m. from November to April and at 9 a.m. from May to October ([BC Farmers' Market Trail](https://bcfarmersmarkettrail.com/market/squamish-farmers-market/)). The current [Tourism Squamish guide](https://www.exploresquamish.com/news/an-insiders-guide-to-the-squamish-farmers-market/) and the Marketspread listing both say 10 a.m. A June 2026 version of the same guide said 9 a.m., and an [events site](https://allevents.in/squamish/christmas-markets-and-fairs) still lists 9 a.m. for December 12.\n\nThe guide gives no weather or cancellation policy. One produce vendor, [Plenty Wild Farms](https://www.plentywild.ca/squamish-farmers-market.html), says it is there every Saturday whatever the weather, 10 a.m. to 2 p.m. in November and December. We could not reach the market's own website, so check with the market before you go.\n\n## What you may find\n\nThe guide says around 60 vendors come to a typical market. It does not say how many come in winter. Its list includes:\n\n- Produce, fruit, meat, seafood, cheese, eggs and honey\n- Baked goods and local wine, beer and other alcohol\n- Ready to eat food, with vegan and gluten free choices\n- Crafts, clothing, jewellery and dog treats\n\nThe guide also says a new mix of local food trucks comes each week, from crepes and tacos to Syrian and Indian food. It does not say whether the trucks come in winter.\n\n[[bars daily]]\nAround 2021 the [Squamish Chief](https://www.squamishchief.com/in-the-community/the-squamish-farmers-market-is-back-for-its-20th-season-3676870) reported 35 vendors a day from a pool of 95, with the market open 10 a.m. to 3 p.m. The [BC Ale Trail](https://bcaletrail.ca/listings/squamish-farmers-market/) advertises \"over 150 vendors\", which we read as likely the whole season's pool.\n\n[[bars pool]]\n## Make a morning of it\n\nThe guide suggests:\n\n- A walk on the Mamquam Blind Channel boardwalk\n- Shops and cafes on Cleveland Avenue, including a toy store, a vintage clothing store and Corsa Cycles, which rents bikes\n- Howe Sound Brewing and Cliffside Cider, both within walking distance, then the Squamish Craft Tasting Trail\n\n## Food coupons\n\nHouseholds with low incomes can use BC Farmers' Market Nutrition Coupons with some vendors ([BC Farmers' Market Trail](https://bcfarmersmarkettrail.com/market/squamish-farmers-market/)). Through Sea to Sky Community Services and PearlSpace, program participants get $27 a week for 16 weeks. In 2025, more than 145 households spent about $63,000 in coupons at this market, Squamish council heard on March 3, 2026 ([Squamish Chief](https://www.squamishchief.com/opinion/squamish-opinion-farmers-market-appreciation-11988497)). The BC Association of Farmers' Markets runs the program, and the province funded it with $4.25 million in 2026 ([CHEK News](https://cheknews.ca/farmers-market-nutrition-program-returns-with-4-25m-in-provincial-funding-1329364/)). The sources we found don't say whether coupons work in December, so ask the market or Sea to Sky Community Services.\n\n## What comes next\n\nThe spring season runs March 6 to April 24, 2027 ([Marketspread](https://marketspread.com/market/32573/squamish-farmers-market/)), and 9 a.m. starts return in May ([BC Farmers' Market Trail](https://bcfarmersmarkettrail.com/market/squamish-farmers-market/)).\n\nThe market began as a way for downtown businesses to sell together outside their storefronts ([BC Farmers' Market Trail](https://bcfarmersmarkettrail.com/market/squamish-farmers-market/)). Accounts of its age differ: the market says it started in 2003 and became official in 2005 ([Yelp](https://www.yelp.ca/biz/squamish-farmers-market-squamish)), while [Tourism Squamish](https://www.exploresquamish.com/business/squamish-farmers-market-association/) called 2024 its 21st year. More downtown news is on our [neighbourhoods](/neighbourhoods/) page.",
+   "visual": {
+    "type": "big",
+    "big": "Dec 19",
+    "small": "Last market day of 2026"
+   },
+   "src": [
+    "Tourism Squamish",
+    "https://www.exploresquamish.com/news/an-insiders-guide-to-the-squamish-farmers-market/"
+   ],
+   "review_scores": [
+    6.5,
+    7,
+    7.3,
+    7.7
+   ],
+   "researched": true,
+   "social": "The downtown Squamish Farmers' Market has three Saturdays left this year, and winter hours start at 10 a.m., not 9.\n\nThe market runs December 5, 12 and 19 at Junction Park, then returns March 6, 2027. Hours, location and what to expect:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/farmers-market-last-saturdays-dec-19.jpg",
+    "alt": "Cleveland Avenue in downtown Squamish with shops, parked cars and a snow-capped mountain under a clear blue sky",
+    "caption": "Cleveland Avenue in downtown Squamish.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/farmers-market-last-saturdays-dec-19-2.jpg",
+     "alt": "Squamish Town Centre stone sign in a planted median with the Stawamus Chief rising behind",
+     "caption": "The Squamish Town Centre sign, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    },
+    {
+     "file": "/news/photos/farmers-market-last-saturdays-dec-19-3.jpg",
+     "alt": "Aerial view of the Squamish valley with forested hills, neighbourhoods and snowy peaks",
+     "caption": "Squamish and its valley, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    }
+   ],
+   "og": "farmers-market-last-saturdays-dec-19.png"
+  },
+  {
+   "slug": "noon-years-eve-squamish-canyon",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Kids can't stay up till midnight? Squamish Canyon counts down at noon",
+   "dek": "Families with young children can ring in 2027 at noon on December 31 at Squamish Canyon, the paid rainforest boardwalk near Mamquam Falls. The party in the outdoor Forest Lounge has a DJ, a midday toast and a scavenger hunt with a prize.",
+   "gist": [
+    "Squamish Canyon is holding a Noon Year's Eve party for families on Thursday, December 31.",
+    "Young kids who can't stay awake until midnight get their own countdown at noon, out in the rainforest.",
+    "A DJ dance party starts at 11:30 a.m., and a scavenger hunt with a prize follows at 12:30 p.m.",
+    "The party price is not listed, so call Guest Services at 778.605.3030 before you go."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Arrive",
+     "v": "11 a.m., Thursday, Dec 31"
+    },
+    {
+     "level": "mid",
+     "k": "Countdown",
+     "v": "Noon, DJ from 11:30 a.m."
+    },
+    {
+     "level": "mid",
+     "k": "Hunt",
+     "v": "12:30 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Cost",
+     "v": "Not listed, call 778.605.3030"
+    },
+    {
+     "level": "mid",
+     "k": "Family of four",
+     "v": "About $130 at regular blog prices"
+    }
+   ],
+   "bars": {
+    "prices": {
+     "title": "Regular Squamish Canyon admission, in dollars",
+     "rows": [
+      {
+       "label": "Adult (13 to 64)",
+       "v": 39,
+       "say": "$39",
+       "hl": true
+      },
+      {
+       "label": "Senior",
+       "v": 35,
+       "say": "$35"
+      },
+      {
+       "label": "Child (6 to 12)",
+       "v": 26,
+       "say": "$26"
+      },
+      {
+       "label": "Child (5 and under)",
+       "v": 0,
+       "say": "Free"
+      }
+     ],
+     "note": "Prices reported by the Happiest Outdoors blog, August 2026. Not from the operator; may not apply to the party. Confirm with Guest Services."
+    },
+    "compare": {
+     "title": "Regular admission in 2025 and August 2026, in dollars",
+     "rows": [
+      {
+       "label": "Adult, 2025",
+       "v": 44,
+       "say": "$44"
+      },
+      {
+       "label": "Adult, Aug 2026",
+       "v": 39,
+       "say": "$39",
+       "hl": true
+      },
+      {
+       "label": "Child (ages not given), 2025",
+       "v": 26,
+       "say": "$26"
+      },
+      {
+       "label": "Child 6 to 12, Aug 2026",
+       "v": 26,
+       "say": "$26",
+       "hl": true
+      }
+     ],
+     "note": "2025 regular prices are our arithmetic, worked back from Curiocity's 20% off online prices ($35.20 adult, $20.80 child); Curiocity gave no age range for the child price. August 2026 prices from the Happiest Outdoors blog. Not from the operator."
+    }
+   },
+   "take": "Arrive by 11 a.m. on December 31 to walk to the Forest Lounge before the music starts, and book online by the evening before to save 10%.",
+   "body": "[[glance]]\n\n## What happens\n\nSquamish Canyon is hosting Noon Year's Eve on Thursday, December 31, 2026. It is a relaxed party for families with young children who can't stay up until midnight, with music, games and a midday toast in the Forest Lounge. The countdown happens at noon.\n\n## The schedule on December 31\n\n- Evening before: book online to save 10%. Tickets are also sold at the gate, subject to availability.\n- 10 a.m.: Boardwalk opens\n- 11 a.m.: Arrive, to leave time for the walk to the Forest Lounge\n- 11:30 a.m.: Dance party with DJ Ira Pettle\n- Noon: The big countdown, with a midday toast\n- 12:30 p.m.: Forest Friends Scavenger Hunt. Follow the opening clue to find hidden woodland characters along the boardwalk. Find them all to win a prize.\n- 3 p.m.: Boardwalk closes, but guests already inside can stay an extra hour, until about 4 p.m.\n\nThe 2026 listing gives no end time; last year it ran 11 a.m. to 2 p.m., [the Squamish Chief listed](https://www.squamishchief.com/local-news/new-years-eve-events-in-squamish-where-to-celebrate-2026-11683409). The hours also differ from other listings. The [Enchanted Forest winter display](https://www.exploresquamish.com/event/enchanted-forest/) is listed daily from 10 a.m. to 4 p.m., and last winter the hours were 10 a.m. to 4 p.m. with last entry at 3 p.m., [the Squamish Reporter wrote](https://www.squamishreporter.com/2025/11/25/squamish-canyon-opens-enchanted-forest-for-winter-season/). Confirm the hours before you go.\n\nThe party price is not listed, and it is unclear whether it is included with regular admission. The listing also does not say what happens in bad weather at the outdoor lounge, or about stroller or wheelchair access, parking or transit. It does not name the prize, say how many people can attend or whether the toast is kid friendly. Guest Services (778.605.3030) can answer these.\n\nThis is the second year for the party; the first was on December 31, 2025 ([Squamish Reporter](https://www.squamishreporter.com/2025/11/25/squamish-canyon-opens-enchanted-forest-for-winter-season/)). Last year, adult evening options in town included the Broken Seal's Casino Royale night and a four course dinner at House of Lager ([Squamish Chief](https://www.squamishchief.com/local-news/new-years-eve-events-in-squamish-where-to-celebrate-2026-11683409)).\n\n## Where and when\n\n- Address: 39180 Powerhouse Springs Rd. ([Curiocity](https://curiocity.com/squamish-canyon-holiday-magic/)), about 15 minutes from downtown ([Canadian Geographic](https://canadiangeographic.ca/articles/squamish-canyon-opens-in-british-columbias-iconic-sea-to-sky-corridor/))\n- Place: the Forest Lounge, an outdoor seating area under hemlock trees with snacks, drinks, souvenirs and a playground next to it ([Happiest Outdoors](https://happiestoutdoors.ca/squamish-canyon-at-mamquam-falls/))\n- Leashed dogs that behave well are welcome on the boardwalk\n- Event listing: [Tourism Squamish](https://www.exploresquamish.com/event/noon-years-eve-at-squamish-canyon/)\n\n## What admission has cost\n\nIn August 2026, regular admission was $39 for adults, $35 for seniors, $26 for kids 6 to 12 and free for kids 5 and under, the [Happiest Outdoors blog](https://happiestoutdoors.ca/squamish-canyon-at-mamquam-falls/) reported. One undated event calendar, [Squamish Pulse](https://squamishpulse.ca/), labels the party \"Free,\" which does not match the official listing.\n\n[[bars prices]]\nIn 2025, online prices with a 20% discount were $35.20 for adults and $20.80 for children, [Curiocity reported](https://curiocity.com/squamish-canyon-holiday-magic/). That works out to regular prices of $44 and $26. The blog says prices dropped a few dollars since opening.\n\n[[bars compare]]\nAt the blog prices, two adults and two kids aged 6 to 12 would pay $130, or about $117 if the 10% online discount applies to regular admission. The blog lists the family pass at both $105 and $110, and says Squamish residents can buy a $55 annual pass; the operator has not confirmed this. Last winter, kids 12 and under got in free from December 13, 2025 to January 4, 2026 ([Curiocity](https://curiocity.com/squamish-canyon-holiday-magic/)), but there is no sign that offer is back.\n\n## About Squamish Canyon\n\nSquamish Canyon is a paid boardwalk, about 1.5 km long, through the rainforest near Mamquam Falls, on the traditional territory of the Squamish Nation ([Miss604](https://miss604.com/2025/08/squamish-canyon-at-mamquam-falls-is-now-open/)). Founder Robin Sherry, a former Squamish Search and Rescue member, spent more than a decade on the project. It opened in August 2025, is open all year, and a visit takes one to two hours ([Canadian Geographic](https://canadiangeographic.ca/articles/squamish-canyon-opens-in-british-columbias-iconic-sea-to-sky-corridor/)). The free Mamquam Falls Trail is still open next door ([Happiest Outdoors](https://happiestoutdoors.ca/squamish-canyon-at-mamquam-falls/)). More local stories by area are on our [neighbourhoods page](/neighbourhoods/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 31",
+    "small": "Countdown at noon"
+   },
+   "src": [
+    "Tourism Squamish",
+    "https://www.exploresquamish.com/event/noon-years-eve-at-squamish-canyon/"
+   ],
+   "review_scores": [
+    7,
+    6.7,
+    7.2,
+    7.2
+   ],
+   "researched": true,
+   "social": "Got little ones who never make it to midnight? There's a New Year's countdown planned just for them, at lunchtime, in the rainforest.\n\nSquamish Canyon's Noon Year's Eve on December 31 has a DJ from 11:30 a.m., a countdown at noon and a scavenger hunt at 12:30 p.m. Price for the party isn't listed yet, so call 778.605.3030. Details and last year's prices:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "mamquam"
+   ],
+   "photo": {
+    "file": "/news/photos/noon-years-eve-squamish-canyon.jpg",
+    "alt": "The Stawamus Chief seen from the Chief Overlook trail",
+    "caption": "The Stawamus Chief (Siyám Smánit), seen from the Chief Overlook trail.",
+    "credit": "Daniel Lu (User:dllu), CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stawamus_Chief_from_Chief_Overlook_Panorama_Trail_Sea_to_Sky_Gondola_Squamish_dllu.jpg"
+   },
+   "og": "noon-years-eve-squamish-canyon.png"
+  },
+  {
+   "slug": "north-pole-express-railway-museum",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-03",
+   "head": "Squamish's North Pole Express train has 7 days left. Here's when to ride",
+   "dek": "One coach on the North Pole Express is already sold out, and tickets start at $48.76. The family Christmas train at the Railway Museum of BC runs four times a day on weekends through Monday, December 21. Tourism Squamish says it sells out every year.",
+   "gist": [
+    "The North Pole Express is a Christmas train ride for families at the Railway Museum of BC on Government Road in Squamish.",
+    "Kids can wear pyjamas, sing carols, eat cookies, drink hot chocolate and end with a family photo with Mr. and Mrs. Claus.",
+    "Rides are left on December 5, 6, 12, 13, 19, 20 and 21, with four trains each day.",
+    "Tickets start at $48.76, one coach is already sold out, and the museum says it is the only authorized seller."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Season",
+     "v": "Nov 28 to Dec 21"
+    },
+    {
+     "level": "mid",
+     "k": "Days left",
+     "v": "Dec 5, 6, 12, 13, 19, 20, 21"
+    },
+    {
+     "level": "mid",
+     "k": "Scheduled trains left",
+     "v": "28"
+    },
+    {
+     "level": "mid",
+     "k": "Tickets",
+     "v": "From $48.76"
+    },
+    {
+     "level": "mid",
+     "k": "Guests in 2023",
+     "v": "More than 21,000"
+    }
+   ],
+   "bars": {
+    "tickets": {
+     "title": "North Pole Express ticket levels, dollars per ticket",
+     "rows": [
+      {
+       "label": "Bronze (listed from $48.76; about $49)",
+       "v": 48.76,
+       "say": "$48.76",
+       "hl": true
+      },
+      {
+       "label": "Silver",
+       "v": 55,
+       "say": "$55"
+      },
+      {
+       "label": "Gold (approximate)",
+       "v": 60,
+       "say": "just over $60"
+      },
+      {
+       "label": "Platinum",
+       "v": 75,
+       "say": "$75"
+      }
+     ],
+     "note": "Tourism Squamish lists tickets from $48.76. Vancouver's Best Places (Nov 10 2026) lists Bronze at about $49, Silver $55, Gold just over $60 (the Gold bar is approximate) and Platinum $75. The sources do not say whether prices include tax and fees."
+    }
+   },
+   "take": "Rides run four times a day on December 5, 6, 12, 13, 19, 20 and 21, and the Railway Museum of BC says it is the only authorized seller of tickets.",
+   "body": "[[glance]]\n\nThe North Pole Express, a Christmas train ride for families at the Railway Museum of BC on Government Road, has seven run days left this season, with tickets from $48.76. The museum's ticket page already lists the [Alberta Private Coach as sold out](https://www.wcra.org/north-pole-express/), and Tourism Squamish says the event sells out every year. The museum says it is the [only authorized seller](https://www.wcra.org/north-pole-express/) of tickets.\n\nThe ride is [the museum's main fundraiser](https://www.canadahelps.org/en/charities/west-coast-railway-association/campaign/2023-north-pole-express/), helping to keep it running. More than 21,000 guests came in 2023.\n\n## What happens on board\n\nThe ride is a family Christmas story that runs from Candyland Station to the North Pole. Riders deliver wrapping paper and bows to Marshall P. Bear, the polar bear who runs Santa's workshop. Kids of every age are welcome to wear pyjamas. Along the way, families:\n\n- meet all sorts of characters\n- eat cookies and drink hot chocolate\n- sing Christmas carols and holiday songs\n- do activities for kids\n- end with Mr. and Mrs. Claus for a family photo\n\nTrains go north on Canadian National tracks close to, or across, the rail bridge over the Squamish River, [the museum says](https://www.wcra.org/north-pole-express/). In December 2025, after Canadian National cut service north of Squamish, the event said it would [keep running](https://www.cbc.ca/news/canada/british-columbia/north-pole-express-cn-rail-discontinuance-9.7024609). In 2022 the ride was [about 50 minutes long](https://www.squamishchief.com/in-the-community/north-pole-express-stops-at-squamishs-railway-museum-of-bc-6027527).\n\n## Where and when\n\n- Season: November 28 to December 21, weekends only, plus a bonus Monday\n- Four departures a day\n- Saturday and Sunday, December 5 and 6\n- Saturday and Sunday, December 12 and 13\n- Saturday and Sunday, December 19 and 20\n- Bonus day: Monday, December 21\n- Place: Railway Museum of British Columbia, 39645 Government Road, Squamish\n- Parking: [free with every ticket](https://www.vancouverchristmasguide.com/north-pole-express)\n- The listings do not give departure times, whether prices include tax and fees, or the 2026 refund and accessibility rules. Check the [museum page](https://www.wcra.org/north-pole-express/) or call 604.898.9336.\n\n## Tickets\n\nTickets come in [four levels](https://vancouversbestplaces.com/sea-to-sky-region/squamish/west-coast-railway-heritage-park/polar-express-railway-christmas/):\n\n[[bars tickets]]\n- ParentMap, a roundup of Seattle area holiday trains, says [babies 1 and younger ride free on a lap](https://www.parentmap.com/things-to-do/santa-train-polar-express-seattle-area-book-now/). Confirm with the museum.\n- In 2019, [tickets could not be refunded or changed](https://www.etix.com/), and some vintage coaches had limited availability for guests who need help or use wheelchairs. Those were 2019 rules.\n- Listings for 2025 gave different price ranges: [$41 to $52.50](https://globalnews.ca/event/11491270/the-north-pole-express-6/) in one and [$48 to $75](https://604now.com/event/squamish-train-north-pole-express-2025/) in another, so it is unclear whether prices went up this year.\n\n## The train\n\nThe train is led by Canadian National #6520, Canadian Pacific #4069 or both. Number 6520 is an FP9A passenger locomotive [built in 1957](https://en.wikipedia.org/wiki/Railway_Museum_of_British_Columbia). It was [shown to the public in Squamish in November 2019](https://www.wcra.org/exhibits/) after it was restored. The train uses restored Canadian National coaches, and the museum also offers [modern coach seating](https://www.wcra.org/north-pole-express/). At the end is the Canadian Pacific \"Alberta\" business car, [built in 1929](https://en.wikipedia.org/wiki/Railway_Museum_of_British_Columbia), with an open observation platform.\n\n## A Squamish tradition\n\n- About 2012 to 2019: [known as the Polar Express](https://www.squamishchief.com/in-the-community/everything-old-is-new-again-at-the-squamish-railway-park-4807467)\n- 2021: [renamed the North Pole Express, and sold out](https://www.squamishchief.com/in-the-community/everything-old-is-new-again-at-the-squamish-railway-park-4807467)\n- 2023: [more than 21,000 guests](https://www.canadahelps.org/en/charities/west-coast-railway-association/campaign/2023-north-pole-express/)\n\nThe museum is run by the [West Coast Railway Association](https://en.wikipedia.org/wiki/West_Coast_Railway_Association), a nonprofit founded in 1961, and holds [95 heritage locomotives and cars](https://www.wcra.org/about-us/). Details are on the [Tourism Squamish event page](https://www.exploresquamish.com/event/north-pole-express/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 21",
+    "small": "Last day for the North Pole Express"
+   },
+   "src": [
+    "Tourism Squamish",
+    "https://www.exploresquamish.com/event/north-pole-express/"
+   ],
+   "review_scores": [
+    6.7,
+    7.8,
+    7.5,
+    7.2
+   ],
+   "researched": true,
+   "social": "Taking the kids to see Santa this year? Seats in the historic private Alberta car on Squamish's North Pole Express are already sold out.\n\nKids ride in pyjamas to meet Mr. and Mrs. Claus, with cookies, carols and hot chocolate on the way. Trains run four times a day on weekends, and tickets start at $48.76 from the museum, the only authorized seller. Last ride: Monday, Dec 21. The dates, ticket levels and what to check before you book:",
+   "share": 4,
+   "auto": true,
+   "areas": [
+    "north-yards"
+   ],
+   "photo": {
+    "file": "/news/photos/north-pole-express-railway-museum.jpg",
+    "alt": "Passenger coaches, a steam locomotive on a turntable and the station building at the Railway Museum of BC, with forested mountains behind",
+    "caption": "The Railway Museum of BC grounds in Squamish, home of the North Pole Express.",
+    "credit": "William Davies, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:West_Coast_Railway_Heritage_Park,_Squamish._-_31337398938.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/north-pole-express-railway-museum-2.jpg",
+     "alt": "Rows of vintage cabooses, passenger cars and a diesel locomotive in the museum rail yard surrounded by trees",
+     "caption": "Heritage rail cars at the Railway Museum of BC in Squamish.",
+     "credit": "William Davies, CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:West_Coast_Railway_Heritage_Park,_Squamish._-_31337398878.jpg"
+    },
+    {
+     "file": "/news/photos/north-pole-express-railway-museum-3.jpg",
+     "alt": "A brown West Coast Railway passenger coach on a track with a rocky mountain behind",
+     "caption": "A West Coast Railway passenger coach at the museum in Squamish.",
+     "credit": "William Davies, CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:West_Coast_Railway_Heritage_Park,_Squamish._-_43399329660.jpg"
+    }
+   ],
+   "og": "north-pole-express-railway-museum.png"
+  },
+  {
    "slug": "downtown-squamish-fire-third-winnipeg",
    "s": "safety",
    "tier": "card",
