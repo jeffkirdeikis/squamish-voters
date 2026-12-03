@@ -6,5 +6,64 @@
  "civicweb_name": "Special Business Meeting - 08 Dec 2026",
  "time": "18:00",
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "agenda_url": "https://squamish.civicweb.net/Portal/MeetingInformation.aspx?Id=2124"
+ "agenda_url": "https://squamish.civicweb.net/document/272638/",
+ "agenda_pdf": "https://squamish.civicweb.net/document/272638/?printPdf=true",
+ "attachments": [
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/5D215F2855724FAA9DAFD7CE4B17BCED-District%20of%20Squamish%20Fees%20and%20Charges%20Bylaw%20No.%2031.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/6CC199A5DAE64980A85E1102C12A3838-District%20of%20Squamish%20Fees%20and%20Charges%20Bylaw%20No.%2031.pdf",
+   "name": ""
+  }
+ ],
+ "agenda_place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
+ "preview": "A short special meeting where council will vote on 2027 utility rates (water, sewer and garbage fees) and name Councillor DesJardins as a backup member of the Squamish-Lillooet Regional District Board.",
+ "has_public_hearing": false,
+ "closed_only": false,
+ "agenda_items": [
+  {
+   "plain": "Council will vote on first, second and third reading of a bylaw that sets the District's utility rates for 2027.",
+   "ask": "Should the District set its 2027 utility rates as proposed by staff?",
+   "yes_means": "The 2027 utility rates move forward and can come back for final adoption at a later meeting.",
+   "no_means": "The proposed 2027 utility rates do not move forward and staff would need to bring back changes.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "taxes_spending",
+   "for_you": "Sets what households and businesses that use District utilities will pay for them in 2027.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  },
+  {
+   "plain": "Council will vote to appoint Councillor DesJardins as an alternate (backup) representative on the Squamish-Lillooet Regional District Board, the regional government for the area.",
+   "ask": "",
+   "yes_means": "",
+   "no_means": "",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "other",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": []
+  }
+ ],
+ "agenda_hash": "7b6f8e49a2fb1123",
+ "agenda_checked": "2026-12-03T23:22:13.085Z"
 }
