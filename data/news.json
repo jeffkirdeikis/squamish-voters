@@ -66,6 +66,137 @@
  ],
  "stories": [
   {
+   "slug": "shoebox-gifts-unhoused-squamish-dec-24",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-04",
+   "head": "What goes in a shoebox gift for unhoused neighbours? Drop off by Dec. 24",
+   "dek": "A wrapped shoebox of treats and basics can brighten Christmas for someone without a home in Squamish. Squamish Helping Hands asks Sea to Sky residents to drop one at Under One Roof, 37871 Third Avenue, by December 24.",
+   "gist": [
+    "Squamish Helping Hands is collecting wrapped shoeboxes of small gifts and basics for unhoused people in the community.",
+    "The 2025 count found about 125 unhoused people in Squamish, up from 107 in 2021, and director Lori Pyne thinks the real number is higher.",
+    "Fill a box with fun things like chocolate and cards plus basics like toiletries, then wrap it.",
+    "Drop it at Under One Roof, 37871 Third Avenue, by December 24, later than last year's December 15 deadline."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Drop off by",
+     "v": "December 24"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Under One Roof, 37871 Third Ave."
+    },
+    {
+     "level": "mid",
+     "k": "Unhoused count",
+     "v": "About 125 in 2025, up 17% since 2021"
+    },
+    {
+     "level": "mid",
+     "k": "Shelter beds",
+     "v": "16, plus 15 in extreme weather"
+    },
+    {
+     "level": "mid",
+     "k": "Meals in 2025",
+     "v": "71,863"
+    }
+   ],
+   "bars": {
+    "count": {
+     "title": "Unhoused people counted in Squamish, number of people",
+     "rows": [
+      {
+       "label": "2021",
+       "v": 107,
+       "say": "107"
+      },
+      {
+       "label": "2023",
+       "v": 119,
+       "say": "119"
+      },
+      {
+       "label": "2025",
+       "v": 125,
+       "say": "About 125",
+       "hl": true
+      }
+     ],
+     "note": "Source: District of Squamish, homeless count results"
+    },
+    "growth": {
+     "title": "Growth in homeless count, 2021 to 2025, per cent",
+     "rows": [
+      {
+       "label": "Squamish",
+       "v": 17,
+       "say": "17%",
+       "hl": true
+      },
+      {
+       "label": "B.C. communities counted",
+       "v": 34,
+       "say": "34%"
+      }
+     ],
+     "note": "Source: District of Squamish, Addressing Homelessness"
+    },
+    "beds": {
+     "title": "Shelter beds at Under One Roof, number of beds",
+     "rows": [
+      {
+       "label": "Year round",
+       "v": 16,
+       "say": "16 beds",
+       "hl": true
+      },
+      {
+       "label": "Extra in extreme weather",
+       "v": 15,
+       "say": "15 beds"
+      }
+     ],
+     "note": "Source: Squamish Helping Hands, Housing and Shelter"
+    }
+   },
+   "take": "Fill a shoebox with treats and basics, wrap it, and drop it at the Under One Roof building, 37871 Third Avenue, by December 24.",
+   "body": "[[glance]]\n\nSquamish Helping Hands Society is asking Sea to Sky residents to fill a shoebox with gifts for the community's unhoused neighbours. Drop wrapped boxes at Under One Roof, 37871 Third Avenue, by December 24.\n\nLast year the charity said these gifts are [often the only present the people it serves receive](https://www.squamishhelpinghands.ca/stories-and-news/shoebox-gifts-make-holidays-bright-for-those-in-need/) during the holidays.\n\n## What to put in a box\n\nThe charity wants each box to mix something fun with something useful:\n\n- Fun items: chocolate, small games, decks of cards, gift cards\n- Basics: foot warmers, toiletries, hairbrushes and other personal care items\n\nWrap the box like a present. A full list of items is on [squamishhelpinghands.ca](https://www.squamishhelpinghands.ca/). Last year the charity said [every box went to an adult experiencing homelessness and poverty in Squamish](https://www.squamishhelpinghands.ca/stories-and-news/shoebox-gifts-make-holidays-bright-for-those-in-need/).\n\n\"A little bit goes a long way at Christmas,\" said executive director Lori Pyne.\n\n## How to take part\n\n- Drop off at the Under One Roof building, 37871 Third Avenue\n- Last day to drop off: December 24\n- Last year's drive ended [December 15, 2025](https://www.squamishhelpinghands.ca/stories-and-news/shoebox-gifts-make-holidays-bright-for-those-in-need/), so this year's deadline is later\n- Prefer to give money? The website has a cash donation option\n- The charity also needs regular volunteers for meal service and laundry; there is an [online volunteer application](https://www.squamishhelpinghands.ca/volunteer/)\n\nWe could not find drop-off hours or whether unwrapped items are accepted, so check squamishhelpinghands.ca before you go.\n\n## Why the group does it\n\nThe drive has run [for many years](https://www.squamishhelpinghands.ca/).\n\n\"Traditions are really important to folks that maybe are living without family or without friends,\" Pyne said. \"These shoebox gifts make everyone feel seen and valued.\"\n\nStigma around homelessness remains a pervasive issue in the Sea to Sky, The Squamish Chief reports. Pyne says part of the charity's work is to educate the public and advocate for unhoused people, and that \"everybody is somebody's somebody.\"\n\n\"When you give back, it can be uplifting, but it also helps educate and advocate for the people that are most marginalized in our society,\" she said.\n\n## Who is unhoused in Squamish\n\nThe 2025 homeless count found about 125 unhoused people in Squamish, up from 107 in 2021, a rise of 17 per cent compared with 34 per cent across the B.C. communities counted, [according to the District of Squamish](https://squamish.ca/building-and-land-development/addressing-homelessness/). Pyne expects the true number is higher.\n\n[[bars count]]\n[[bars growth]]\n- [Half had lived in the community five years or more, and 73 per cent at least a year](https://squamish.ca/building-and-land-development/addressing-homelessness/)\n- In the 2025 count, [53 per cent lost their home because they did not have enough income](https://squamish.ca/building-and-land-development/addressing-homelessness/)\n- Across the Sea to Sky (not just Squamish), Indigenous people make up 19 per cent of unhoused people but 3 per cent of the whole population, The Squamish Chief reports\n\nThe homeless count report, as quoted by The Squamish Chief, links this to racism, discrimination and trauma passed down through generations, which can make it harder to get services and keep a home.\n\n## What Helping Hands runs\n\nThe charity has worked in Squamish since 2006, [starting with shelter and food in the old fire hall](http://www.squamishhelpinghands.ca/about-us/our-story/). Under One Roof has:\n\n- [39 supportive housing units](https://www.squamishhelpinghands.ca/programs-services/shelter-solutions/), homes that come with support services\n- [16 emergency shelter beds year round](https://www.squamishhelpinghands.ca/programs-services/shelter-solutions/)\n- [15 more beds in extreme weather](https://www.squamishhelpinghands.ca/programs-services/shelter-solutions/), such as below zero temperatures, wind warnings and rainfall alerts\n- [Hot meals daily](https://bc.211.ca/agency-details/squamish-helping-hands-society-9488639/), lunch noon to 1 p.m. and dinner 4:30 to 5:30 p.m.\n\n[[bars beds]]\nThe charity says these are [the only shelter beds in the Sea to Sky corridor from Lillooet to North Vancouver](https://www.squamishhelpinghands.ca/stories-and-news/refreshed-website-and-brand-identity-amplify-the-squamish-helping-hands-societys-vital-work/). In 2025 it [served and delivered 71,863 meals, including 39,851 served on site](https://www.squamishhelpinghands.ca/programs-services/food-solutions/).\n\nIn December 2025, Pyne said there were [10 known encampments in Squamish and 48 encampment residents engaged with the outreach team](https://www.squamishreporter.com/2025/12/12/squamish-helping-hands-calls-for-solutions-after-violence-at-encampment/). District staff have proposed [$580,000 in 2027 spending](https://www.squamishreporter.com/2026/09/27/squamish-budget-proposes-580000-for-encampment-response/) for bylaw enforcement, support for a BC Housing temporary housing program and a new community safety plan. BC Housing [is planning temporary transitional housing in Squamish](https://www.bchousing.org/sites/default/files/media/documents/Squamish-temporary-housing-HEARTH-Community-FAQ-May-2026.pdf), funded through the Province's HEART & HEARTH program.\n\n[The Squamish Chief reported the campaign](https://www.squamishchief.com/local-news/shoebox-gift-campaign-offers-much-needed-holiday-cheer-to-squamishs-most-vulnerable-13091326). Our [homelessness issue page](/issues/homelessness/) gathers our coverage of homelessness in Squamish.",
+   "visual": {
+    "type": "big",
+    "big": "Dec 24",
+    "small": "Last day to drop off a shoebox"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/shoebox-gift-campaign-offers-much-needed-holiday-cheer-to-squamishs-most-vulnerable-13091326"
+   ],
+   "review_scores": [
+    7.1,
+    7.7,
+    7.7,
+    8
+   ],
+   "researched": true,
+   "social": "The holidays can feel especially lonely with no home and no family nearby. Last year Squamish Helping Hands said shoebox gifts are often the only present the people it serves receive.\n\nA wrapped box with chocolate, a deck of cards, foot warmers or toiletries can go to Under One Roof, 37871 Third Ave., until Dec. 24. What to pack and other ways to help:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/shoebox-gifts-unhoused-squamish-dec-24.jpg",
+    "alt": "Downtown Squamish street with shops, parked cars and a snow-capped mountain under a clear blue sky",
+    "caption": "Downtown Squamish, with Mount Garibaldi in the distance.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "og": "shoebox-gifts-unhoused-squamish-dec-24.png"
+  },
+  {
    "slug": "council-2027-utility-rates-vote-dec-8",
    "s": "council",
    "tier": "card",
