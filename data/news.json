@@ -66,6 +66,168 @@
  ],
  "stories": [
   {
+   "slug": "squamish-farm-plot-needs-grower",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-04",
+   "head": "Want to farm in Squamish? A ready quarter acre with beds needs a grower",
+   "dek": "A Squamish landholder is offering a quarter acre of growing space with built beds, a growing tunnel, water and power to a new small farmer. Young Agrarians listed it on November 30. Matching is free, but rent is not listed.",
+   "gist": [
+    "A Squamish property owner is offering about a quarter acre of ready growing space, with beds, a tunnel, water and power, to a new small farmer.",
+    "In 2017 only 9 of 499 hectares of usable farm reserve land in the District was farmed, and finding land is the biggest hurdle for new B.C. farmers.",
+    "The owner hopes the farmer can sell at a farm stand planned for summer 2027 and help the property get farm status.",
+    "Young Agrarians runs the free matching and prefers growers with farm experience and a business plan."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Growing space",
+     "v": "About a quarter acre, on a one acre lot"
+    },
+    {
+     "level": "mid",
+     "k": "Matching cost",
+     "v": "Free"
+    },
+    {
+     "level": "mid",
+     "k": "Farm status bar",
+     "v": "$10,000 gross farm income a year"
+    },
+    {
+     "level": "mid",
+     "k": "B.C. reserve land",
+     "v": "5% of B.C.; about half farmed"
+    },
+    {
+     "level": "mid",
+     "k": "District reserve farmed",
+     "v": "1.8% (9 of 499 ha, 2017)"
+    }
+   ],
+   "bars": {
+    "parcels": {
+     "title": "Growing space on the Squamish plot, in square feet",
+     "rows": [
+      {
+       "label": "South parcel (35 x 230 ft)",
+       "v": 8050,
+       "say": "8,050 sq ft"
+      },
+      {
+       "label": "North parcel (30 x 65 ft)",
+       "v": 1950,
+       "say": "1,950 sq ft"
+      },
+      {
+       "label": "Total (about 0.23 acres)",
+       "v": 10000,
+       "say": "10,000 sq ft",
+       "hl": true
+      }
+     ],
+     "note": "Source: Young Agrarians listing as reported by The Squamish Chief; areas and total are our arithmetic. The 25 by 100 foot tunnel (2,500 sq ft) sits inside the south parcel and is not added to the total."
+    },
+    "farmed": {
+     "title": "Farm reserve land in the District of Squamish, 2017, in hectares",
+     "rows": [
+      {
+       "label": "Usable reserve land",
+       "v": 499,
+       "say": "499 ha"
+      },
+      {
+       "label": "Farmed",
+       "v": 9,
+       "say": "9 ha (1.8%)",
+       "hl": true
+      }
+     ],
+     "note": "Source: B.C. Agricultural Land Use Inventory, Squamish and Area D, 2017"
+    },
+    "matching": {
+     "title": "People registered with Young Agrarians around Squamish, 2021",
+     "rows": [
+      {
+       "label": "Land seekers",
+       "v": 13,
+       "say": "12 to 14",
+       "hl": true
+      },
+      {
+       "label": "Landowners",
+       "v": 2.5,
+       "say": "2 to 3"
+      }
+     ],
+     "note": "Source: Squamish CAN 2021 progress report to the District. Counts were given as ranges; bars show the midpoints, about 4 to 7 seekers per owner (our arithmetic)."
+    }
+   },
+   "take": "Growers can find the listing and contact the land matcher through youngagrarians.org/land; farm experience and a business plan are preferred.",
+   "body": "[[glance]]\n\n## What is on offer\n\nA Squamish property owner has growing space to share with a small farmer. Young Agrarians, a Canada-wide charity that runs land matching in B.C. and Alberta, posted it on November 30. To apply, contact the Metro Vancouver and Fraser Valley land matcher through [the listing](https://youngagrarians.org/land-opportunity-1-4-acre-urban-farm-opportunity-for-mixed-vegetables-flowers-bees-and-nursery-operations-squamish-bc/), also found at youngagrarians.org/land. The listing gives no deadline, rent or lease length.\n\nThe listing title names mixed vegetables, flowers, bees and nursery operations. Its text says the land is set up as a market garden and suits a vegetable or flower grower, who could start \"with minimal land preparation.\" The space sits on a one acre property with three rented homes. No address is public, and Young Agrarians told [The Squamish Chief](https://www.squamishchief.com/local-news/land-opportunity-available-in-squamish-for-small-scale-farmer-13091736) it can share only limited details.\n\n## The details\n\n- South parcel: about 35 by 230 feet, with built beds, a small shed and a 25 by 100 foot tunnel with fans\n- North parcel: about 30 by 65 feet, an extra growing bed across the driveway\n- Municipal water and power, several hydrants and irrigation systems\n- A farm stand the owner is building, expected by summer 2027\n\nThe Chief gives the size as both .25 acre and 2.5 acres. By our arithmetic the parcels add up to about 0.23 acres.\n\n[[bars parcels]]\nThe owner is open to a crop share or profit share deal, and ideally the farmer would help the property get farm status. For an operation under 0.8 hectares, that takes at least $10,000 in gross farm income, [BC Assessment says](https://info.bcassessment.ca/services-and-products/Shared%20Documents/BCAL15102%20BCA_farm_brochure_digital.pdf).\n\n## Why land matters here\n\nIn the District of Squamish, 9 of 499 hectares of usable farm reserve land was farmed in 2017, [a provincial inventory shows](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/strengthening-farming/land-use-inventories/squamish_ead_aluireport_v2.pdf). A 2021 report by the District and Small Business BC gives two per cent, or 47 hectares, but that covers the District plus regional Electoral Area D. It named land matching as one solution.\n\n[[bars farmed]]\nA 2016 report Young Agrarians helped write found land is the biggest challenge for new B.C. farmers. The reserve makes up five per cent of B.C., and about half of it is farmed. Southwestern B.C. has Canada's most expensive farmland, The Squamish Chief notes.\n\nA separate, undated [valley plan study](https://www.slrd.bc.ca/sites/default/files/SVAP%20-%20Market%20Opportunity%20Analysis.pdf), covering its own study area, counts over 550 hectares of private reserve land available for farming. The wider agri-food sector, not just farms, counted [135 Squamish businesses in 2021](https://squamish.ca/yourgovernment/news/agri-food-impact-study-reveals-thriving-industry/).\n\n## Matches so far\n\nIn 2021, Squamish CAN co-hosted a land matching session with Young Agrarians with 45 participants, including six Squamish landowners, [a Squamish CAN progress report to the District says](https://www.squamishfoodpolicycouncil.com/uploads/1/2/5/1/125138143/svap_2021_presentation.pdf).\n\n[[bars matching]]\nIn 2022, Squamish CAN was matched with one acre held by Easter Seals, and Rebecca and Nick Bolkowy with half an acre, [Young Agrarians says](https://youngagrarians.org/tag/squamish-farm/). Matching is free, [funded by Canada and B.C.](https://youngagrarians.org/courses/land-leasing-101/)\n\nMore on our [jobs and economy](/issues/jobs-and-economy/) and [growth and development](/issues/growth-and-development/) pages.",
+   "visual": {
+    "type": "big",
+    "big": "1/4 acre",
+    "small": "Beds, tunnel, water and power included"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/land-opportunity-available-in-squamish-for-small-scale-farmer-13091736"
+   ],
+   "review_scores": [
+    6.8,
+    6.7,
+    8.1,
+    7.3
+   ],
+   "researched": true,
+   "social": "A quarter acre in Squamish comes ready to farm: built beds, a 25 by 100 foot growing tunnel with fans, water and power. Young Agrarians' matching service is free; rent isn't listed.\n\nIn 2017, only 9 of 499 usable hectares of farm reserve land in the District was being farmed. Lease length and a deadline aren't listed either. What the owner wants in a farmer and how to reach the land matcher:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How should Squamish get more unused farm reserve land growing food?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Leave it to groups like Young Agrarians",
+      "means": "Land matching would stay with charities and willing landholders."
+     },
+     {
+      "key": "b",
+      "label": "District should actively help match land",
+      "means": "The District would take a bigger role connecting farmers and landholders."
+     },
+     {
+      "key": "c",
+      "label": "Change rules to make farming cheaper",
+      "means": "Local rules or tax settings would be looked at to lower farm costs."
+     },
+     {
+      "key": "d",
+      "label": "Local farming is not a priority",
+      "means": "Effort and money would go to other needs instead."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-farm-plot-needs-grower.jpg",
+    "alt": "The granite face of the Stawamus Chief rising above the water and green shrubs under a partly cloudy sky",
+    "caption": "The Stawamus Chief in Squamish.",
+    "credit": "Stephenrees, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stawamus_Chief,_Squamish,_BC.JPG"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-farm-plot-needs-grower-2.jpg",
+     "alt": "Forested slopes and granite cliffs below a lightly snow-dusted peak near Squamish",
+     "caption": "Mountains and forest around Squamish.",
+     "credit": "Psi4ce at English Wikipedia, Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish-Squaw-Chief.jpg"
+    }
+   ],
+   "og": "squamish-farm-plot-needs-grower.png"
+  },
+  {
    "slug": "shoebox-gifts-unhoused-squamish-dec-24",
    "s": "community",
    "tier": "card",
