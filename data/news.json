@@ -66,6 +66,147 @@
  ],
  "stories": [
   {
+   "slug": "eatclean-squamish-restaurant-inspections",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-04",
+   "head": "Free site shows health inspection records for 231 Squamish food spots",
+   "dek": "Before you book dinner, you can look up what health inspectors found at 231 Squamish restaurants and food businesses on one free website. EatClean, built by a Surrey software developer, gathers public health authority inspection records into one searchable place.",
+   "gist": [
+    "A new free website called EatClean puts public health inspection records for restaurants and other food businesses in one easy place.",
+    "It lists 231 food businesses in Squamish, which had 216 inspections in the past year, according to the site.",
+    "It is a private site, not an official grade, and it does not explain how it counts violations or ranks places.",
+    "You can try it at eatclean.ca, read the health authority's own free reports, or report a food safety worry to the health authority."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Website",
+     "v": "eatclean.ca, free"
+    },
+    {
+     "level": "mid",
+     "k": "Squamish listings",
+     "v": "231 food businesses"
+    },
+    {
+     "level": "mid",
+     "k": "Past year",
+     "v": "216 inspections in Squamish"
+    },
+    {
+     "level": "mid",
+     "k": "Whole database",
+     "v": "About 27,000 places, 334 communities"
+    },
+    {
+     "level": "mid",
+     "k": "Official inspector",
+     "v": "Vancouver Coastal Health"
+    }
+   ],
+   "bars": {
+    "squamish": {
+     "title": "Squamish on EatClean: food businesses listed and inspections in the past year",
+     "rows": [
+      {
+       "label": "Food businesses listed",
+       "v": 231,
+       "say": "231",
+       "hl": true
+      },
+      {
+       "label": "Inspections, past year",
+       "v": 216,
+       "say": "216"
+      }
+     ],
+     "note": "Source: The Squamish Chief, citing EatClean."
+    },
+    "display": {
+     "title": "Share showing their hygiene rating, 2025 (%)",
+     "rows": [
+      {
+       "label": "Wales",
+       "v": 95,
+       "say": "95%"
+      },
+      {
+       "label": "Northern Ireland",
+       "v": 92,
+       "say": "92%"
+      }
+     ],
+     "note": "Source: UK Food Standards Agency, 2025 audit. Showing the rating is required in Wales and Northern Ireland. B.C. has no such rule."
+    }
+   },
+   "take": "You can look up the inspection history of 231 Squamish food businesses for free at eatclean.ca, or read Vancouver Coastal Health's official reports directly.",
+   "body": "[[glance]]\n\n## What it shows for Squamish\n\nA new website called EatClean lists 231 restaurants and food businesses in Squamish. The site counts 216 inspections among them in the past year. The Squamish Chief [reported on the new tool](https://www.squamishchief.com/local-news/new-free-tool-tracks-kitchen-hygiene-at-squamish-metro-vancouver-restaurants-13096475).\n\nWhat you can do:\n\n- Try the site at [eatclean.ca](https://eatclean.ca). It is free.\n- Read the official reports through Vancouver Coastal Health's [View inspection reports](https://www.vch.ca/en/service/restaurant-inspections-and-reports) link.\n- Report a food safety concern with the health authority's [Health Protection Feedback Form](https://www.vch.ca/en/health-topics/food-safety).\n\n[[bars squamish]]\nFewer inspections than listings does not on its own mean anything is wrong. [Provincial guidance](https://www2.gov.bc.ca/assets/gov/health/about-bc-s-health-care-system/public-health/environmental-health/food_safety_evidence_review.pdf) says how often a place is inspected should depend on its risk. It suggests routine visits at least every six months, with exceptions.\n\nThe site ranks the worst offenders by their lifetime violation tickets, and also ranks the cleanest places. It does not explain how those lifetime counts are calculated. Vancouver Coastal Health itself does not give a pass or fail grade and lists each violation instead, according to the third party site [Pass or Fail](https://passorfail.ca/), which also gathers Canadian inspection data.\n\nEatClean pulls records from Fraser Health, Interior Health and Vancouver Coastal Health. It features Vancouver, Burnaby, Richmond, Surrey, North Vancouver, West Vancouver and Squamish. The Squamish Chief also reports the database holds about 27,000 food businesses across 334 communities. EatClean is a private site, not an official rating.\n\n## How inspections work here\n\n- Vancouver Coastal Health [inspects food businesses](https://www.vch.ca/en/service/restaurant-inspections-and-reports) in Squamish, Whistler, Pemberton, Vancouver, Richmond, the North Shore and other areas. Its reports are free online.\n- [Every visit produces a report](https://www.vch.ca/en/service/restaurant-inspections-and-reports) that either confirms the business follows the rules or lists problems to fix.\n- Inspectors [visit on a regular schedule and when someone complains](https://www.vch.ca/en/health-topics/food-safety), doing more than 16,000 inspections a year across the region.\n- [Every restaurant, takeout and caterer needs a permit](https://www.vch.ca/en/health-topics/food-safety), renewed each year.\n- The province says [one in eight British Columbians](https://www2.gov.bc.ca/gov/content/health/keeping-bc-healthy-safe/food-safety) gets food poisoning every year.\n\nIn a [2019 article](https://www.vancouverisawesome.com/food-and-drink/restaurant-inspections-metro-vancouver-bc-1946431), the health authority's senior inspector for the Sea to Sky area said closures are rare, with about two or three in Squamish in the past year. A place can reopen only after passing a new inspection. You can read the [yearly closure lists here](https://www.vch.ca/en/service/restaurant-inspections-and-reports). The page has lists for 2016 to 2024 and for 2026, but none for 2025.\n\n## Who made it and why\n\nEatClean was started by Anup Saund, a software developer in Surrey who is originally from the U.K.\n\n\"A five-star review tells you the food is good. It doesn't tell you what the health inspector found in the kitchen,\" he told The Squamish Chief. \"Consumers just don't know what's going on in the kitchen,\" he said, adding that this means there isn't the accountability there could be.\n\nHe also wants to celebrate places that keep high standards. \"I would love people to use it to just get familiar with places before they go,\" he said. In the short term, he may visit top restaurants and give them a laminated poster for their window. He would like to eventually have a reward system here. He has no plans to make money from the site for now.\n\n## How other places do it\n\nIn the U.K., the Food Standards Agency gives each food business a hygiene rating from one to five. [B.C. has no rule](https://science.food.gov.uk/article/122600.xml) requiring restaurants to post a hygiene score. Wales has required it since 2013 and Northern Ireland since 2016. In England, showing the rating is voluntary and [far fewer businesses do](https://science.food.gov.uk/article/162577-food-hygiene-rating-scheme-audit-of-display-and-business-survey-2025).\n\n[[bars display]]\nIn Canada, Toronto's [DineSafe program](https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/food-safety/dinesafe/) gives each place a Pass, Conditional Pass or Closed result on a sign posted at the restaurant.",
+   "visual": {
+    "type": "big",
+    "big": "231",
+    "small": "Squamish food businesses listed"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/new-free-tool-tracks-kitchen-hygiene-at-squamish-metro-vancouver-restaurants-13096475"
+   ],
+   "review_scores": [
+    6.7,
+    6.8,
+    6.8,
+    7
+   ],
+   "researched": true,
+   "social": "Ever wondered what a health inspector found in the kitchen of your favourite Squamish spot?\n\nA new free website called EatClean lists inspection records for 231 Squamish restaurants and food businesses, pulled from public health authority reports. It is not an official grade. The website address, the official reports and how to report a concern:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "Should Squamish eateries post their health inspection results on the door?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, it should be required",
+      "means": "Every food business would have to show its results where customers can see them."
+     },
+     {
+      "key": "b",
+      "label": "Yes, but only if they choose",
+      "means": "Businesses could post results if they wanted to, like a window poster."
+     },
+     {
+      "key": "c",
+      "label": "No, online records are enough",
+      "means": "People would keep looking up inspection reports on websites instead."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/eatclean-squamish-restaurant-inspections.jpg",
+    "alt": "Downtown Squamish street lined with shops, restaurants, banners and parked cars under a cloudy sky",
+    "caption": "Shops and eateries along Cleveland Avenue in downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/eatclean-squamish-restaurant-inspections-2.jpg",
+     "alt": "Downtown Squamish street with a hotel sign and storefronts, snow-capped mountain in the distance under blue sky",
+     "caption": "Downtown Squamish, with Mount Garibaldi in the background.",
+     "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+    },
+    {
+     "file": "/news/photos/eatclean-squamish-restaurant-inspections-3.jpg",
+     "alt": "Squamish Town Centre stone sign by a road with the Stawamus Chief granite cliffs behind",
+     "caption": "Entrance to Squamish's town centre below the Stawamus Chief.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    }
+   ],
+   "og": "eatclean-squamish-restaurant-inspections.png"
+  },
+  {
    "slug": "squamish-farm-plot-needs-grower",
    "s": "community",
    "tier": "card",
