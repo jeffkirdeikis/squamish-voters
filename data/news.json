@@ -66,6 +66,294 @@
  ],
  "stories": [
   {
+   "slug": "darrell-bay-tide-gauge-went-dark",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-04",
+   "head": "Squamish tide gauge went dark at the king tide peak. Fixed by Christmas?",
+   "dek": "The tide gauge Squamish staff watched during the flood emergency stopped working on November 26, when the king tide was at its highest. The District asked MP Patrick Weiler for an urgent fix in a letter from Mayor Sean Easton. A federal official says the letter got key facts wrong, and says a repair before Christmas is possible but not guaranteed.",
+   "gist": [
+    "Waves swamped the Darrell Bay tide gauge on November 26, the day of the highest king tide, and it stopped sending live water levels.",
+    "District staff used those live readings to guide sandbagging and berm building, and to update residents during the flood emergency.",
+    "The mayor's letter said the gauge was unfunded and meant to be shut down, but the federal agency that runs it says neither is true.",
+    "A fix before Christmas is possible, not promised; the District names December 23 for the next king tide, the federal forecast December 26."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Gauge failed",
+     "v": "Nov. 26, at the highest king tide"
+    },
+    {
+     "level": "mid",
+     "k": "Mayor's claims",
+     "v": "Unfunded, meant to be decommissioned; DFO says neither"
+    },
+    {
+     "level": "mid",
+     "k": "Gauge repair",
+     "v": "$10,000 to $12,000, no firm date"
+    },
+    {
+     "level": "mid",
+     "k": "District's date",
+     "v": "Dec. 23, in its letter to the MP"
+    },
+    {
+     "level": "mid",
+     "k": "Federal forecast",
+     "v": "Dec. 26, about 9 a.m., over 5 m"
+    }
+   ],
+   "bars": {
+    "tide": {
+     "title": "Darrell Bay tide heights, in metres",
+     "rows": [
+      {
+       "label": "Nov. 2026 peak, forecast",
+       "v": 5.058,
+       "say": "5.058 m",
+       "hl": true
+      },
+      {
+       "label": "Station large tide level",
+       "v": 5.1,
+       "say": "5.10 m"
+      },
+      {
+       "label": "Highest astronomical tide",
+       "v": 5.17,
+       "say": "5.17 m"
+      }
+     ],
+     "note": "Fisheries and Oceans Canada station 07808 page (snapshot c. April 2026) and Squamish Chief, Nov. 24, 2026."
+    },
+    "surge": {
+     "title": "Extra water on top of the tide, in centimetres",
+     "rows": [
+      {
+       "label": "Dec. 2022 surge (estimate)",
+       "v": 70,
+       "say": "about 70 cm"
+      },
+      {
+       "label": "2026 El Niño (estimate, low)",
+       "v": 30,
+       "say": "about 30 cm"
+      },
+      {
+       "label": "2026 El Niño (estimate, high)",
+       "v": 40,
+       "say": "about 40 cm"
+      },
+      {
+       "label": "Nov. 2026 forecast, low",
+       "v": 40,
+       "say": "40 cm",
+       "hl": true
+      },
+      {
+       "label": "Nov. 2026 forecast, high",
+       "v": 70,
+       "say": "70 cm",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief, Nov. 24, 2026 (2022 surge and El Niño estimates) and Nov. 26, 2026 (Environment Canada forecast of 40 to 70 cm, shown as low and high ends)."
+    }
+   },
+   "take": "No firm repair date is set, so check Darrell Bay tide predictions (station 07808) at tides.gc.ca; the District's letter names Dec. 23 for the next king tide, while the federal forecast shows over 5 metres on Dec. 26 around 9 a.m.",
+   "body": "[[glance]]\n**Updated December 4:** We added that council agreed at its December 1 meeting to have the mayor send the letter to MP Patrick Weiler.\n\n**What you can do:** check live and forecast tides for Darrell Bay (station 07808) at [tides.gc.ca](https://www.tides.gc.ca/en/stations/07808) and sign up for District of Squamish emergency alerts.\n\n- There is no firm repair date and no backup plan if the work misses Christmas.\n- The District's letter names Dec. 23 as the next king tide. The federal forecast shows tides over 5 metres on Dec. 26 around 9 a.m.\n- The next closest monitor is at Point Atkinson in West Vancouver. The tide passes there first, so timing and height in Squamish differ, McCooey said.\n\n## What happened\n\nThe District declared a [state of local emergency on November 24](https://www.squamishchief.com/local-news/update-squamish-declares-state-of-emergency-as-high-tides-threaten-flooding-13053913), and crews built sandbag walls and berms along Loggers Lane. Staff relied on live water levels from the federal tide gauge at Darrell Bay. On November 26, when the king tides were highest, waves engulfed the station and it went dark, the [Squamish Chief reports](https://www.squamishchief.com/local-news/tide-monitor-station-went-offline-during-squamish-king-tides-13095768).\n\nIn a written statement, sent before the federal clarification below, the District said water level tracking \"supported our recent flood protection efforts such as berm construction and sandbagging and was instrumental in providing accurate and useful information to Squamish residents and businesses.\" See our [flood protection](/issues/flood-protection/) page.\n\n## The letter and the federal reply\n\nThe letter from Mayor [Sean Easton](/council/sean-easton/) to MP Patrick Weiler was in the package for the [December 1 council meeting](/meetings/2026-12-01-regular/). It called the request urgent and said the station was not funded, was meant to be decommissioned years ago, and \"requires refurbishment\".\n\nAt that December 1 meeting, council agreed that Mayor Easton will send the letter to Weiler asking for urgent help to repair the station. The mayor told council the station stopped working and is no longer funded.\n\nMariah McCooey, West Coast director of hydrography with the Canadian Hydrographic Service, disagrees. \"It's not set to be decommissioned,\" she said. She said it is paid for from a shared pool for the whole coast, not by a single funder such as the Port of Vancouver. A [station page snapshot from about April 2026](https://www.tides.gc.ca/en/stations/07808) lists it as permanent. Weiler is looking into it, his office says. The District did not answer the Chief by deadline.\n\n## How high the water got\n\nThe November peak was [forecast at 5.058 metres](https://www.squamishchief.com/local-news/environment-canada-warns-of-flood-risk-in-squamish-similar-to-2022-event-13053913), close to the station's [highest astronomical tide of 5.17 metres and above its 5.10 m \"large tide\" level](https://www.tides.gc.ca/en/stations/07808).\n\n[[bars tide]]\nEnvironment Canada [forecast water 40 to 70 centimetres above normal tide levels](https://www.squamishchief.com/local-news/downtown-squamish-evades-major-damage-due-to-weather-surge-and-king-tide-13065736). McCooey said the gauge glitched because the actual tide ran higher than predicted. Separately, she said king tides, a warm Pacific water mass called a Kelvin wave, and heavy rain stacked up to raise flood risk. Squamish's [20 kilometre dike system is incomplete](https://www.pentictonherald.ca/spare_news/article_7df8c6cc-eab7-5b45-8924-fe90f681a169.html).\n\n[[bars surge]]\n## The fix\n\n- Plan: raise the radar sensor and look at creating redundancy; no cost or timeline was given for the redundancy\n- Cost: $10,000 to $12,000\n- Timing: after an ongoing operation, \"potentially before Christmas\", but not guaranteed\n- For scale: a [$4,049,878 federal grant (c. 2020)](https://www.watercanada.net/district-of-squamish-receives-4-million-grant-for-flood-protection-project/) toward the downtown X̱wún̓eḵw Park sea dike\n\n\"So is it important? Like absolutely, but ... it's not interrupting the ability to look ahead to plan,\" McCooey said.\n\n## What we don't know\n\n- The water level recorded on Nov. 26 before the gauge went dark\n- How much timing and height differ between Point Atkinson and Squamish\n- Where the decommission and funding claims in the letter came from",
+   "visual": {
+    "type": "big",
+    "big": "Dec 26",
+    "small": "Next king tide over 5 m (federal forecast)"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/tide-monitor-station-went-offline-during-squamish-king-tides-13095768"
+   ],
+   "review_scores": [
+    6.5,
+    6.9,
+    6.8,
+    6.3
+   ],
+   "researched": true,
+   "social": "During last month's flood emergency, District staff watched the tide gauge at Darrell Bay to guide sandbagging and berm building downtown. On November 26, the worst day, waves swamped it and it went dark.\n\nThe mayor's letter to our MP said the gauge was unfunded and meant to be decommissioned. A federal tide official says neither is true. A $10,000 to $12,000 fix could come before Christmas, but it is not certain, and the District's letter and the federal forecast name different dates for the next king tide. What went wrong, who says what and what we still don't know:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown",
+    "loggers-east"
+   ],
+   "poll": {
+    "q": "Should the District of Squamish pay for its own backup tide gauge?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, fund a District backup gauge",
+      "means": "Squamish would pay for its own live water readings alongside the federal gauge."
+     },
+     {
+      "key": "b",
+      "label": "Only if Ottawa misses the Christmas tides",
+      "means": "The District would step in only if the federal repair is not done in time."
+     },
+     {
+      "key": "c",
+      "label": "No, leave it to Fisheries and Oceans",
+      "means": "The federal agency that owns the gauge would keep paying for repairs and upkeep."
+     },
+     {
+      "key": "d",
+      "label": "No, use forecasts and Point Atkinson",
+      "means": "No new spending, relying on tide predictions and the West Vancouver gauge."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/darrell-bay-tide-gauge-went-dark.jpg",
+    "alt": "Wooden ferry dock at Darrell Bay extending into Howe Sound under grey cloud, with mountains behind",
+    "caption": "The Darrell Bay ferry dock on Howe Sound, south of Squamish.",
+    "credit": "dvs from Vermont, USA, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Darrell_Bay_Ferry_dock_(48772718307).jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/darrell-bay-tide-gauge-went-dark-2.jpg",
+     "alt": "Calm water and mudflats at Darrell Bay with a docked ship and low cloud over the mountains",
+     "caption": "Low cloud over the water at Darrell Bay, near Squamish.",
+     "credit": "outofthought, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Darrell_Bay_-_panoramio.jpg"
+    }
+   ],
+   "og": "darrell-bay-tide-gauge-went-dark.png",
+   "checked_meetings": [
+    "2026-12-01-regular@2026-12-02T18:53:32.334Z"
+   ],
+   "updated": "2026-12-04"
+  },
+  {
+   "slug": "holiday-parade-road-closures-dec-5",
+   "s": "move",
+   "tier": "card",
+   "date": "2026-12-04",
+   "head": "Saturday's parade: Cleveland Avenue closed 3 to 6 p.m., two bus stops shut",
+   "dek": "Heading downtown tomorrow, Saturday, December 5? Cleveland Avenue closes 3 to 6 p.m. for the Downtown Squamish Holiday Parade, and two bus stops close 2 to 7 p.m. The times come from parade sponsor Woodfibre LNG.",
+   "gist": [
+    "Cleveland Avenue downtown closes from 3 to 6 p.m. on Saturday, December 5, for the Holiday Parade, which starts at 5 p.m.",
+    "Vancouver Street and part of Loggers Lane close from 5 to 6 p.m., and only emergency vehicles can get into the Oceanfront then.",
+    "Bus riders should use the library stop or Cleveland Avenue at Pemberton Avenue, because the Junction Park and Winnipeg Street stops close 2 to 7 p.m.",
+    "The times come from sponsor Woodfibre LNG, and we found no District or BC Transit notice, so check with them before you go."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Parade starts",
+     "v": "Sat, Dec 5, 5 p.m., the Log Sort"
+    },
+    {
+     "level": "mid",
+     "k": "Cleveland Avenue",
+     "v": "Closed 3 to 6 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Bus stops closed",
+     "v": "2 stops on Cleveland, 2 to 7 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Oceanfront access",
+     "v": "Emergency vehicles only, 5 to 6 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Accessible drop-off",
+     "v": "Second Avenue, outside Stan Clarke Park"
+    }
+   ],
+   "bars": {
+    "timeline": {
+     "title": "How long each closure lasts Saturday (hours)",
+     "rows": [
+      {
+       "label": "Bus stops closed (from 2 p.m.)",
+       "v": 5,
+       "say": "2 to 7 p.m."
+      },
+      {
+       "label": "Cleveland closed (from 3 p.m.)",
+       "v": 3,
+       "say": "3 to 6 p.m.",
+       "hl": true
+      },
+      {
+       "label": "Vancouver and Loggers (from 5 p.m.)",
+       "v": 1,
+       "say": "5 to 6 p.m."
+      },
+      {
+       "label": "Oceanfront emergency only (from 5 p.m.)",
+       "v": 1,
+       "say": "5 to 6 p.m."
+      }
+     ],
+     "note": "Times from the Woodfibre LNG closure notice. Hours are our arithmetic."
+    }
+   },
+   "take": "If you take the bus downtown Saturday between 2 and 7 p.m., use the stop in front of the Squamish Public Library or the one on Cleveland Avenue at Pemberton Avenue.",
+   "body": "[[glance]]\n\n## Road closures\n\nThe Downtown Squamish Holiday Parade runs on Saturday, December 5. These roads close for it:\n\n- Cleveland Avenue, between Pemberton Avenue and Vancouver Street: closed 3 to 6 p.m.\n- Vancouver Street, between Cleveland Avenue and Loggers Lane: closed 5 to 6 p.m.\n- Loggers Lane, from Vancouver Street to Galbraith Road: closed 5 to 6 p.m.\n- Access to the Oceanfront: blocked 5 to 6 p.m., with emergency vehicle access only.\n\nThese times come from a [notice posted by Woodfibre LNG](https://woodfibrelng.ca/), which [co-sponsors the parade with the District](https://www.downtownsquamish.com/events/join-us-on-saturday-december-5-for-the-annual-holiday-parade/). We found no District of Squamish or BC Transit notice for 2026 that confirms them, so check before you head out.\n\nLast year the parade ran from 5 to about 6:15 p.m. on the same route ([Explore Squamish](https://www.exploresquamish.com/event/downtown-squamish-holiday-parade/)), so allow extra time after 6 p.m.\n\n[[bars timeline]]\n## Getting in and out of downtown\n\n- Oceanfront: if you live or work there, plan to drive in or out before 5 p.m. or after 6 p.m. Woodfibre LNG lists Oceanfront access as blocked from 5 to 6 p.m., except for emergency vehicles.\n- Bailey Street: open from 1 to 11 p.m. to help traffic leave downtown, according to the notice.\n- Accessible drop-off: on Second Avenue, outside Stan Clarke Park.\n\nThe notice does not say which part of Bailey Street will be open. The District gated the gravel section north of downtown in 2021 and opens it only in emergencies, and in August 2026 it closed part of the street to vehicles because of wildfire risk ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/bailey-street-closure-now-in-effect/)). The District can say which section will be open.\n\n## Bus stop changes\n\nTwo bus stops on Cleveland Avenue close from 2 to 7 p.m.:\n\n- Cleveland Avenue at Victoria Street (Junction Park)\n- Cleveland Avenue at Winnipeg Street\n\nUse these stops instead:\n\n- In front of the Squamish Public Library\n- Cleveland Avenue at Pemberton Avenue\n\nExpect bus delays downtown, especially from 5 to 6 p.m., and check with BC Transit before you travel. The closure list does not explain how buses reach the stops while Cleveland Avenue is closed. For the 2025 Pride Parade, all downtown buses detoured along Loggers Lane and the Junction Park stop closed ([Squamish Chief](https://www.squamishchief.com/local-news/driving-squamish-ditching-near-alice-lake-today-10487467)). But Loggers Lane at Vancouver Street is also closed from 5 to 6 p.m. this Saturday. The District of Squamish and BC Transit run the local bus system together ([Squamish-Lillooet Regional District](https://www.slrd.bc.ca/services/public-transit/squamish-transit-information)). More on getting around is on our [transit and Highway 99 page](/issues/transit-and-highway-99/).\n\n## Where and when\n\n- Date: Saturday, December 5\n- Parade starts: 5 p.m. at the Log Sort, 39540 Galbraith Ave., near the Squamish Yacht Club\n- Route: along Vancouver Street, right onto Cleveland Avenue, ending at Pemberton Avenue ([Squamish Reporter](https://www.squamishreporter.com/2026/11/21/downtown-squamish-holiday-parade-2026/))\n- No candy: nothing can be thrown or handed out from floats or along the route ([Downtown Squamish BIA](https://www.downtownsquamish.com/events/join-us-on-saturday-december-5-for-the-annual-holiday-parade/))\n- Downtown shops have been asked to stay open until 7 p.m. ([Downtown Squamish BIA](https://www.downtownsquamish.com/events/join-us-on-saturday-december-5-for-the-annual-holiday-parade/))\n\n## What the notice doesn't say\n\n- Which Oceanfront roads are blocked from 5 to 6 p.m.\n- Whether Pemberton Avenue and Loggers Lane north of Vancouver Street close.\n- Which street the library bus stop is on.\n- Where to park, or whether there are parking limits along the route.\n- How to book or use the Second Avenue drop-off.\n- What happens if the weather is bad.\n\n## About the parade\n\nThe Downtown Squamish Business Improvement Association runs the parade in partnership with the District ([Squamish Reporter](https://www.squamishreporter.com/2026/06/09/downtown-squamish-bia-hopes-to-make-the-core-a-destination/)). Organizers will approve up to 30 vehicles this year, and entries closed November 27 ([Squamish Reporter](https://www.squamishreporter.com/2026/11/21/downtown-squamish-holiday-parade-2026/)). Businesses paid $30 to enter and registered nonprofits paid nothing ([Downtown Squamish BIA](https://www.downtownsquamish.com/events/join-us-on-saturday-december-5-for-the-annual-holiday-parade/)). For comparison, the 2023 parade had 47 floats.\n\n## Earlier years\n\n- 2000 to 2005: it was called the Santa Claus Parade, and council approved its road closures by resolution, mainly on Cleveland Avenue between Vancouver Street and Pemberton Avenue ([council minutes, 2000](https://squamish.civicweb.net/document/10429/)).\n- 2005: council required organizers to warn affected businesses three weeks ahead and announce closures in local media ([council minutes, 2005](https://squamish.civicweb.net/document/11065/)).\n- 2023: the route changed to start at the Log Sort ([Downtown Squamish BIA](https://www.downtownsquamish.com/events/holiday-parade/)). The Squamish Chief reported \"thousands\" of people watched 47 floats, and said getting through the crowds was stressful ([Squamish Chief](https://www.squamishchief.com/opinion/editorial-what-a-holiday-parade-squamish-7929910)).\n- 2024: the parade was part of the first Squamish Holiday Festival, with a market at Squamish Plaza and Santa's Grotto ([Downtown Squamish BIA](https://www.downtownsquamish.com/events/join-us-on-november-30-2024-for-the-annual-holiday-parade/)).\n\nFor live traffic and weather, see our [today page](/today/).",
+   "visual": {
+    "type": "big",
+    "big": "3 to 6 p.m.",
+    "small": "Cleveland Avenue closed Saturday"
+   },
+   "src": [
+    "Woodfibre LNG",
+    "https://woodfibrelng.ca/"
+   ],
+   "review_scores": [
+    6.3,
+    6.7,
+    7.5,
+    7.8
+   ],
+   "researched": true,
+   "social": "Cleveland Avenue closes 3 to 6 p.m. tomorrow, Saturday, December 5, and two downtown bus stops shut 2 to 7 p.m. for the Holiday Parade.\n\nVancouver Street and part of Loggers Lane close 5 to 6 p.m., and only emergency vehicles can get into the Oceanfront then. The times come from sponsor Woodfibre LNG. We found no District or BC Transit notice, so check before you go. Every closure, where to catch the bus instead and where to get dropped off:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown",
+    "oceanfront"
+   ],
+   "photo": {
+    "file": "/news/photos/holiday-parade-road-closures-dec-5.jpg",
+    "alt": "Downtown Squamish street lined with shops and parked cars, with a snow-capped mountain under clear blue sky",
+    "caption": "Downtown Squamish, looking north toward the mountains.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/holiday-parade-road-closures-dec-5-2.jpg",
+     "alt": "Downtown Squamish street with shops, hanging flower baskets and banners under a cloudy sky",
+     "caption": "Cleveland Avenue in downtown Squamish.",
+     "credit": "Guerinf, CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+    },
+    {
+     "file": "/news/photos/holiday-parade-road-closures-dec-5-3.jpg",
+     "alt": "Stone sign reading Squamish Town Centre beside a road, with the Stawamus Chief in the background",
+     "caption": "The entrance to downtown Squamish, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    }
+   ],
+   "og": "holiday-parade-road-closures-dec-5.png"
+  },
+  {
    "slug": "westwinds-seniors-housing-wait",
    "s": "housing",
    "tier": "card",
