@@ -66,6 +66,189 @@
  ],
  "stories": [
   {
+   "slug": "westwinds-seniors-housing-wait",
+   "s": "housing",
+   "tier": "card",
+   "date": "2026-12-04",
+   "head": "Westwinds affordable seniors' homes: about 70 waiting, applications paused",
+   "dek": "Seniors hoping for an affordable home at Westwinds can't apply right now. The society will say on social media, including its Facebook page, when applications reopen. The nonprofit Squamish Senior Living Society rents 232 homes on Third Avenue for about $825 to $1,060 a month. Applicants can have assets of no more than $250,000 or $500,000, depending on the rent level.",
+   "gist": [
+    "Westwinds on Third Avenue has 232 affordable rental homes for seniors who can live independently, and about 70 people are on its waiting list.",
+    "The estimated wait is 12 to 18 months, and the society has paused new applications because screening so many people takes too much staff time.",
+    "To qualify, seniors can have no more than $250,000 in assets for the lower rent or $500,000 for the moderate rent.",
+    "The society will post on social media, including its Facebook page, when applications open again."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Waiting list",
+     "v": "About 70, 12 to 18 month wait"
+    },
+    {
+     "level": "mid",
+     "k": "New inquiries",
+     "v": "About 20 a month"
+    },
+    {
+     "level": "mid",
+     "k": "Applications",
+     "v": "Paused for now"
+    },
+    {
+     "level": "mid",
+     "k": "Monthly rent",
+     "v": "About $825 to $1,060"
+    },
+    {
+     "level": "mid",
+     "k": "Asset limit",
+     "v": "$250,000 or $500,000"
+    }
+   ],
+   "bars": {
+    "demand": {
+     "title": "Westwinds homes and demand (number)",
+     "rows": [
+      {
+       "label": "Homes in the building",
+       "v": 232,
+       "say": "232 homes"
+      },
+      {
+       "label": "Seniors waiting",
+       "v": 70,
+       "say": "about 70",
+       "hl": true
+      },
+      {
+       "label": "New inquiries a month",
+       "v": 20,
+       "say": "about 20"
+      }
+     ],
+     "note": "Source: The Squamish Chief, Dec. 4, 2026."
+    },
+    "rents": {
+     "title": "Westwinds monthly rent range, 2022 and now (dollars)",
+     "rows": [
+      {
+       "label": "Lowest rent, 2022",
+       "v": 767,
+       "say": "$767"
+      },
+      {
+       "label": "Lowest rent, now",
+       "v": 825,
+       "say": "about $825",
+       "hl": true
+      },
+      {
+       "label": "Highest rent, 2022",
+       "v": 990,
+       "say": "$990"
+      },
+      {
+       "label": "Highest rent, now",
+       "v": 1060,
+       "say": "about $1,060",
+       "hl": true
+      }
+     ],
+     "note": "Sources: BC Gov News, April 2022; The Squamish Chief, Dec. 4, 2026. Rent depends on tenant income."
+    },
+    "homes": {
+     "title": "Seniors' rental homes on Third Avenue, by building",
+     "rows": [
+      {
+       "label": "The Cedars (1972)",
+       "v": 20,
+       "say": "20 homes"
+      },
+      {
+       "label": "The Manor (1976)",
+       "v": 50,
+       "say": "50 homes"
+      },
+      {
+       "label": "Westwinds (2022)",
+       "v": 232,
+       "say": "232 homes",
+       "hl": true
+      }
+     ],
+     "note": "Source: The Squamish Chief. Westwinds replaced The Cedars and The Manor."
+    }
+   },
+   "take": "Applications are paused, so seniors hoping to apply should watch the Squamish Senior Living Society's social media, including its Facebook page, where it announces when they reopen.",
+   "body": "[[glance]]\n\n## A long waiting list\n\nWestwinds Squamish Senior Living is a five-storey building at [38275 Third Avenue](https://www.squamishreporter.com/2022/04/06/westwinds-affordable-rental-building-for-seniors-opens-on-third-avenue/) run by the nonprofit Squamish Senior Living Society. It has had people waiting for its affordable homes since it opened in 2022. \"When we first opened, we were bombarded, like daily,\" executive director Laura Modray told [The Squamish Chief](https://www.squamishchief.com/local-news/westwinds-popularity-shows-need-for-affordable-seniors-housing-in-squamish-13096877).\n\nAbout 70 seniors are in the applicant pool now, with an estimated wait of 12 to 18 months. About 20 new housing inquiries arrive each month. That is roughly one person waiting for every three homes, by our arithmetic.\n\n[[bars demand]]\nScreening that many applicants has stretched staff, so the society has temporarily closed its online application portal. It announces on its social media, including its Facebook page, when applications open again. To find the Westwinds website, search for Westwinds Squamish Senior Living.\n\n\"With an aging population and increasing housing costs, the need for affordable, accessible and supportive housing for older residents has never been more important,\" a society news release says.\n\n## Who qualifies\n\nThe 232 homes are for seniors with low or moderate incomes who can live independently. There are two rent levels, each with a limit on savings and property:\n\n- Lower income rate: assets of no more than $250,000\n- Moderate income rate: assets of no more than $500,000\n\n\"These eligibility requirements help ensure that Westwinds remains focused on seniors who face financial barriers to securing housing in Squamish's increasingly expensive market,\" the release says.\n\nModray says people often misunderstand this. The homes are for seniors who could not otherwise afford housing, not for people with a lot of money in the bank or plenty of assets, who have other choices.\n\nThe Province's 2022 opening release described the homes as for [seniors with low incomes](https://news.gov.bc.ca/releases/2022AG0055-000507). The society now says low to moderate incomes. We could not find published income limits, a minimum age, a residency rule, how the waiting list is ordered or how many homes are at each rate.\n\nHomes have one bedroom or one bedroom plus a den, and eight are wheelchair accessible, [the Squamish Reporter wrote at opening](https://www.squamishreporter.com/2022/04/06/westwinds-affordable-rental-building-for-seniors-opens-on-third-avenue/).\n\n## What rent costs\n\nRents now run from about $825 to $1,060 a month. In 2022 they ran from $767 to $990, depending on income, [the Province said](https://news.gov.bc.ca/releases/2022AG0055-000507). By our arithmetic, that is about 7 to 8 per cent higher today.\n\n[[bars rents]]\n## From two old buildings to one\n\nWestwinds replaced two older seniors' buildings just up Third Avenue: The Cedars, opened in 1972 with 20 homes, and The Manor, opened in 1976 with 50. Westwinds has 232.\n\n[[bars homes]]\nMost of the building money came through governments. [The federal housing agency reported](https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2022/canada-supports-affordable-housing-squamish) $40.55 million from Ottawa, about $9.5 million from the Province and $7.3 million from the society, including $6.3 million from selling land next door to Polygon Homes. That totals about $57.35 million, or about $247,000 in reported funding per home, not counting the District's share, by our arithmetic. Reports differ on the District's share: [$4.1 million in a 2021 federal release](https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2021/affordable-housing-units-seniors-coming-squamish), or [about $6 million](https://www.squamishreporter.com/2022/04/06/westwinds-affordable-rental-building-for-seniors-opens-on-third-avenue/) in waived development fees and community amenity contributions.\n\n## Other seniors' housing\n\nThe Squamish Community Housing Society (Housing Squamish) planned 100 affordable rental apartments on Government Road, with BC Housing funding and land leased from the District, [the District says](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/supportive-and-affordable-housing-39900-government-road/). The Province's February 17, 2026 budget cancelled the July 2025 round of its Community Housing Fund, [the BC Non-Profit Housing Association says](https://bcnpha.ca/resource/member-engagement-toolkit-2026/). Housing Squamish says the homes were [shelved indefinitely along with about 4,600 others in B.C.](https://www.squamishreporter.com/2026/07/21/housing-deal-to-help-affordability-in-squamish/) after it [spent more than $500,000](https://www.squamishchief.com/local-news/squamish-housing-group-cites-provincial-program-pause-in-push-to-maintain-municipal-support-12354046) getting ready to build. At the 2026 Union of British Columbia Municipalities convention, mayors and councillors voted by majority to [ask the Province to bring the fund back](https://www.biv.com/news/real-estate/municipalities-urge-bc-to-restore-community-housing-fund-realign-housing-targets-12788006).\n\nModray says another building like Westwinds would quickly fill with people 55 and older. She says projects like Government Road also matter, because they add to the range of housing in town, which in turn helps seniors. \"I think it's important to know that we're not the only ones providing housing for seniors. Sea to Sky Community Services provides housing for seniors,\" she said.\n\n- Sea to Sky Community Services sets aside 30 of 84 apartments at Riverstones for seniors 60 and over. Tenants come through the BC Housing Registry and must have lived in the Sea to Sky Corridor for a year, [it says](https://www.sscs.ca/housing-faq/).\n\nCouncillor [Sarah Ellis](/council/sarah-ellis/) has been executive director of Housing Squamish since 2023, according to her council page on our site. More on our [housing issue page](/issues/housing/).",
+   "visual": {
+    "type": "big",
+    "big": "70",
+    "small": "Seniors on the Westwinds waiting list"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/westwinds-popularity-shows-need-for-affordable-seniors-housing-in-squamish-13096877"
+   ],
+   "review_scores": [
+    6.7,
+    6.7,
+    7.3,
+    7.3
+   ],
+   "researched": true,
+   "social": "Looking for affordable seniors' housing in Squamish, for yourself or a parent?\n\nWestwinds rents 232 homes for about $825 to $1,060 a month, the wait is 12 to 18 months, and new applications are paused. Who qualifies and how to hear when it reopens:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "poll": {
+    "q": "What should Squamish focus on for seniors who need affordable housing?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Build another seniors' building",
+      "means": "A new building like Westwinds just for seniors."
+     },
+     {
+      "key": "b",
+      "label": "More affordable rentals of all kinds",
+      "means": "Projects like the Government Road rentals that add to overall supply."
+     },
+     {
+      "key": "c",
+      "label": "Help seniors stay in current homes",
+      "means": "Support aimed at seniors already housed rather than new buildings."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/westwinds-seniors-housing-wait.jpg",
+    "alt": "Cleveland Avenue in downtown Squamish with shops, parked cars and a snow-capped mountain in the distance",
+    "caption": "Downtown Squamish, where the Westwinds seniors' homes are located.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/westwinds-seniors-housing-wait-2.jpg",
+     "alt": "Squamish Town Centre stone sign in a flowered median with the Stawamus Chief cliffs behind",
+     "caption": "The entrance to Squamish town centre, below the Stawamus Chief.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    },
+    {
+     "file": "/news/photos/westwinds-seniors-housing-wait-3.jpg",
+     "alt": "Aerial view of the Squamish valley with neighbourhoods, forest and snowy peaks",
+     "caption": "Squamish, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    }
+   ],
+   "og": "westwinds-seniors-housing-wait.png"
+  },
+  {
    "slug": "eatclean-squamish-restaurant-inspections",
    "s": "community",
    "tier": "card",
