@@ -66,6 +66,123 @@
  ],
  "stories": [
   {
+   "slug": "woman-loses-bid-pause-tunnel-discharge",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-07",
+   "head": "Appeal board won't pause FortisBC's extra tunnel wastewater to Howe Sound",
+   "dek": "FortisBC can keep sending more treated water from its gas pipeline tunnel into East Creek, which flows into Howe Sound. Squamish Nation member Charlene Williams asked for a pause while her appeal is heard. The BC Environmental Appeal Board turned her down in a December 3 decision. Her main appeal goes on.",
+   "gist": [
+    "A B.C. appeal board refused a Squamish woman's request to pause a permit change that lets FortisBC release more treated water from its pipeline tunnel work.",
+    "The water goes into East Creek, which flows into Howe Sound, where her family swims and where she gets herring, salmon, food and medicines.",
+    "The board agreed her concern was serious but found she had not proven lasting harm to herself or the environment.",
+    "Her wider appeal of the permit change goes on, and we found no hearing date for it."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Decision",
+     "v": "Pause denied December 3, 2026"
+    },
+    {
+     "level": "mid",
+     "k": "Volume allowed",
+     "v": "4 times as much (Postmedia)"
+    },
+    {
+     "level": "mid",
+     "k": "Copper limit",
+     "v": "Nearly double provincial guideline (Postmedia)"
+    },
+    {
+     "level": "mid",
+     "k": "Past overruns",
+     "v": "Almost every day, Mar 2025 to Mar 2026"
+    },
+    {
+     "level": "mid",
+     "k": "Main appeal",
+     "v": "Still open, no hearing date found"
+    }
+   ],
+   "bars": {
+    "discharge": {
+     "title": "Volume of wastewater allowed into East Creek (4 times as much)",
+     "rows": [
+      {
+       "label": "Original permit",
+       "v": 1,
+       "say": "1 times"
+      },
+      {
+       "label": "After July 2026",
+       "v": 4,
+       "say": "4 times",
+       "hl": true
+      }
+     ],
+     "note": "Source: Postmedia via Yahoo, July 2026, which reported the July 2026 change allows four times as much wastewater. The original limit is shown as 1 for comparison (our arithmetic)."
+    }
+   },
+   "take": "FortisBC can keep releasing the larger amount of treated tunnel water into East Creek while Charlene Williams' main appeal continues at the BC Environmental Appeal Board.",
+   "body": "[[glance]]\n## What the change allows\nOn July 6, 2026, the BC Energy Regulator changed FortisBC's permit so it can release more treated water from its pipeline tunnel work into East Creek, on the Woodfibre side of the tunnel. The creek flows into Howe Sound. My Sea to Sky says the water is released about [170 metres from Howe Sound](https://myseatosky.org/news/press-releases/bc-energy-regulator-approves-higher-threshold-pollution-permit-for-fortisbc/).\n\nThe tunnel carries natural gas to the Woodfibre liquefied natural gas (LNG) site being built on the southwest coast of Howe Sound. The other end of the tunnel is at the BC Rail site in the North Yards.\n\nSquamish Nation member Charlene Williams asked the BC Environmental Appeal Board to pause the change while it hears her appeal. In a December 3 decision, the board said no. Her main appeal of the change goes on, and we found no hearing date for it.\n\n## Why the board said no\nTo win a pause, Williams had to show three things: a serious issue, likely irreparable (lasting) harm to her, and that her harm outweighed the harm of a pause. Board chair Darrell Le Houillier agreed the issue was serious. But he found she had not proven likely lasting harm to herself or the environment.\n\nShe showed FortisBC had broken its permit before, but not that this caused pollution as the law defines it: substances that \"substantially alter or impair the usefulness of the environment.\" He wrote she \"has not established pollution by that definition.\" She also said FortisBC chose East Creek over Howe Sound for an easier permit. He said that is not unexpected for permit seekers. The board [awarded no costs](https://www.bceab.ca/decision/2026_bceab_52).\n\n## The numbers\nPostmedia reported the change lets FortisBC release [four times as much wastewater](https://ca.news.yahoo.com/outrage-fortisbc-allowed-discharge-more-130038553.html) by volume into East Creek. My Sea to Sky says that is up to [6,815 cubic metres a day](https://myseatosky.org/news/press-releases/bc-energy-regulator-approves-higher-threshold-pollution-permit-for-fortisbc/).\n\n[[bars discharge]]\nPostmedia also reported the change lets the [concentration of copper](https://ca.news.yahoo.com/outrage-fortisbc-allowed-discharge-more-130038553.html) in the water reach nearly double provincial guidelines. Only five water tests between November 2024 and June 2026 met B.C. rules for dissolved copper, so most tests were above them. Under the new limits, every one would have passed, Postmedia reported.\n\nA group opposed to the project [estimates](https://thescca.ca/wlng-summer-update/) about 72 times more copper and 248 times more aluminum than the original permit allowed. That is the group's own estimate and has not been checked.\n\nBefore the change, Postmedia found the discharge [went over the allowed volume](https://ca.news.yahoo.com/fortisbc-violating-environmental-permit-more-130025133.html) almost every day from March 2025 to the end of March 2026, adding up to 365 million litres more than allowed. \"Continued wastewater discharge is required to prevent the tunnel from flooding,\" the regulator said in a warning, [Postmedia reported](https://ca.news.yahoo.com/fortisbc-violating-environmental-permit-more-130025133.html). It said a treatment upgrade finished by March 31 \"has eliminated the exceedances.\" We found no fines, only that warning.\n\n## What each side argued\nWilliams lives near the BC Rail site and was represented by lawyers Richard Pearce and Patrick Canning. She said her family swims in Howe Sound, her grandfather holds hereditary fishing rights her son is due to inherit, and she gathers food and medicines along the shore and estuary. The decision says she argued she \"will continue to consume herring and salmon from Howe Sound, which will be contaminated by the effluent.\" She asked for a pause until:\n- FortisBC met its permit obligations\n- the Woodfibre treatment plant met B.C. Water Quality Guidelines\n- the tunnel was grouted (gaps sealed) so the flow met permit limits\n- marine testing and a study of combined effects, including on herring and salmon, were done\n\nThe regulator said its assessment predicts low risk, \"with significant dilution in Howe Sound.\" FortisBC said Williams had not shown any irreparable harm to her, \"kilometres downstream of her,\" and that her evidence did not show irreparable harm to the environment. It said a pause would force crews and equipment off the project at big cost and affect completing the Woodfibre LNG facility. It said it consulted the Squamish Nation, whose own review found it did [\"not expect any new risks\"](https://www.squamishchief.com/local-news/update-squamish-nation-review-finds-no-new-environmental-risks-in-fortisbc-permit-change-12129938).\n\n## Timeline and what comes next\n- March 25, 2024: the [first permit](https://www.squamishchief.com/local-news/bc-energy-regular-issues-discharge-permit-to-fortisbc-8530019) is issued\n- September 3, 2025: board member Subodh Chandra gives Williams [standing](https://www.squamishchief.com/local-news/squamish-activist-granted-appeal-standing-in-fortisbc-effluent-permit-case-11176287) to appeal; My Sea to Sky, Spencer Fitschen and Tracey Saxby were not given it\n- July 6, 2026: the regulator approves the change\n- September 18, 2026: the written hearing ends\n- December 3, 2026: pause denied\n\nFortisBC told the board that without the change, the tunnel would flood and the water would end up flowing out at the BC Rail site in the North Yards.\n\nThe nine kilometre tunnel is substantially complete. We found no public plan for when the discharge ends.\n\nWilliams' appeal of the change itself (file EAB-EMA-26-A022) goes on. We found no hearing date.\n\n[Source: The Squamish Chief](https://www.squamishchief.com/local-news/squamish-woman-loses-bid-to-pause-fortisbc-pipeline-tunnel-discharge-into-howe-sound-13103473). More on our [Woodfibre LNG page](/issues/woodfibre-lng/) and [climate and environment page](/issues/climate-and-environment/).",
+   "visual": {
+    "type": "big",
+    "big": "4 times",
+    "small": "Tunnel wastewater allowed into East Creek"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-woman-loses-bid-to-pause-fortisbc-pipeline-tunnel-discharge-into-howe-sound-13103473"
+   ],
+   "review_scores": [
+    5.7,
+    6.8,
+    6.9,
+    6.7
+   ],
+   "researched": true,
+   "social": "FortisBC can now release 4 times as much wastewater from its gas pipeline tunnel to Woodfibre LNG into a creek that flows into Howe Sound, and a Squamish woman whose family swims and fishes there tried to pause it.\n\nOn December 3, the BC Environmental Appeal Board said no, and the story explains why and what happens to her main appeal next.",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "north-yards"
+   ],
+   "poll": {
+    "q": "How should the province handle water released from Woodfibre pipeline work?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Keep the current permit as is",
+      "means": "FortisBC keeps releasing water under the July 2026 permit change."
+     },
+     {
+      "key": "b",
+      "label": "Require more marine testing",
+      "means": "More testing of Howe Sound water would be done while work goes on."
+     },
+     {
+      "key": "c",
+      "label": "Require cleaner treatment first",
+      "means": "The treatment plant would have to meet B.C. Water Quality Guidelines."
+     },
+     {
+      "key": "d",
+      "label": "Cut the flow back down",
+      "means": "The tunnel would be sealed further to reduce how much water is released."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/woman-loses-bid-pause-tunnel-discharge.jpg",
+    "alt": "Turquoise water of Howe Sound framed by trees, with forested mountains and a distant ship at a dock under cloudy skies",
+    "caption": "Howe Sound, seen from the shore near Squamish.",
+    "credit": "dvs from Vermont, USA, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ship_at_dock_on_Howe_Sound_in_Squamish_(48772521681).jpg"
+   },
+   "og": "woman-loses-bid-pause-tunnel-discharge.png"
+  },
+  {
    "slug": "watchdog-no-police-fault-squamish-girl-death",
    "s": "safety",
    "tier": "card",
