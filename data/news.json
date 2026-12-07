@@ -66,6 +66,105 @@
  ],
  "stories": [
   {
+   "slug": "watchdog-no-police-fault-squamish-girl-death",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-07",
+   "head": "B.C. watchdog finds no link between RCMP check and Squamish girl's death",
+   "dek": "B.C.'s police watchdog says nothing an RCMP officer did, or did not do, at her Squamish school was connected to Gandom Taheri's death four days later. Gandom, aged 8, died after a fall from her father's Vancouver apartment on November 11, 2025. The finding came out December 7, 2026.",
+   "gist": [
+    "Gandom Taheri, a Squamish girl aged 8, died after falling from her father's Vancouver apartment balcony in November 2025.",
+    "Four days earlier, a Squamish officer and school staff checked her safety before a visit with her father that a court had ordered.",
+    "The province's police watchdog found no connection between what police did or did not do and her death.",
+    "We found no public appeal or comment process, and the watchdog has not said if it will publish a longer report."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Finding",
+     "v": "No link between police and the death"
+    },
+    {
+     "level": "mid",
+     "k": "Mother called RCMP",
+     "v": "Nov. 7, 2025, about 2:30 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Fall",
+     "v": "Nov. 11, 2025, in Yaletown"
+    },
+    {
+     "level": "mid",
+     "k": "Watchdog notified",
+     "v": "Feb. 24, 2026, by Vancouver police"
+    },
+    {
+     "level": "mid",
+     "k": "Watchdog review",
+     "v": "286 days"
+    }
+   ],
+   "bars": {
+    "days": {
+     "title": "Days between key dates",
+     "rows": [
+      {
+       "label": "School check to fall",
+       "v": 4,
+       "say": "4 days"
+      },
+      {
+       "label": "Fall to police finding",
+       "v": 23,
+       "say": "23 days"
+      },
+      {
+       "label": "Fall to watchdog notified",
+       "v": 105,
+       "say": "105 days",
+       "hl": true
+      },
+      {
+       "label": "Watchdog notified to finding",
+       "v": 286,
+       "say": "286 days"
+      }
+     ],
+     "note": "Dates from Independent Investigations Office and Vancouver Police releases. Day counts are our arithmetic."
+    }
+   },
+   "take": "We found no public appeal or comment process; questions can go to the [Independent Investigations Office](https://iiobc.ca/), Squamish RCMP or the BC Coroners Service.",
+   "body": "[[glance]]\n\n## What the watchdog found\n\nGandom Taheri was a Squamish girl, aged 8, who died after a fall from her father's Vancouver apartment in November 2025. Four days before, a Squamish RCMP officer and school staff had checked on her at school. The Independent Investigations Office, B.C.'s police watchdog, has now found no connection between police actions or inaction and her death, its [news release](https://iiobc.ca/media/iio-concludes-investigation-into-november-2025-incident-in-squamish-2026-049) says. The Squamish Chief [reported the finding](https://www.squamishchief.com/local-news/update-no-police-misconduct-found-in-case-of-squamish-child-who-died-after-balcony-fall-11493754) on December 7, 2026.\n\nThe finding looks only at whether police actions or inaction were connected to her death. It is not a ruling on the court order.\n\nThe chief civilian director reviewed police records, cellphone video recordings, and statements from both parents and several school staff. The release does not name the girl or her family, and it offers sincere condolences to her loved ones.\n\n## Timeline\n\n- November 7, 2025: at about 2:30 p.m., the mother told Squamish RCMP her daughter did not want to go on a visit with her father that a court had ordered. School staff said they had to follow the order and release her once any safety concerns were checked. An RCMP officer and school staff looked into it, found nothing of concern, and she went with her father. The watchdog's [file number](https://iiobc.ca/media/iio-concludes-investigation-into-november-2025-incident-in-squamish-2026-049) for this is 2026-049.\n- November 11, 2025: Vancouver police were called just after 2:30 p.m. to a building near Nelson Street and Expo Boulevard, [police said](https://vpd.ca/news/2025/11/12/vpd-investigates-death-of-child-in-yaletown/). She had fallen from the 23rd floor while visiting her father's condo, [CTV News reported](https://www.ctvnews.ca/vancouver/article/vancouver-police-say-no-criminal-charges-after-girl-8-dies-in-high-rise-fall/). She was pronounced dead at the scene, and the police Major Crime Section investigated.\n- While its investigation was open, Vancouver police told CTV it would share its findings with the family before making them public, [CTV reported](https://www.ctvnews.ca/vancouver/article/vancouver-police-say-no-criminal-charges-after-girl-8-dies-in-high-rise-fall/).\n- December 4, 2025: Vancouver police found crime was not a factor and called the fall a \"tragic accident,\" [police said](https://vpd.ca/news/2025/11/12/vpd-investigates-death-of-child-in-yaletown/).\n- February 24, 2026: Vancouver police told the watchdog about the earlier RCMP involvement, and it opened an investigation.\n- December 7, 2026: the watchdog [released its finding](https://iiobc.ca/media/iio-concludes-investigation-into-november-2025-incident-in-squamish-2026-049).\n\nIn all, 391 days passed from the fall to the finding, 286 of them after the watchdog was notified (our arithmetic).\n\n[[bars days]]\n## How the review worked\n\nThe office is led by civilians and looks into deaths or serious harm that \"may have been the result of the actions or inactions\" of an officer, [it says](https://iiobc.ca/). It reviews these cases whether or not anyone claims police did wrong. Its job is to decide whether an officer may have committed an offence. It calls the person who died or was hurt the \"Affected Person,\" instead of \"suspect\" or \"victim,\" to stay neutral, [it explains](https://iiobc.ca/faqs/closed-with-public-report/). B.C. created it in September 2012 after the Braidwood Inquiry called for independent investigations, [according to Wikipedia](https://en.wikipedia.org/wiki/Independent_Investigations_Office).\n\n## What we don't know\n\n- Why Vancouver police did not notify the watchdog until February 24, 2026, 105 days after the fall. The release does not say.\n- Whether the timing of that notice met the notification rules.\n- Whether a longer public report will be published.\n- Whether the BC Coroners Service is reviewing the death. We found no public information.\n- Any comment from the family or Squamish RCMP on the finding.\n- Why the office's [case page](https://iiobc.ca/media/iio-concludes-investigation-into-november-2025-incident-in-squamish-2026-049) still showed \"Open\" beside the release saying the investigation is complete. The label may simply not have been updated.\n\n## A family known in Squamish\n\nGandom's mother, Mahsa Hedayatzadeh, lives in Squamish. As of November 2025 she was on leave from her job as director of Willowbrae Academy, which offers infant, toddler and preschool programs; the school has 100 families, its CEO Geoff Stollery said. He described Gandom as outgoing, joyful and caring. A funeral was held in Squamish, [CBC reported](https://www.cbc.ca/news/canada/british-columbia/fatal-girl-vancouver-balcony-fall-9.7451167). A GoFundMe called \"Supporting Mahsa Hedayatzadeh\" had a $100,000 goal; the latest reported total was a little over $14,590, on November 14, 2025.\n\nMore: [policing and safety](/issues/policing-and-safety/).",
+   "visual": {
+    "type": "big",
+    "big": "105 days",
+    "small": "From the fall until the watchdog was notified"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/update-no-police-misconduct-found-in-case-of-squamish-child-who-died-after-balcony-fall-11493754"
+   ],
+   "review_scores": [
+    6.7,
+    7.6,
+    6.8,
+    7
+   ],
+   "researched": true,
+   "social": "B.C.'s police watchdog says there was no connection between what a Squamish RCMP officer did, or did not do, and the death of Gandom Taheri, a Squamish girl aged 8.\n\nThe watchdog was not told about the officer's school check until 105 days after she died, and its review then took another 286 days. The dates, and what the release does not explain:",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/watchdog-no-police-fault-squamish-girl-death.jpg",
+    "alt": "A downtown Squamish street with shops and parked cars, a snow-capped mountain rising in the distance under a clear blue sky.",
+    "caption": "Downtown Squamish, with Mount Garibaldi in the background.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "og": "watchdog-no-police-fault-squamish-girl-death.png"
+  },
+  {
    "slug": "darrell-bay-tide-gauge-went-dark",
    "s": "safety",
    "tier": "card",
