@@ -66,6 +66,147 @@
  ],
  "stories": [
   {
+   "slug": "sea-to-sky-backcountry-cleanup-2027",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-07",
+   "head": "Dumped cars in Sea to Sky woods? A 2027 cleanup wants up to 100 helpers",
+   "dek": "Old cars, drywall and years of dumped trash in the backcountry between Squamish and Pemberton could be hauled out in early 2027. Carl Ronka of the Web of Life Society wants 50 to 100 volunteers to help. You won't necessarily need experience or a four wheel drive, and the date is still being set.",
+   "gist": [
+    "A volunteer group plans a big cleanup of illegal dumping sites between Squamish and Pemberton in early 2027.",
+    "Old vehicles, drywall and building waste are among the most often mentioned types of illegal dumping in the region.",
+    "The date is not set yet, and the group is still collecting tips about where the dumped trash is.",
+    "You can volunteer, lend tools or point out a dump site through Web of Life Society on Facebook or Instagram."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Volunteers wanted",
+     "v": "50 to 100 people"
+    },
+    {
+     "level": "mid",
+     "k": "When",
+     "v": "Early 2027, date to be set"
+    },
+    {
+     "level": "mid",
+     "k": "Removed so far",
+     "v": "About 150,000 lb (68 tonnes), Ronka's estimate"
+    },
+    {
+     "level": "mid",
+     "k": "Fraser Valley cleanup",
+     "v": "Over 10,000 lb (Ronka's estimate)"
+    },
+    {
+     "level": "mid",
+     "k": "Crown land dumping",
+     "v": "Province's RAPP violation line: 1-877-952-7277"
+    }
+   ],
+   "bars": {
+    "dumping": {
+     "title": "Mentions of three common dumped wastes in 2022 regional district interviews and surveys",
+     "rows": [
+      {
+       "label": "Construction and demolition waste (not drywall)",
+       "v": 25,
+       "say": "25 mentions"
+      },
+      {
+       "label": "Vehicles, campers, trailers",
+       "v": 24,
+       "say": "24 mentions",
+       "hl": true
+      },
+      {
+       "label": "Drywall",
+       "v": 20,
+       "say": "20 mentions"
+      }
+     ],
+     "note": "Squamish-Lillooet Regional District 2022 Illegal Dumping Strategy and Action Plan, as reported by The Squamish Chief"
+    },
+    "pounds": {
+     "title": "Waste removed by Web of Life cleanups (pounds)",
+     "rows": [
+      {
+       "label": "Lifetime total, Ronka's estimate",
+       "v": 150000,
+       "say": "about 150,000 lb",
+       "hl": true
+      },
+      {
+       "label": "Lifetime total, group's website",
+       "v": 100000,
+       "say": "100,000+ lb"
+      },
+      {
+       "label": "One Fraser Valley cleanup this year",
+       "v": 10000,
+       "say": "over 10,000 lb"
+      }
+     ],
+     "note": "Lifetime and Fraser Valley figures are Carl Ronka's estimates, as reported by The Squamish Chief; the 100,000+ lb figure is from the Web of Life Society website"
+    }
+   },
+   "take": "You can volunteer, lend tools like winches or dump trailers, or suggest a dumping site by contacting Web of Life Society on Facebook or on Instagram at @weboflife.ca.",
+   "body": "[[glance]]\n\n## What's planned\n\nA volunteer crew is getting ready to clear illegal dumping sites in the backcountry between Squamish and Pemberton in early 2027. The targets include abandoned vehicles, thrown out drywall and garbage that has built up over years. [The Squamish Chief reported](https://www.squamishchief.com/local-news/volunteers-sought-for-large-scale-sea-to-sky-backcountry-cleanup-in-2027-13085174) the plan on December 7.\n\nCarl Ronka, founder of the Web of Life Society, a Lower Mainland nonprofit that cleans up and restores nature, is leading it. He is a keen mushroom forager and started mapping dump sites on his trips through the corridor. Residents have since sent him tips about more spots farther north. If people pool what they know, he said, \"we could maybe put a really, really big dent in some of this old trash and numerous abandoned vehicles in the Sea to Sky area.\"\n\nThe plan is to split volunteers into teams of 15 to 20 so several sites can be cleaned at once. Volunteers could spend several hours in the backcountry, and more days may be added depending on how many sites are found. Meeting points for Sea to Sky locals have not been announced; you can ask in the group's WhatsApp planning group.\n\n## How to take part\n\n- Date: early 2027, exact day still to be set\n- Much of the work is bagging small items and loading them into trucks\n- Wanted: people with winches, dump trailers and metal cutting tools\n- Wanted: drivers to bring volunteers from the Lower Mainland to the sites; the society keeps tools and supplies in Coquitlam\n- You can also suggest dumping sites to clean\n- Contact Carl Ronka or Web of Life Society on Facebook, or message @weboflife.ca on Instagram to join the WhatsApp group\n- The society also lists info@weboflifesociety.ca and 778-953-1987 on its [website](https://www.weboflifesociety.ca/about)\n\n## Still unanswered\n\nThe plans shared so far do not say who pays landfill or towing costs, or where the waste and vehicles will go. They do not say whether the work needs approval from the Province, the regional district, BC Hydro or the Squamish Nation. Insurance and safety plans for volunteers are not described.\n\nThey also do not say how dumped drywall will be handled. The Squamish Landfill takes drywall only with a post 1990 date stamp or a lab report showing no asbestos, plus a Gypsum Declaration form. Putting drywall into the landfill without meeting those rules brings a $500 fine ([District of Squamish](https://squamish.ca/business-permits-and-services/waste/construction-and-demolition-waste/)). That means old, undated drywall may need testing for asbestos, which matters for how volunteers handle it.\n\n## What gets dumped here\n\nThe Squamish-Lillooet Regional District studied illegal dumping in a [2022 strategy](https://www.slrd.bc.ca/sites/default/files/2025-06/SLRD%20Illegal%20Dumping%20Strategy%20and%20Action%20Plan%20-final2.pdf). In its interviews and surveys, these types were among the most mentioned, as reported by The Squamish Chief:\n\n[[bars dumping]]\nThe strategy pointed to bulky items that are hard to get rid of, and limited access to some disposal services, as possible causes. It says a scrap car can be worth about the same as towing it from Whistler to Squamish, and that an ICBC special investigations unit has paid to remove some. At the Squamish Landfill, 60 to 70 per cent of cash payments were the $5 minimum fee, [the strategy found](https://www.slrd.bc.ca/sites/default/files/2025-06/SLRD%20Illegal%20Dumping%20Strategy%20and%20Action%20Plan%20-final2.pdf).\n\n[A report the regional board accepted in 2022](https://www.piquenewsmagazine.com/local-news/squamish-lillooet-regional-district-tackles-illegal-dumping-5636035) found most sites were easy to reach, close to the highway and often on roads under power lines. At the time, the regional district had no bylaw aimed at illegal dumping, which left \"no formal process or budget\" to deal with it.\n\n## Timeline\n\n- April 2018: the Pemberton Wildlife Association [clears several sites](https://www.piquenewsmagazine.com/sea-to-sky/pemberton-wildlife-association-calls-for-illegal-dumping-strategy-2507990) along the Green River Forest Service Road\n- 2019: Ronka [begins leading forest cleanups](https://www.weboflifesociety.ca/about)\n- June 2022: the regional district's [dumping strategy](https://www.slrd.bc.ca/sites/default/files/2025-06/SLRD%20Illegal%20Dumping%20Strategy%20and%20Action%20Plan%20-final2.pdf) comes out\n- June 2024: the Ministry of Transportation posts trespass notices on [about 60 abandoned vehicles](https://www.squamishchief.com/local-news/60-abandoned-vehicles-to-be-towed-from-provincial-land-in-squamish-9070760) near Pemberton Avenue and Loggers Lane in Squamish\n- September 2025: Web of Life becomes a [registered nonprofit](https://www.weboflifesociety.ca/about)\n- 2026: Fraser Valley cleanup with the Four Wheel Drive Association of BC\n- Early 2027: the Sea to Sky cleanup\n\n## Who's behind it\n\nRonka began posting about clearing garbage from forests around Coquitlam around 2019. He estimates his work has removed close to 150,000 pounds (68 metric tonnes) of waste from B.C. forests and rivers. The [group's website](https://www.weboflifesociety.ca/) gives a lower figure, 100,000+ pounds; the two numbers have not been reconciled. Earlier this year the group worked with the Four Wheel Drive Association of BC on a Fraser Valley cleanup that Ronka estimates removed more than 10,000 pounds, including burned out trailers. That partnership carries into the Sea to Sky project.\n\n[[bars pounds]]\nThe group says its money comes entirely from [grants, community members and sponsors](https://www.weboflifesociety.ca/volunteer-or-donate). At a recent planting event, volunteers put another 100 native trees and shrubs in the ground. \"There's a little bit of a misconception where, 'Oh, if we clean it up, it'll just get dirty again,'\" Ronka said. \"But I think that we are putting a really, really big dent in a lot of the older dumping and trash [and] they generally stay pretty clean.\"\n\nRonka is also looking for partners on removing invasive plants, planting native species and creating pollinator meadows.\n\n## If you find dumping\n\n- On provincial Crown land, report it to the Province's RAPP violation reporting line at 1-877-952-7277 or with the online form, as the [regional district advises](https://www.slrd.bc.ca/services/recycling-composting-waste-landfill/illegal-dumping-burning)\n- The regional district also asks for its [Bylaw Enforcement Witness Report](https://www.slrd.bc.ca/sites/default/files/231102%20Clean%20up%20-%20Debris%20and%20Wase%20Management%20SLRD%20Recovery_0.pdf)\n- Inside Squamish, District of Squamish [bylaw officers](https://squamish.ca/public-safety-services/bylaws-and-enforcement/enforcement/) handle dumping and abandoned vehicles\n\nMore local environment news is on our [climate and environment page](/issues/climate-and-environment/).",
+   "visual": {
+    "type": "big",
+    "big": "50 to 100",
+    "small": "Volunteers wanted"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/volunteers-sought-for-large-scale-sea-to-sky-backcountry-cleanup-in-2027-13085174"
+   ],
+   "review_scores": [
+    7,
+    7,
+    7.7,
+    7.5
+   ],
+   "researched": true,
+   "social": "Ever hiked or foraged in the Sea to Sky backcountry and found an old car or a pile of drywall in the trees?\n\nA volunteer group wants 50 to 100 people to haul years of dumped trash out of the backcountry between Squamish and Pemberton in early 2027. You won't necessarily need experience or a four wheel drive. Date still to be set. How to sign up, lend gear or flag a dump site:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "What would do most to cut illegal dumping in the Sea to Sky backcountry?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Easier drop off for bulky items",
+      "means": "Make it simpler to get rid of things like drywall and old vehicles."
+     },
+     {
+      "key": "b",
+      "label": "More volunteer cleanups",
+      "means": "Rely on groups like Web of Life to clear sites regularly."
+     },
+     {
+      "key": "c",
+      "label": "Stronger fines and patrols",
+      "means": "Put more effort into catching and penalizing people who dump."
+     },
+     {
+      "key": "d",
+      "label": "A mix of all of these",
+      "means": "Combine easier disposal, cleanups and enforcement."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/sea-to-sky-backcountry-cleanup-2027.jpg",
+    "alt": "Forested granite dome of the Stawamus Chief with the Squamish valley and mountains stretching north behind it",
+    "caption": "The Stawamus Chief and the Squamish valley, seen from the Sea to Sky Gondola's Chief Overlook trail.",
+    "credit": "Daniel Lu (User:dllu), CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stawamus_Chief_from_Chief_Overlook_Panorama_Trail_Sea_to_Sky_Gondola_Squamish_dllu.jpg"
+   },
+   "og": "sea-to-sky-backcountry-cleanup-2027.png"
+  },
+  {
    "slug": "woman-loses-bid-pause-tunnel-discharge",
    "s": "community",
    "tier": "card",
