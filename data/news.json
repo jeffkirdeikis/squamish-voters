@@ -66,6 +66,70 @@
  ],
  "stories": [
   {
+   "slug": "november-flood-recovery-help-slrd",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-07",
+   "head": "Flood hit your home or farm? Squamish-Lillooet recovery team can help",
+   "dek": "If November's flooding damaged your home, property or farm, the Squamish-Lillooet Regional District has a recovery team to help. Its emergency centre is still open and is watching McCullock Creek landslide risks. The release does not say which areas were hit. Contact: recovery@slrd.bc.ca.",
+   "gist": [
+    "The regional district says conditions are better after the big November rainstorm.",
+    "Its emergency centre is still open to help people recover and to watch landslide risks at McCullock Creek.",
+    "It is working with the Province to find out what was damaged and to connect people with help.",
+    "If your home, land or farm was hit, email the recovery team at recovery@slrd.bc.ca."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Status",
+     "v": "Conditions improved as of Dec 7"
+    },
+    {
+     "level": "mid",
+     "k": "Emergency centre",
+     "v": "Still open, now focused on recovery"
+    },
+    {
+     "level": "mid",
+     "k": "Ongoing risk",
+     "v": "McCullock Creek debris flow and landslides"
+    },
+    {
+     "level": "mid",
+     "k": "Who can get help",
+     "v": "Owners of flood hit homes, property or farms"
+    },
+    {
+     "level": "mid",
+     "k": "Contact",
+     "v": "recovery@slrd.bc.ca"
+    }
+   ],
+   "take": "If the November flooding hit your home, property or farm, email the recovery team at recovery@slrd.bc.ca for questions, help, or to sign up for flood recovery emails.",
+   "body": "[[glance]]\n\n## Where to get help\n\nThe Squamish-Lillooet Regional District said in a December 7 news release that residents whose home, property or farm was hit by the November atmospheric river can get information and support. An atmospheric river is a heavy rainstorm carried in by a long band of wet air.\n\n- Questions or help: the regional district's recovery team at recovery@slrd.bc.ca\n- Flood recovery emails: people who were affected can sign up for these. The release gives no sign up link, so ask the recovery team how.\n- Recovery and cleanup updates will also be posted on the regional district's Facebook page.\n\n## What is happening now\n\nAs of December 7, 2026, the regional district says conditions have improved. Its Emergency Operations Centre has shifted its focus but is still open. It is now working on:\n\n- Helping people recover after the flooding\n- The ongoing debris flow and landslide risks at McCullock Creek. A debris flow is a fast rush of water, rocks and wood down a creek or slope.\n\nThe regional district is working with the Province and partners to assess impacts and connect residents and farmers hit by the flooding with information, resources and supports.\n\n## What the release does not say\n\nThe release gives no rainfall, damage or household figures. It also does not say which communities were hit, where McCullock Creek is, or what kinds of support will be offered. If you are not sure whether the help applies to you, ask the recovery team.\n\nFor current river levels, see our [today page](/today/). Our [flood protection](/issues/flood-protection/) page follows flood issues in Squamish.\n\nSource: [Squamish-Lillooet Regional District news release, December 7, 2026](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/b7233344111fa8f152c6b173bd9f098d/6cd9fbfbbbbeeabe00dc6e15657d2f75)",
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/b7233344111fa8f152c6b173bd9f098d/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    5.8,
+    6.4,
+    6.3,
+    6.7
+   ],
+   "social": "Did November's heavy rainstorm leave water or damage at your home, property or farm?\n\nThe Squamish-Lillooet Regional District says conditions have improved and its emergency centre is now focused on recovery. The release doesn't list affected areas or specific supports. Questions or help: recovery@slrd.bc.ca",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/november-flood-recovery-help-slrd.jpg",
+    "alt": "The Squamish River winding through a forested valley",
+    "caption": "The Squamish River valley, part of Area D.",
+    "credit": "Tim Gage, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_River_Valley_101.jpg"
+   },
+   "og": "november-flood-recovery-help-slrd.png"
+  },
+  {
    "slug": "sea-to-sky-backcountry-cleanup-2027",
    "s": "community",
    "tier": "card",
