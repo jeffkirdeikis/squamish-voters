@@ -3,7 +3,7 @@
  "date": "2026-12-08",
  "type": "special",
  "civicweb_id": 2124,
- "civicweb_name": "Special Business Meeting - 08 Dec 2026",
+ "civicweb_name": "Special Business Meeting - 08 Dec 2026 AMENDED",
  "time": "18:00",
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
  "agenda_url": "https://squamish.civicweb.net/document/272638/",
@@ -19,15 +19,15 @@
   }
  ],
  "agenda_place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "preview": "A short special meeting where council will vote on 2027 utility rates (water, sewer and garbage fees) and name Councillor DesJardins as a backup member of the Squamish-Lillooet Regional District Board.",
+ "preview": "A short special meeting where council will vote on next year's utility rates, name a backup representative to the regional district board, and approve the plan for a public budget event on December 14.",
  "has_public_hearing": false,
  "closed_only": false,
  "agenda_items": [
   {
-   "plain": "Council will vote on first, second and third reading of a bylaw that sets the District's utility rates for 2027.",
-   "ask": "Should the District set its 2027 utility rates as proposed by staff?",
-   "yes_means": "The 2027 utility rates move forward and can come back for final adoption at a later meeting.",
-   "no_means": "The proposed 2027 utility rates do not move forward and staff would need to bring back changes.",
+   "plain": "Council will vote on giving the first three of four required approvals to a bylaw that sets the District's utility rates for 2027.",
+   "ask": "Should the District set its 2027 utility rates as proposed?",
+   "yes_means": "The new 2027 utility rates move forward and need one more vote to become final.",
+   "no_means": "The proposed 2027 rates do not move forward, and staff would need to bring back a different plan.",
    "depth": "simple",
    "context": "",
    "facts": [],
@@ -36,7 +36,7 @@
    "factors": [],
    "kind": "vote",
    "topic": "taxes_spending",
-   "for_you": "Sets what households and businesses that use District utilities will pay for them in 2027.",
+   "for_you": "Sets the utility charges that homes and businesses across Squamish will pay in 2027. The agenda does not list the amounts.",
    "areas": [
     "all"
    ],
@@ -45,7 +45,28 @@
    ]
   },
   {
-   "plain": "Council will vote to appoint Councillor DesJardins as an alternate (backup) representative on the Squamish-Lillooet Regional District Board, the regional government for the area.",
+   "plain": "Council will vote on approving the plan for a public event on December 14 where residents can learn about and give input on the budget.",
+   "ask": "Should council approve the staff plan for the December 14 public budget event?",
+   "yes_means": "The December 14 budget event goes ahead in the format staff presented.",
+   "no_means": "Staff would need to change the plan for the December 14 budget event.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "taxes_spending",
+   "for_you": "Decides how residents can take part in the budget event on December 14.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  },
+  {
+   "plain": "Council will vote on naming Councillor DesJardins as the backup representative to the Squamish-Lillooet Regional District Board for 2026 and 2027.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -64,6 +85,6 @@
    "issues": []
   }
  ],
- "agenda_hash": "7b6f8e49a2fb1123",
- "agenda_checked": "2026-12-03T23:22:13.085Z"
+ "agenda_hash": "49fc2498abd6a998",
+ "agenda_checked": "2026-12-08T03:37:30.492Z"
 }
