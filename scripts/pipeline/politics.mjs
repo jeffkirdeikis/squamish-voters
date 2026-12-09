@@ -6,4 +6,7 @@ const GOV = /\b(budget|property tax|taxes|council|councill?or|mayor|bylaws?|refe
 // Things the District itself does, whatever section the story sits in (Nov 26 2026): an emergency declared by the
 // District, and reports on the Province's housing target.
 const CIVIC = /\b(declares?|declared) (a )?(local )?(state of )?emergency\b|\bhousing targets?\b|\btarget of \d/i;
-export const isPolitics = (st) => (typeof st.politics === 'boolean' ? st.politics : SECTIONS.has(st.s) || CIVIC.test(st.head || '') || (st.s !== 'safety' && st.s !== 'weather' && GOV.test(st.head || '')));
+// A story written from a council meeting is politics even when its headline names no government word, e.g.
+// "Sewer 8.8%, garbage 8.3%: what Squamish's new utility rates could cost you" (Dec 9 2026, Jeff).
+const FROM_MEETING = (st) => Array.isArray(st.checked_meetings) && st.checked_meetings.length > 0;
+export const isPolitics = (st) => (typeof st.politics === 'boolean' ? st.politics : SECTIONS.has(st.s) || CIVIC.test(st.head || '') || (st.s !== 'safety' && st.s !== 'weather' && (GOV.test(st.head || '') || FROM_MEETING(st))));
