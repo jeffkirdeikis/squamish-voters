@@ -445,8 +445,18 @@
   "their_part": "Kept if she moves, seconds or votes to hold a yearly budget town hall, in person and online, before budget decisions. Not kept if she votes against it.",
   "did_it_happen": "Whether council holds one each year.",
   "who_decides": "Council",
-  "status": "not_yet",
-  "evidence": []
+  "status": "early",
+  "evidence": [
+   {
+    "meeting": "2026-12-08-special",
+    "decision": 1,
+    "keeps_if": "yes",
+    "note": "Councillor Prosko voted for holding a budget town hall before the 2027 budget decision and voted against the amendment to remove it.",
+    "status": "progress",
+    "outcome": "Council voted to hold a town hall along with the December 14, 2026 budget open house and to adopt the 2027 financial plan by February 2, 2027."
+   }
+  ],
+  "updated": "2026-12-09"
  },
  {
   "id": "luc-perreault-protect-industrial-land",

@@ -84,5 +84,265 @@
   }
  ],
  "agenda_hash": "f6d0e479f3026426",
- "agenda_checked": "2026-12-08T21:39:12.638Z"
+ "agenda_checked": "2026-12-08T21:39:12.638Z",
+ "summary": {
+  "headline": "On December 8, 2026, Squamish council approved higher 2027 water, sewer and garbage rates, and changed the 2027 budget plan to add a public town hall and a one day budget review, with the budget to be adopted by February 2, 2027.",
+  "key_points": [
+   "Council gave three readings to the 2027 utility rates bylaw. Water goes up 1.8%, sewer (wastewater) goes up 8.8%, and garbage collection goes up 8.3%. No one voted against.",
+   "Part of the garbage increase (5%) is to save ahead for paying back money the District plans to borrow for a landfill expansion. Staff said that without it, garbage fees could jump about 35% in 2030.",
+   "Council named Councillor DesJardins as the backup (alternate) member on the Squamish-Lillooet Regional District Board. No one voted against.",
+   "Instead of the staff plan for a drop in open house only, council voted to hold the December 14 budget event like last year's: an open house plus a town hall where council answers questions in front of everyone.",
+   "Council also voted to hold a one day budget workshop after the public event, and to adopt the 2027 to 2036 financial plan no later than February 2, 2027.",
+   "An amendment to drop the town hall failed, 3 to 4. An amendment to cut the budget workshop from two days to one day passed.",
+   "Council voted to let one resident speak. The resident asked council to bring back last year's town hall format."
+  ],
+  "explainer": [
+   "Squamish runs its water, sewer and garbage services as separate funds. They must pay for themselves through user fees, not property tax. Staff explained that the rates need to be set before January because some customers with water meters are billed monthly starting in January.",
+   "Garbage rates face pressure from three things: less money from the landfill because more waste is being taken out of town, future loan payments for a landfill expansion (about $2.4 million a year starting in 2031), and $1.5 million in extra landfill closure costs found in 2025 that emptied the solid waste savings fund. Councillor DesJardins asked why residents should pay now for borrowing that has not happened yet. Staff said spreading the increase out avoids a very large jump later. Councillors spoke in favour, with Councillor Andersen and Mayor Easton saying they want to look into why waste is leaving the region.",
+   "On the budget event, staff proposed a two hour drop in open house on December 14 at the same brewery as last year, with information boards and a children's movie. Mayor Easton said this is a new council coming into a budget that was mostly prepared before the election, and that council needs more time to learn the budget and hear from residents. He moved a different plan, seconded by Councillor Ellis.",
+   "Councillors debated whether a town hall is fair to a new council that does not yet know the budget in detail. Councillor Veltkamp and Councillor Andersen raised that concern, and Councillor Andersen also worried about the extra work for staff. Councillor Perreault said council members who voted on decisions should be ready to answer for them. After the vote, Councillor DesJardins said she did not support the shorter one day workshop, and the mayor explained how amendments work.",
+   "Next, the December 14 open house and town hall go ahead. Staff will share a summary of what residents said, council will hold a budget workshop in January, and the financial plan must be adopted by February 2, 2027. The utility rates bylaw still needs final adoption before the end of the year."
+  ]
+ },
+ "decisions": [
+  {
+   "title": "2027 water, sewer and garbage rate increases",
+   "what": "Squamish council voted to give first, second and third reading to the bylaw that sets 2027 utility rates. Water rates rise 1.8%, sewer rates rise 8.8%, and garbage collection rates rise 8.3%. The bylaw still needs a final adoption vote.",
+   "why_it_matters": "Every home and business that pays for District water, sewer or garbage service will pay more starting in 2027.",
+   "for_you": "Garbage pickup costs about $20 to $56 more a year depending on cart size, and staff expect curbside fees to still rise about 20% in 2031.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Utilities and fees",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:06:45",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=405s",
+   "votes_source": "video"
+  },
+  {
+   "title": "New plan for public input on the 2027 budget",
+   "what": "Squamish council voted to hold the December 14 budget event as both an open house and a town hall, like last year, instead of the open house only plan staff proposed. Council also directed staff to report what residents said, hold a one day budget workshop afterwards, then bring back the financial plan bylaw, and to adopt the financial plan no later than February 2, 2027.",
+   "why_it_matters": "Residents will be able to ask council budget questions in public before the new council votes on the 2027 to 2036 financial plan.",
+   "for_you": "The budget event is on Monday, December 14, and the 2027 budget must be adopted by February 2, 2027.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Budget",
+   "related_q": [],
+   "positions": [
+    {
+     "id": "laura-prosko-s-cb600a",
+     "yes_is": 1
+    },
+    {
+     "id": "luc-perreault-s-1f428e",
+     "yes_is": 1
+    }
+   ],
+   "timestamp": "01:12:25",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=4345s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Amendment to drop the town hall from the budget event",
+   "what": "Squamish council voted down a change that would have removed the town hall part and kept only the open house at the December 14 budget event. The clerk named Councillor Prosko, Mayor Easton, Councillor Perreault and Councillor DesJardins as opposed, so it failed 3 to 4.",
+   "why_it_matters": "Because it failed, residents will get a town hall where council answers questions in front of everyone.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "failed",
+   "votes": {
+    "sean-easton": "no",
+    "eric-andersen": "yes",
+    "janice-desjardins": "no",
+    "sarah-ellis": "yes",
+    "luc-perreault": "no",
+    "laura-prosko": "no",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "likely",
+   "consent_agenda": false,
+   "topic": "Budget",
+   "related_q": [],
+   "positions": [
+    {
+     "id": "laura-prosko-s-cb600a",
+     "yes_is": -1
+    }
+   ],
+   "timestamp": "01:42:34",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=6154s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Amendment to shorten the budget workshop to one day",
+   "what": "Squamish council voted to change the plan from a two day budget workshop to a one day workshop. Councillor DesJardins and Mayor Easton said they voted against it, and the mayor said there was one more vote against but did not say who.",
+   "why_it_matters": "Council will have less scheduled time to go through the budget in detail before voting on it.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "no",
+    "eric-andersen": "unknown",
+    "janice-desjardins": "no",
+    "sarah-ellis": "unknown",
+    "luc-perreault": "unknown",
+    "laura-prosko": "unknown",
+    "shaun-veltkamp": "unknown"
+   },
+   "votes_confidence": "unclear",
+   "consent_agenda": false,
+   "topic": "Budget",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "01:48:29",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=6509s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Amendment to set February 2 as the budget deadline",
+   "what": "Squamish council voted to add a line to the budget engagement motion committing to adopt the financial plan bylaw no later than February 2, 2027. Councillor Ellis suggested it and Councillor Perreault seconded it. No one voted against.",
+   "why_it_matters": "Staff warned that a late budget can delay buying services and starting 2027 projects.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Budget",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "01:50:04",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=6604s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Councillor DesJardins named backup Regional District board member",
+   "what": "Squamish council voted to appoint Councillor DesJardins as an alternate (backup) representative on the Squamish-Lillooet Regional District Board. Mayor Easton said the change was needed because of a job related qualification issue with an earlier appointment.",
+   "why_it_matters": "",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Council appointments",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:50:02",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=3002s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Letting a resident speak at the meeting",
+   "what": "Squamish council voted to let one member of the public speak for up to three minutes, which special meetings only allow by a vote. The resident asked council to repeat last year's format, with a town hall where everyone hears the answers.",
+   "why_it_matters": "",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Public input",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "01:08:12",
+   "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=4092s",
+   "votes_source": "video"
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM",
+ "transcript": true,
+ "generated": {
+  "at": "2026-12-09T17:09:08.273Z",
+  "model": "claude-opus-5-5",
+  "from": "meeting audio and the agenda"
+ },
+ "promise_updates": [
+  {
+   "id": "laura-prosko-budget-town-hall",
+   "decision": 1,
+   "keeps_if": "yes",
+   "status": "progress",
+   "note": "Councillor Prosko voted for holding a budget town hall before the 2027 budget decision and voted against the amendment to remove it.",
+   "outcome": "Council voted to hold a town hall along with the December 14, 2026 budget open house and to adopt the 2027 financial plan by February 2, 2027."
+  }
+ ]
 }
