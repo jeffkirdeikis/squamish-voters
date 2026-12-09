@@ -574,12 +574,14 @@ async function refreshStories() {
   const meets = Object.fromEntries(fs.readdirSync(path.join(ROOT, 'data', 'meetings')).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(ROOT, 'data', 'meetings', f)))
     .filter((m) => m && m.summary && m.generated?.at && m.date >= since).map((m) => [m.id, m]));
   const updates = [];
-  let calls = 0;
+  let calls = 0, dirty = false;
   for (const st of news.stories.filter((s) => s.date >= since)) {
     const linked = [...new Set([...(`${st.body || ''} ${st.more?.[1] || ''}`).matchAll(/\/meetings\/([0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z]+)\//g)].map((x) => x[1]))].filter((id) => meets[id]);
     for (const id of linked) {
       const m = meets[id], tag = `${id}@${m.generated.at}`;
       if ((st.checked_meetings || []).includes(tag)) continue;
+      // A preview written before the meeting stays a preview: the result gets its own new story (Jeff, Dec 9 2026).
+      if (st.date < m.date) { st.checked_meetings = [...(st.checked_meetings || []).filter((x) => !x.startsWith(id + '@')), tag]; dirty = true; log(`refresh ${st.slug} with ${id}: preview, left as is`); continue; }
       if (calls >= 3) break; // a few per pass, so one big summary can't stall the news
       calls++;
       try {
@@ -596,13 +598,14 @@ async function refreshStories() {
         const g = (r.glance || []).filter((x) => x.k && x.v).slice(0, 5).map((x) => ({ level: 'mid', k: clean(x.k), v: clean(x.v) }));
         if (g.length >= 2) st.glance = g;
         st.updated = today();
+        st.date = today(); // an updated story is new news to readers, so it moves to the top with today's date (Jeff, Dec 9 2026)
         if (st.head !== oldHead && st.og?.endsWith('.png')) { st.og = ogImage(st) || st.og; st.og_v = (st.og_v || 4) + 1; }
         updates.push({ st, m, note: clean(r.note), oldHead });
         log(`refreshed ${st.slug} with ${id}: ${r.note}`);
       } catch (e) { log(`refresh ${st.slug} with ${id} failed: ${e.message}`); calls--; }
     }
   }
-  if (calls) writeJson(NEWS_FILE, news);
+  if (calls || dirty) writeJson(NEWS_FILE, news);
   const to = process.env.NEWS_REVIEW_TO;
   if (!updates.length || !to || !process.env.RESEND_API_KEY) return;
   const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
