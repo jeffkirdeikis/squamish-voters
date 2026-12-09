@@ -66,6 +66,198 @@
  ],
  "stories": [
   {
+   "slug": "squamish-2027-water-sewer-garbage-rates",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-08",
+   "head": "Sewer 8.8%, garbage 8.3%: what Squamish's new utility rates could cost you",
+   "dek": "Squamish water, sewer and garbage fees are set to rise in 2027 after council gave the rates bylaw three readings on December 8, and part of the garbage increase saves ahead for future landfill loan payments.",
+   "gist": [
+    "Squamish council voted on December 8 to back 2027 increases of 1.8% for water, 8.8% for sewer and 8.3% for garbage.",
+    "By our estimate, a single home with a medium garbage tote would pay about $110 more a year.",
+    "Staff say part of the garbage increase saves for landfill loan payments, and skipping it could mean a jump of about 35% in 2030.",
+    "Council will answer questions at a December 14 town hall, and the rates need one more vote before the end of the year."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "2027 rates",
+     "v": "Sewer 8.8%, garbage 8.3%"
+    },
+    {
+     "level": "mid",
+     "k": "Water",
+     "v": "1.8%, three years running"
+    },
+    {
+     "level": "mid",
+     "k": "Per home",
+     "v": "About $110 more a year (our estimate)"
+    },
+    {
+     "level": "mid",
+     "k": "Landfill loan",
+     "v": "About $2.4M a year from 2031"
+    },
+    {
+     "level": "mid",
+     "k": "Savings fund",
+     "v": "Emptied by $1.5M in closure costs"
+    }
+   ],
+   "bars": {
+    "history": {
+     "title": "Sewer and garbage rate increases, 2025 to 2027 (%)",
+     "rows": [
+      {
+       "label": "Sewer 2025",
+       "v": 5.7,
+       "say": "5.7%"
+      },
+      {
+       "label": "Sewer 2026",
+       "v": 7.2,
+       "say": "7.2%"
+      },
+      {
+       "label": "Sewer 2027",
+       "v": 8.8,
+       "say": "8.8%",
+       "hl": true
+      },
+      {
+       "label": "Garbage 2025",
+       "v": 5.2,
+       "say": "5.2%"
+      },
+      {
+       "label": "Garbage 2026",
+       "v": 5.2,
+       "say": "5.2%"
+      },
+      {
+       "label": "Garbage 2027",
+       "v": 8.3,
+       "say": "8.3%",
+       "hl": true
+      }
+     ],
+     "note": "Sources: Squamish Chief editorial, Nov 2025; Squamish Chief, Jan 2026; District of Squamish special council meeting, Dec 8, 2026. Water rose 1.8% in each of the three years."
+    },
+    "dollars": {
+     "title": "Estimated extra cost per single home in 2027 ($ per year)",
+     "rows": [
+      {
+       "label": "Water",
+       "v": 9,
+       "say": "about +$9"
+      },
+      {
+       "label": "Sewer",
+       "v": 63,
+       "say": "about +$63",
+       "hl": true
+      },
+      {
+       "label": "Garbage, small tote",
+       "v": 20,
+       "say": "about +$20"
+      },
+      {
+       "label": "Garbage, medium tote",
+       "v": 37,
+       "say": "about +$37"
+      },
+      {
+       "label": "Garbage, large tote",
+       "v": 56,
+       "say": "about +$56"
+      }
+     ],
+     "note": "Our arithmetic: District of Squamish 2026 fees times the new percentages. Not official District rates."
+    },
+    "landfill": {
+     "title": "One time landfill closure costs ($ millions)",
+     "rows": [
+      {
+       "label": "Extra closure costs found 2025",
+       "v": 1.5,
+       "say": "$1.5M",
+       "hl": true
+      },
+      {
+       "label": "Initial closure, 2027 to 2030",
+       "v": 6.6,
+       "say": "$6.6M"
+      },
+      {
+       "label": "Partial closure, 2034 to 2036",
+       "v": 3.6,
+       "say": "$3.6M"
+      }
+     ],
+     "note": "Sources: District of Squamish special council meeting, Dec 8, 2026 (extra closure costs found in 2025); Squamish Chief, Oct 2026 (closure work in the draft plan)."
+    }
+   },
+   "take": "Water, sewer and garbage fees are set to rise in 2027, and you can question council about the budget at a December 14 town hall.",
+   "body": "[[glance]]\n\n## What council approved\n\nAt a special meeting on December 8, Squamish council gave first, second and third reading to the 2027 utility rates bylaw. No one voted against. Council gave the first three readings; a final adoption vote is still to come before the end of the year.\n\n- Water: up 1.8%\n- Sewer (wastewater): up 8.8%\n- Garbage collection: up 8.3%\n- Town hall: December 14; time and place to be posted at [Let's Talk Budget 2027](https://letstalksquamish.ca/budget-2027)\n\nWater, sewer and garbage are run as separate funds. They must pay for themselves through user fees, not property tax. Staff said rates must be set before January because some customers with water meters are billed monthly starting in January.\n\n## What it could mean for your bill\n\nIn 2026 the District charges a single home $518 for water, $719 for sewer, and $243, $448 or $675 for garbage, depending on the size of the tote (the garbage cart) ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)). Applying the new percentages, our rough estimate is:\n\n- Water: about $9 more\n- Sewer: about $63 more\n- Garbage: about $20, $37 or $56 more, by tote size\n\nThat is about $110 more a year for a single home with a medium tote. These are our estimates, not official District rates. They use the flat rates the District lists for single homes. Some customers with water meters are billed monthly, so their change may differ.\n\n[[bars dollars]]\nThe sewer and garbage increases are the largest of the last three years. Water rose 1.8% in 2025 and 2026 too. Sewer rose 5.7% in 2025 and garbage 5.2%, mostly to build reserves for the landfill expansion ([Squamish Chief editorial](https://www.squamishchief.com/opinion/editorial-residents-should-brace-for-higher-bills-as-squamish-accomodates-growth-11471967)). In 2026 sewer rose 7.2% and garbage 5.2% ([Squamish Chief](https://www.squamishchief.com/local-news/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524)).\n\n[[bars history]]\n## Why garbage is going up\n\nStaff named three pressures:\n\n- Less money from the landfill, because more waste is being taken out of town\n- Future loan payments for a landfill expansion, about $2.4 million a year starting in 2031\n- $1.5 million in extra landfill closure costs found in 2025, which emptied the solid waste savings fund\n\nPart of the 8.3% garbage increase, 5%, is to save ahead for the loan. Without it, staff said, garbage fees could jump about 35% in 2030. That is the same year the current landfill is expected to close, with monitoring for 50 more years after ([District financial statements](https://squamish.ca/assets/Financial-statements/2025-Consolidated-Financial-Statements-District-of-Squamish.pdf)). The total cost of the expansion and the size of the loan were not given.\n\nIn September, staff said customers are taking waste to the Lower Mainland, where disposal fees are lower, and that Squamish has some of the highest tipping (dumping) fees in B.C., if not Canada ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-2027-budget-process-council-works-to-save-taxpayers-a-few-bucks-on-totes-12827374)). When waste goes elsewhere, the landfill takes in less money.\n\nOther landfill facts:\n\n- The draft plan has $6.6 million for initial closure (2027 to 2030) and $3.6 million for partial closure (2034 to 2036), paid from reserves. Staff wrote that much of the District's available debt capacity is already committed to facility and landfill investments ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-municipal-budget-2027-heres-what-is-in-the-capital-plan-12894020)).\n- In mid 2026, council advanced borrowing bylaws for flood protection and landfill planning, with $2.6 million for landfill planning ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-council-advances-borrowing-bylaws-for-flood-protection-and-landfill-planning-12438034)).\n- An older District FAQ said expansion costs will be paid by landfill users and garbage collection ratepayers, and that increases at the time covered running and financing the current landfill, not the expansion ([Let's Talk Squamish](https://letstalksquamish.ca/landfill-lateral-expansion/widgets/122398/faqs)).\n\n[[bars landfill]]\n[Councillor DesJardins](/council/janice-desjardins/) asked why residents should pay now for borrowing that has not happened yet. Staff said spreading the increase out avoids a very large jump later. [Councillor Andersen](/council/eric-andersen/) and [Mayor Easton](/council/sean-easton/) said they want to look into why waste is leaving the region.\n\n## Changes to the budget plan\n\nStaff had proposed a two hour drop in open house on December 14 at the same brewery as last year, with information boards and a children's movie. Mayor Easton said this new council is coming into a budget mostly prepared before the election and needs more time to learn it and hear from residents. He moved a new plan, seconded by [Councillor Ellis](/council/sarah-ellis/). Council voted to:\n\n- Hold an open house plus a town hall where council answers questions in front of everyone, like last year\n- Have staff report what residents said\n- Hold a one day budget workshop afterwards (expected in January)\n- Adopt the 2027 to 2036 financial plan no later than February 2, 2027\n\nHow the changes went:\n\n- Dropping the town hall failed 3 to 4. [Councillor Prosko](/council/laura-prosko/), Mayor Easton, [Councillor Perreault](/council/luc-perreault/) and Councillor DesJardins were opposed.\n- Cutting the workshop from two days to one passed. Councillor DesJardins and Mayor Easton voted against, and the mayor said there was one more vote against but did not say who.\n- The February 2 deadline, suggested by Councillor Ellis and seconded by Councillor Perreault, passed with no one against. Staff had been working toward March 31 ([Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/)).\n\n[Councillor Veltkamp](/council/shaun-veltkamp/) and Councillor Andersen asked whether a town hall is fair to a new council that does not yet know the budget in detail. Councillor Andersen also worried about extra work for staff. Councillor Perreault said members who voted on decisions should be ready to answer for them. Council voted to let one resident speak for up to three minutes; the resident asked for last year's town hall format.\n\nOn December 1, staff said a property tax freeze would mean finding $6.3 million, and Mayor Easton put forward a motion to limit the property tax increase to no more than 6.6% ([CBC](https://www.cbc.ca/news/canada/british-columbia/squamish-zero-property-tax-increase-denied-9.7444406)). The new council voted twice in one day over two meetings to stick with the 2027 budget set by the previous council ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)). In 2026, property tax revenue rose 12.8% ($6.4 million), about $382 more for the average residential taxpayer, and that plan got three readings on January 6, 2026 ([Squamish Chief](https://www.squamishchief.com/local-news/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524)).\n\nCouncil also named Councillor DesJardins as the backup member on the Squamish-Lillooet Regional District Board, with no one against. The mayor said this was needed because of a job related qualification issue with an earlier appointment; the issue was not explained at the meeting.\n\n## How to take part\n\n- December 14: budget open house and town hall with council. The District had not posted a time or place when we checked. Staff had proposed the same brewery as last year, Howe Sound Brewery and Pub, where about 50 people came in 2025 ([Squamish Chief](https://www.squamishchief.com/local-news/brennan-park-woodfibre-lng-tensions-surface-at-squamish-forum-11633022))\n- Check [Let's Talk Budget 2027](https://letstalksquamish.ca/budget-2027) for details, or send comments to budgetfeedback@squamish.ca\n- Our page: [December 8 special meeting](/meetings/2026-12-08-special/), and more on [property taxes](/issues/property-taxes/)\n- Source video: [December 8 meeting](https://www.youtube.com/watch?v=pWUGc-B0GQM)",
+   "visual": {
+    "type": "big",
+    "big": "8.8%",
+    "small": "Sewer rate increase in 2027"
+   },
+   "checked_meetings": [
+    "2026-12-08-special@2026-12-09T17:09:08.273Z"
+   ],
+   "src": [
+    "Tuesday, December 8, 2026 special council meeting (District of Squamish)",
+    "https://www.youtube.com/watch?v=pWUGc-B0GQM"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2026-12-08-special/"
+   ],
+   "review_scores": [
+    6.5,
+    7.5,
+    7.3,
+    6.8
+   ],
+   "researched": true,
+   "social": "About $110 more a year. That is our estimate for a single Squamish home with a medium garbage tote, after council backed 2027 increases of 1.8% for water, 8.8% for sewer and 8.3% for garbage.\n\nCouncil voted the rates through three of four readings on December 8. You can question council in person at the December 14 budget open house and town hall. What is driving the garbage increase and how the budget plan changed:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How should Squamish handle the cost of the future landfill loan?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Save ahead with fees now",
+      "means": "Garbage fees rise gradually now to avoid a large jump later."
+     },
+     {
+      "key": "b",
+      "label": "Pay when the loan starts",
+      "means": "Fees stay lower now, but staff say they could jump about 35% in 2030."
+     },
+     {
+      "key": "c",
+      "label": "Find out why waste leaves first",
+      "means": "Council looks at landfill income before setting long term savings."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-2027-water-sewer-garbage-rates.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "squamish-2027-water-sewer-garbage-rates.png"
+  },
+  {
    "slug": "accessibility-zoom-workshops-january",
    "s": "community",
    "tier": "card",
@@ -1642,34 +1834,34 @@
    "s": "council",
    "tier": "card",
    "date": "2026-12-03",
-   "head": "Council votes Dec. 8 on 2027 water, sewer and garbage rates",
-   "dek": "Council votes Tuesday, Dec. 8 at 6 p.m. on three of four readings of the 2027 water, sewer and garbage rates. A final vote comes at a later meeting.",
+   "head": "Council backs 2027 rises: water 1.8%, sewer 8.8%, garbage 8.3%",
+   "dek": "On Dec. 8, council gave three of four readings to the 2027 water, sewer and garbage rates with no votes against. A final vote comes before the end of the year.",
    "gist": [
-    "Squamish council votes Tuesday, December 8 at 6 p.m. on what the District charges for water, sewer and garbage in 2027.",
-    "The 2027 dollar amounts for a typical home are in a staff report with the agenda, and our sources do not give them.",
-    "Staff proposed a 10.3 per cent garbage rise, and in September a councillor moved 8.3 per cent instead, with a final vote on the rates coming at a later meeting.",
-    "There is no public comment time, but you can attend at Municipal Hall, watch online, or call in by phone."
+    "On December 8, Squamish council gave three readings to the 2027 water, sewer and garbage rates, with no one voting against.",
+    "Water goes up 1.8%, sewer goes up 8.8% and garbage collection goes up 8.3%.",
+    "Part of the garbage rise saves ahead for a landfill expansion loan, and staff said skipping it could mean a 35% jump in 2030.",
+    "The bylaw still needs a final vote before the end of the year, and council added a town hall to the December 14 budget event."
    ],
    "glance": [
     {
      "level": "mid",
-     "k": "Meeting",
-     "v": "Tue, Dec 8, 6 p.m., Municipal Hall"
+     "k": "Vote",
+     "v": "3 readings passed Dec 8, none opposed"
     },
     {
      "level": "mid",
-     "k": "Main vote",
-     "v": "2027 water, sewer, garbage rates"
+     "k": "2027 rises",
+     "v": "Water 1.8%, sewer 8.8%, garbage 8.3%"
     },
     {
      "level": "mid",
-     "k": "Garbage 2027",
-     "v": "Staff 10.3%; Stoner moved 8.3%"
+     "k": "Still to come",
+     "v": "Final adoption vote before year end"
     },
     {
      "level": "mid",
-     "k": "Public comment",
-     "v": "None on the agenda"
+     "k": "Budget event",
+     "v": "Dec 14 open house and town hall"
     }
    ],
    "bars": {
@@ -1746,7 +1938,7 @@
     }
    },
    "take": "Council votes on 2027 water, sewer and garbage rates Tuesday, December 8 at 6 p.m.; there is no public comment item, but you can watch on YouTube or call 1-604-449-3026 with access code 2773 519 7595.",
-   "body": "[[glance]]\n\n## What council will decide\n\nSquamish council holds a short special meeting on Tuesday, December 8, with two items.\n\n- **Your 2027 utility rates.** Council votes on what the District charges for water, sewer and garbage in 2027.\n- **A backup seat on the regional board.** Council votes to appoint [Councillor DesJardins](/council/janice-desjardins/) as an alternate representative on the Squamish-Lillooet Regional District Board.\n\nA bylaw passes in steps called readings. Staff recommend first, second and third reading on December 8, and the bylaw needs a final adoption vote at a later meeting. The change is Amendment Bylaw (2027 Utility Rates) No. 3290, 2026, to Fees and Charges Bylaw No. 3185, 2025. The 2026 rates were set the same way ([District minutes](https://squamish.civicweb.net/document/261602/)).\n\n## What was proposed for 2027\n\nIn September, the outgoing council approved bigger 2027 increases than in past years ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-2027-budget-process-council-works-to-save-taxpayers-a-few-bucks-on-totes-12827374)):\n\n- Staff proposed raising garbage rates by 10.3%.\n- Then-councillor Jenna Stoner moved an 8.3% garbage rise instead.\n- Staff recommended a 1.8% water rise, the same as 2026.\n- Staff recommended continued gradual garbage rises from 2027 to 2032.\n\n[[bars garbage]]\nStaff also proposed extra rises to build up reserves, money set aside for future work: 1.8% for water, 3.4% for sewer and 0.2% for garbage.\n\n[[bars reserves]]\nOur sources do not give the combined 2027 total for each fee. The staff report attached to the agenda has the details. The new council, [sworn in November 3](https://www.squamishchief.com/local-news/a-new-era-begins-for-squamish-as-new-council-is-sworn-in-12977130), now casts the votes.\n\n## How rates have climbed\n\nIn 2026, sewer rose 7.2%, garbage 5.2% for all tote sizes and water 1.8% ([Squamish Chief](https://www.squamishchief.com/local-news/update-tough-budget-squamish-council-adopts-first-decade-long-financial-plan-11710524)).\n\n[[bars rises]]\nIn 2025, the flat home water rate went from $500 to $509 and sewer from $635 to $671 ([District of Squamish](https://squamish.ca/assets/2025-budget/Proposed-Utility-Rates.pdf)). Garbage rose 5.2%, with the District pointing to higher fees at the organics facility ([Squamish Reporter](https://www.squamishreporter.com/2024/12/03/district-proposes-increase-in-utility-rates-for-2025/)).\n\n## What the fees pay for\n\nUtility fees cover sewer, water, and curbside garbage, organics and recycling ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)). The rates pay for growth and for replacing aging infrastructure ([2025 utilities insert](https://squamish.ca/assets/2025-budget/2025-Utilities-insert.pdf)). The garbage fund also covers the Squamish Landfill. The District's first financial plan covering 10 years includes big utility rate increases to pay for growth ([Squamish Chief](https://www.squamishchief.com/opinion/editorial-residents-should-brace-for-higher-bills-as-squamish-accomodates-growth-11471967)). Property taxes are separate; see our [property taxes](/issues/property-taxes/) page.\n\n## The regional board seat\n\nThe regional board has 11 members. Squamish's three directors are [Mayor Sean Easton](/council/sean-easton/), [Eric Andersen](/council/eric-andersen/) and [Sarah Ellis](/council/sarah-ellis/). Pemberton Mayor Mike Richman became chair on November 26 ([Squamish-Lillooet Regional District](https://www.slrd.bc.ca/inside-slrd/news-notices/regional-district-board-elects-chair-and-vice-chair-1)). DesJardins won her seat on October 17 with 3,688 votes ([District of Squamish](https://squamish.ca/government-and-administration/council/election/)).\n\n## What the agenda doesn't say\n\n- The 2027 dollar amounts for a typical home, and the 2027 base sewer increase.\n- Whether business rates are part of this bylaw.\n- When the final vote happens, and when new rates show up on bills.\n- Why a backup board member is being named now.\n\n## How to take part\n\n- **When:** Tuesday, December 8, 2026, at 6 p.m.\n- **Where:** Council Chambers, Municipal Hall, 37955 Second Avenue\n- **Open to the public:** yes. No public comment item.\n- **Watch live:** [District of Squamish YouTube streams](https://www.youtube.com/@DistrictofSquamish/streams)\n- **Join online:** WebEx, via the [participating in meetings page](https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/)\n- **Call in:** 1-604-449-3026, access code 2773 519 7595\n- **Agenda and staff report:** [full agenda](https://squamish.civicweb.net/document/272638/)\n- **Our meeting page:** [December 8 special meeting](/meetings/2026-12-08-special/)\n- **Separately, for 2026 bills:** any utility balance unpaid after December 31, 2026 moves to your property taxes as arrears (overdue amounts) and earns daily interest ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)).",
+   "body": "[[glance]]\n\n**Updated December 9:** Added the results of the December 8 special meeting, where council gave three readings to the 2027 utility rates and named a backup regional board member.\n\n## What council decided\n\nSquamish council held a special meeting on Tuesday, December 8 ([our meeting page](/meetings/2026-12-08-special/)).\n\n- **Your 2027 utility rates.** Council gave first, second and third reading to the bylaw that sets 2027 rates. Water goes up 1.8%, sewer goes up 8.8% and garbage collection goes up 8.3%. No one voted against.\n- **A backup seat on the regional board.** Council named [Councillor DesJardins](/council/janice-desjardins/) as an alternate representative on the Squamish-Lillooet Regional District Board. No one voted against.\n- **The 2027 budget plan.** Council voted to hold the December 14 budget event as an open house plus a town hall, like last year, instead of the open house only plan staff proposed.\n\nA bylaw passes in steps called readings. The bylaw still needs a final adoption vote, which staff said must happen before the end of the year. The change is Amendment Bylaw (2027 Utility Rates) No. 3290, 2026, to Fees and Charges Bylaw No. 3185, 2025. The 2026 rates were set the same way ([District minutes](https://squamish.civicweb.net/document/261602/)).\n\n## Why garbage is going up\n\nPart of the garbage rise, 5%, is to save ahead for paying back money the District plans to borrow for a landfill expansion. Staff said that without it, garbage fees could jump about 35% in 2030.\n\nStaff named three pressures on garbage rates:\n\n- Less money from the landfill, because more waste is being taken out of town.\n- Future loan payments for a landfill expansion, about $2.4 million a year starting in 2031.\n- $1.5 million in extra landfill closure costs found in 2025, which emptied the solid waste savings fund.\n\nCouncillor DesJardins asked why residents should pay now for borrowing that has not happened yet. Staff said spreading the rise out avoids a very large jump later. Councillor Andersen and Mayor Easton said they want to look into why waste is leaving the region.\n\nStaff said rates need to be set before January because some customers with water meters are billed monthly starting in January.\n\n## What was proposed for 2027\n\nIn September, the outgoing council approved bigger 2027 increases than in past years ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-2027-budget-process-council-works-to-save-taxpayers-a-few-bucks-on-totes-12827374)):\n\n- Staff proposed raising garbage rates by 10.3%.\n- Then-councillor Jenna Stoner moved an 8.3% garbage rise instead.\n- Staff recommended a 1.8% water rise, the same as 2026.\n- Staff recommended continued gradual garbage rises from 2027 to 2032.\n\n[[bars garbage]]\nStaff also proposed extra rises to build up reserves, money set aside for future work: 1.8% for water, 3.4% for sewer and 0.2% for garbage.\n\n[[bars reserves]]\nThe new council, [sworn in November 3](https://www.squamishchief.com/local-news/a-new-era-begins-for-squamish-as-new-council-is-sworn-in-12977130), cast the votes on December 8. It gave three readings to rises of 1.8% for water, 8.8% for sewer and 8.3% for garbage.\n\n## How rates have climbed\n\nIn 2026, sewer rose 7.2%, garbage 5.2% for all tote sizes and water 1.8% ([Squamish Chief](https://www.squamishchief.com/local-news/update-tough-budget-squamish-council-adopts-first-decade-long-financial-plan-11710524)).\n\n[[bars rises]]\nIn 2025, the flat home water rate went from $500 to $509 and sewer from $635 to $671 ([District of Squamish](https://squamish.ca/assets/2025-budget/Proposed-Utility-Rates.pdf)). Garbage rose 5.2%, with the District pointing to higher fees at the organics facility ([Squamish Reporter](https://www.squamishreporter.com/2024/12/03/district-proposes-increase-in-utility-rates-for-2025/)).\n\n## What the fees pay for\n\nUtility fees cover sewer, water, and curbside garbage, organics and recycling ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)). The rates pay for growth and for replacing aging infrastructure ([2025 utilities insert](https://squamish.ca/assets/2025-budget/2025-Utilities-insert.pdf)). The garbage fund also covers the Squamish Landfill. Water, sewer and garbage are run as separate funds that must pay for themselves through user fees, not property tax. The District's first financial plan covering 10 years includes big utility rate increases to pay for growth ([Squamish Chief](https://www.squamishchief.com/opinion/editorial-residents-should-brace-for-higher-bills-as-squamish-accomodates-growth-11471967)). Property taxes are separate; see our [property taxes](/issues/property-taxes/) page.\n\n## The 2027 budget plan\n\nStaff proposed a two hour drop in open house on December 14. Mayor Easton said the new council is coming into a budget mostly prepared before the election and needs more time to learn it and hear from residents. He moved a different plan, seconded by Councillor Ellis.\n\n- The December 14 event will be an open house plus a town hall where council answers questions in front of everyone.\n- An amendment to drop the town hall failed, 3 to 4.\n- An amendment to cut the budget workshop from two days to one day passed. Councillor DesJardins and Mayor Easton said they voted against it.\n- Council will adopt the 2027 to 2036 financial plan no later than February 2, 2027. No one voted against that change.\n\nCouncil also voted to let one resident speak. The resident asked council to bring back last year's town hall format.\n\n## The regional board seat\n\nThe regional board has 11 members. Squamish's three directors are [Mayor Sean Easton](/council/sean-easton/), [Eric Andersen](/council/eric-andersen/) and [Sarah Ellis](/council/sarah-ellis/). Pemberton Mayor Mike Richman became chair on November 26 ([Squamish-Lillooet Regional District](https://www.slrd.bc.ca/inside-slrd/news-notices/regional-district-board-elects-chair-and-vice-chair-1)). DesJardins won her seat on October 17 with 3,688 votes ([District of Squamish](https://squamish.ca/government-and-administration/council/election/)). Mayor Easton said the backup appointment was needed because of a job related qualification issue with an earlier appointment.\n\n## What we still don't know\n\n- The 2027 dollar amounts for a typical home.\n- Whether business rates are part of this bylaw.\n- The exact date of the final vote.\n\n## Watch and follow up\n\n- **Video of the December 8 meeting:** [YouTube](https://www.youtube.com/watch?v=pWUGc-B0GQM)\n- **Our meeting page:** [December 8 special meeting](/meetings/2026-12-08-special/)\n- **Agenda and staff report:** [full agenda](https://squamish.civicweb.net/document/272638/)\n- **Next:** the December 14 open house and town hall, a one day budget workshop in January, and the final vote on utility rates before the end of the year.\n- **Separately, for 2026 bills:** any utility balance unpaid after December 31, 2026 moves to your property taxes as arrears (overdue amounts) and earns daily interest ([District of Squamish](https://squamish.ca/home-and-property/taxes-and-utilities/)).",
    "visual": {
     "type": "big",
     "big": "Dec 8",
@@ -1767,7 +1959,7 @@
     6.8
    ],
    "researched": true,
-   "social": "District staff proposed raising Squamish garbage rates 10.3 per cent for 2027. In September, then-councillor Jenna Stoner moved 8.3 per cent instead.\n\nThe new council votes on the 2027 water, sewer and garbage rates Tuesday, December 8 at 6 p.m. What was proposed, how rates have climbed, and how to watch or call in:",
+   "social": "Squamish council gave three readings Dec. 8 to 2027 utility rates: water up 1.8%, sewer up 8.8%, garbage up 8.3%. No one voted against. A final vote comes before the end of the year.\n\nWhat passed, why garbage is rising and what comes next:",
    "share": 3,
    "auto": true,
    "poll": {
@@ -1819,7 +2011,12 @@
      "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
     }
    ],
-   "og": "council-2027-utility-rates-vote-dec-8.png"
+   "og": "council-2027-utility-rates-vote-dec-8.png",
+   "checked_meetings": [
+    "2026-12-08-special@2026-12-09T17:09:08.273Z"
+   ],
+   "updated": "2026-12-09",
+   "og_v": 5
   },
   {
    "slug": "woman-65-dies-downtown-house-fire",
@@ -3062,7 +3259,7 @@
     }
    ],
    "take": "The Chamber has not said when the survey closes or how it will use the answers.",
-   "body": "[[glance]]\n\n## How to answer\n\nThe survey is linked from the [Squamish Chamber of Commerce website](https://www.squamishchamber.com/).\n\n- It is for people who live and work in Squamish.\n- You do not need to give your name.\n- Answers are only reported as totals, not one by one.\n\n## Other ways to follow council\n\nYour council is Mayor [Sean Easton](/council/sean-easton/) and councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/).\n\n- Coming meetings: a [special meeting on December 8](/meetings/2026-12-08-special/) and a [regular meeting on December 15](/meetings/2026-12-15-regular/), both in Council Chambers at Municipal Hall, 37955 Second Avenue.\n- Our [plain guide to council](/how-council-works/) explains how council works.\n- Our [scorecard](/scorecard/) checks every promise and campaign position against votes.\n- On [Have your say](/have-your-say/), residents vote on the questions before council does.\n\n## What the survey asks\n\nThe survey is about how people stay on top of local news and what Squamish council is doing. The questions cover:\n\n- Where you get your updates\n- How well informed you feel\n- What makes it hard to keep up\n\nThe Chamber has not said when the survey closes or how it will use the results.\n\nBecause people choose whether to answer, the results will only show the views of people who chose to answer, not all of Squamish.\n\n## Our poll\n\nWe ask a similar question at the bottom of this page.",
+   "body": "[[glance]]\n\n**Updated December 9:** The December 8 special meeting has now happened, so we added what council decided there and the December 14 budget open house and town hall.\n\n## How to answer\n\nThe survey is linked from the [Squamish Chamber of Commerce website](https://www.squamishchamber.com/).\n\n- It is for people who live and work in Squamish.\n- You do not need to give your name.\n- Answers are only reported as totals, not one by one.\n\n## Other ways to follow council\n\nYour council is Mayor [Sean Easton](/council/sean-easton/) and councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/).\n\n- Latest meeting: at a [special meeting on December 8](/meetings/2026-12-08-special/), council gave three readings to the 2027 utility rates bylaw. Water goes up 1.8%, sewer goes up 8.8% and garbage collection goes up 8.3%. No one voted against. The bylaw still needs a final vote before the end of the year.\n- At the same meeting, council voted to hold the December 14 budget event as an open house plus a town hall where council answers questions in front of everyone. Council also set a one day budget workshop and plans to adopt the 2027 to 2036 financial plan by February 2, 2027.\n- Coming meeting: a [regular meeting on December 15](/meetings/2026-12-15-regular/) in Council Chambers at Municipal Hall, 37955 Second Avenue.\n- Our [plain guide to council](/how-council-works/) explains how council works.\n- Our [scorecard](/scorecard/) checks every promise and campaign position against votes.\n- On [Have your say](/have-your-say/), residents vote on the questions before council does.\n\n## What the survey asks\n\nThe survey is about how people stay on top of local news and what Squamish council is doing. The questions cover:\n\n- Where you get your updates\n- How well informed you feel\n- What makes it hard to keep up\n\nThe Chamber has not said when the survey closes or how it will use the results.\n\nBecause people choose whether to answer, the results will only show the views of people who chose to answer, not all of Squamish.\n\n## Our poll\n\nWe ask a similar question at the bottom of this page.",
    "visual": {
     "type": "big",
     "big": "3 min",
@@ -3130,7 +3327,11 @@
      "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
     }
    ],
-   "og": "survey-how-you-follow-squamish-council.png"
+   "og": "survey-how-you-follow-squamish-council.png",
+   "checked_meetings": [
+    "2026-12-08-special@2026-12-09T17:09:08.273Z"
+   ],
+   "updated": "2026-12-09"
   },
   {
    "slug": "council-moves-2027-budget-11-6-tax-rise",
@@ -3143,7 +3344,7 @@
     "The plan for next year collects about 11.6% more in property tax. For an average home, that's about $382 more a year, or $32 a month.",
     "The mayor asked to hold off until March and hear from residents first. Council said no, 5 to 2.",
     "Later that night, he asked to keep the rise to 6.6% or less. Council said no again, 4 to 3.",
-    "It's not final. A public information night is expected in about two weeks, before the holidays."
+    "It's not final, and council has set an open house and town hall for December 14 and plans to adopt the budget by February 2."
    ],
    "glance": [
     {
@@ -3168,8 +3369,8 @@
     },
     {
      "level": "mid",
-     "k": "Your say",
-     "v": "Info night in about 2 weeks"
+     "k": "Next steps",
+     "v": "Town hall Dec 14, budget by Feb 2"
     }
    ],
    "bars": {
@@ -3236,7 +3437,7 @@
     }
    },
    "take": "It's not final: a public information night is expected in about two weeks, and you can read the plan now on the District's Let's Talk Budget 2027 page.",
-   "body": "[[glance]]\n\n[[video]]\n\n**Updated December 2:** our first version only covered the noon meeting and missed the mayor's 6.6% motion at the evening meeting. It's added now. Thanks to the readers who flagged it.\n\n## What happened\n\nCouncil never voted on the mayor's original plan for no tax increase at all. Instead, he brought two other options, one at each meeting ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)).\n\n**At noon,** the mayor asked council to put the budget on hold until March, hold a town hall, and ask District staff for ways to save money. That lost 5 to 2. Council then voted 5 to 2 to keep the budget moving as it stands.\n\n**At 6 p.m.,** he asked staff to rework the budget so the increase is 6.6% or less, without cutting services. Why 6.6%? That's the part of the increase that pays for costs the District is already locked into. In other words: cover the bills already owed, but nothing new. That lost 4 to 3.\n\n## Who voted how\n\n[[table votes]]\n\nProsko is the swing vote: she was against waiting, but for a lower cap.\n\nAt the noon meeting, council also approved the rest of the budget plan, with Easton and DesJardins voting against each part:\n\n- The day to day and building budgets: passed 5 to 2.\n- New or bigger services and new staff: passed 4 to 2. Ellis left the room because of her job at Housing Squamish. In October, staff put these at [about $711,000 for 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n- One time projects: passed. In October, staff said these could total [$14.1 million, with $5.5 million in 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n\n## Why the mayor wanted it lower\n\nEaston said people tell him they don't feel they get good value for their taxes. DesJardins said savings can be found, and that this budget was built for the last council. Prosko suggested putting off this year's payment into the District's savings for fixing roads, pipes and buildings. Easton and DesJardins both [ran on no tax increases](https://www.squamishreporter.com/2026/09/14/desjardins-squamish-council-platform/).\n\n## Why most of council said no\n\nAll seven council members said they want to find savings. The four who voted no said the problem was timing: changing course this late would delay dozens of projects and swamp staff.\n\nJust before the 6.6% vote, the District's top staffer, Linda Glenday, stepped in to warn that it would mean just as much work as a 0% target, pushing other work back until at least March. Perreault said council shouldn't mistake \"speed for progress.\" Andersen said real savings take time. Veltkamp said reorganizing without a plan wouldn't be responsible. Others worried about project delays and dipping into savings meant for future repairs. Ellis said she wants council to set tax targets starting with the 2028 budget, the first one this council builds from scratch.\n\n## Where the money goes\n\nThe plan collects about [$61 million in property tax, up $6.3 million. About $3.6 million of that is already locked in or out of council's hands](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/), like staff wages, the RCMP contract, transit and the loan for the new [public works building](https://squamish.ca/yourgovernment/projects-and-initiatives/facilities/public-works/).\n\n[[bars split]]\nFor comparison, taxes went up [12.8% this year, also about $382 for an average home](https://www.squamishchief.com/highlights/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524). In mid November, the mayor's motion said the plan needed [10.4%](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). We haven't found out why it's now 11.6%.\n\n[[bars history]]\nThe plan also includes a new community safety package: a study next year, a safety plan in 2028, a new staff member focused on homelessness downtown, $50,000 a year for outreach groups and $30,000 more for cleaning up encampments.\n\n## Your other bills\n\nWater, sewer and garbage are billed separately, and those are going up too: sewer 8.8%, garbage 8.3% and water 1.8%. Council votes on those [December 8](/meetings/2026-12-08-special/) and [December 15](/meetings/2026-12-15-regular/).\n\n[[bars rates]]\n## What it means for you\n\nThe $382 is for an average home assessed at about $1.2 million. Your own bill could go up more or less, depending on your home's value ([The Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/)).\n\n**How does Squamish compare?** It ranks 14th in BC for how much homeowners pay. The average home paid about $4,500 in District property tax in 2026, or about $6,424 once water, sewer, garbage and regional district charges are added ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)).\n\n- **Read the plan:** the District's [Let's Talk Budget 2027 page](https://letstalksquamish.ca/budget-2027).\n- **Have your say:** staff expect a public information night in about two weeks, before the holidays. No date or place yet.\n\n## What comes next\n\nCouncil has to pass the budget and set tax rates [before May 15](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). By law, the District [can't run a deficit](https://www.squamishchief.com/local-news/squamish-council-previews-debate-over-mayors-proposal-to-scrap-2027-budget-13035079), so any cut to the tax rise has to come from savings or other fees.\n\nWatch the [noon meeting](https://www.youtube.com/watch?v=S6C-BwenVBo) and the [evening meeting](https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3414s) on YouTube. More on [property taxes](/issues/property-taxes/).",
+   "body": "[[glance]]\n\n**Updated December 9:** On December 8, council set a December 14 open house and town hall, promised to adopt the budget by February 2, 2027, and gave the new water, sewer and garbage rates three readings.\n\n[[video]]\n\n**Updated December 2:** our first version only covered the noon meeting and missed the mayor's 6.6% motion at the evening meeting. It's added now. Thanks to the readers who flagged it.\n\n## What happened\n\nCouncil never voted on the mayor's original plan for no tax increase at all. Instead, he brought two other options, one at each meeting ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)).\n\n**At noon,** the mayor asked council to put the budget on hold until March, hold a town hall, and ask District staff for ways to save money. That lost 5 to 2. Council then voted 5 to 2 to keep the budget moving as it stands.\n\n**At 6 p.m.,** he asked staff to rework the budget so the increase is 6.6% or less, without cutting services. Why 6.6%? That's the part of the increase that pays for costs the District is already locked into. In other words: cover the bills already owed, but nothing new. That lost 4 to 3.\n\n## Who voted how\n\n[[table votes]]\n\nProsko is the swing vote: she was against waiting, but for a lower cap.\n\nAt the noon meeting, council also approved the rest of the budget plan, with Easton and DesJardins voting against each part:\n\n- The day to day and building budgets: passed 5 to 2.\n- New or bigger services and new staff: passed 4 to 2. Ellis left the room because of her job at Housing Squamish. In October, staff put these at [about $711,000 for 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n- One time projects: passed. In October, staff said these could total [$14.1 million, with $5.5 million in 2027](https://www.squamishchief.com/local-news/how-should-the-district-of-squamish-spend-your-tax-dollars-12854422).\n\n## Why the mayor wanted it lower\n\nEaston said people tell him they don't feel they get good value for their taxes. DesJardins said savings can be found, and that this budget was built for the last council. Prosko suggested putting off this year's payment into the District's savings for fixing roads, pipes and buildings. Easton and DesJardins both [ran on no tax increases](https://www.squamishreporter.com/2026/09/14/desjardins-squamish-council-platform/).\n\n## Why most of council said no\n\nAll seven council members said they want to find savings. The four who voted no said the problem was timing: changing course this late would delay dozens of projects and swamp staff.\n\nJust before the 6.6% vote, the District's top staffer, Linda Glenday, stepped in to warn that it would mean just as much work as a 0% target, pushing other work back until at least March. Perreault said council shouldn't mistake \"speed for progress.\" Andersen said real savings take time. Veltkamp said reorganizing without a plan wouldn't be responsible. Others worried about project delays and dipping into savings meant for future repairs. Ellis said she wants council to set tax targets starting with the 2028 budget, the first one this council builds from scratch.\n\n## Where the money goes\n\nThe plan collects about [$61 million in property tax, up $6.3 million. About $3.6 million of that is already locked in or out of council's hands](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/), like staff wages, the RCMP contract, transit and the loan for the new [public works building](https://squamish.ca/yourgovernment/projects-and-initiatives/facilities/public-works/).\n\n[[bars split]]\nFor comparison, taxes went up [12.8% this year, also about $382 for an average home](https://www.squamishchief.com/highlights/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524). In mid November, the mayor's motion said the plan needed [10.4%](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). We haven't found out why it's now 11.6%.\n\n[[bars history]]\nThe plan also includes a new community safety package: a study next year, a safety plan in 2028, a new staff member focused on homelessness downtown, $50,000 a year for outreach groups and $30,000 more for cleaning up encampments.\n\n## Your other bills\n\nWater, sewer and garbage are billed separately, and those are going up too: sewer 8.8%, garbage 8.3% and water 1.8%. At a [special meeting on December 8](/meetings/2026-12-08-special/), council gave the new rates three readings. No one voted against. Part of the garbage increase, 5%, is to save ahead for paying back money the District plans to borrow for a landfill expansion. Staff said that without it, garbage fees could jump about 35% in 2030. The rates still need a final vote before the end of the year. The next regular meeting is [December 15](/meetings/2026-12-15-regular/).\n\n[[bars rates]]\n## What it means for you\n\nThe $382 is for an average home assessed at about $1.2 million. Your own bill could go up more or less, depending on your home's value ([The Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/)).\n\n**How does Squamish compare?** It ranks 14th in BC for how much homeowners pay. The average home paid about $4,500 in District property tax in 2026, or about $6,424 once water, sewer, garbage and regional district charges are added ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)).\n\n- **Read the plan:** the District's [Let's Talk Budget 2027 page](https://letstalksquamish.ca/budget-2027).\n- **Have your say:** an open house and town hall on December 14. At the town hall, council answers questions in front of everyone. Staff had proposed an open house only, but council chose this format on [December 8](/meetings/2026-12-08-special/).\n\n## What comes next\n\nCouncil has to pass the budget and set tax rates [before May 15](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416). By law, the District [can't run a deficit](https://www.squamishchief.com/local-news/squamish-council-previews-debate-over-mayors-proposal-to-scrap-2027-budget-13035079), so any cut to the tax rise has to come from savings or other fees.\n\nAt the [December 8 special meeting](/meetings/2026-12-08-special/), council set a faster timeline. After the December 14 event, staff will share a summary of what residents said. Council will then hold a one day budget workshop in January. Council also promised to adopt the budget no later than February 2, 2027. No one voted against that deadline.\n\nA change to drop the town hall failed, 3 to 4. Prosko, Easton, Perreault and DesJardins voted against dropping it. A change to cut the workshop from two days to one passed. Easton and DesJardins voted against it, along with one other council member the mayor did not name.\n\nWatch the [noon meeting](https://www.youtube.com/watch?v=S6C-BwenVBo), the [evening meeting](https://www.youtube.com/watch?v=sjVJDC1B6TI&t=3414s) and the [December 8 meeting](https://www.youtube.com/watch?v=pWUGc-B0GQM) on YouTube. More on [property taxes](/issues/property-taxes/).",
    "visual": {
     "type": "big",
     "big": "11.6%",
@@ -3309,7 +3510,7 @@
     }
    ],
    "og": "council-moves-2027-budget-11-6-tax-rise.png",
-   "updated": "2026-12-02",
+   "updated": "2026-12-09",
    "og_v": 5,
    "tables": {
     "votes": {
@@ -3368,7 +3569,8 @@
    },
    "checked_meetings": [
     "2026-12-01-special@2026-12-02T15:10:12.017Z",
-    "2026-12-01-regular@2026-12-02T18:53:32.334Z"
+    "2026-12-01-regular@2026-12-02T18:53:32.334Z",
+    "2026-12-08-special@2026-12-09T17:09:08.273Z"
    ],
    "video": {
     "src": "/news/video/council-recap-2026-12-01.mp4",
