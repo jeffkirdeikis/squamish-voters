@@ -70,7 +70,7 @@
    "s": "money",
    "tier": "card",
    "date": "2026-12-08",
-   "head": "Sewer 8.8%, garbage 8.3%: what Squamish's new utility rates could cost you",
+   "head": "Squamish utility bills go up in 2027: sewer fees up 8.8%, garbage up 8.3%, water up 1.8%",
    "dek": "Squamish water, sewer and garbage fees are set to rise in 2027 after council gave the rates bylaw three readings on December 8, and part of the garbage increase saves ahead for future landfill loan payments.",
    "gist": [
     "Squamish council voted on December 8 to back 2027 increases of 1.8% for water, 8.8% for sewer and 8.3% for garbage.",
@@ -255,7 +255,8 @@
     "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
     "link": "https://squamishvoters.com/council/"
    },
-   "og": "squamish-2027-water-sewer-garbage-rates.png"
+   "og": "squamish-2027-water-sewer-garbage-rates.png",
+   "og_v": 5
   },
   {
    "slug": "accessibility-zoom-workshops-january",
