@@ -66,6 +66,176 @@
  ],
  "stories": [
   {
+   "slug": "brennan-pool-hours-council-dec-15",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-10",
+   "head": "Mayor wants a plan to open Brennan Park pool daily, with swim lessons",
+   "dek": "Mayor Sean Easton wants staff to bring back a plan to open the Squamish pool seven days a week, 6 a.m. to 9 p.m., and restart swim lessons, which have been cancelled since September. He gives notice of the motion at council on December 15, and council debates and votes on it at a later meeting.",
+   "gist": [
+    "The pool has been shut Sundays and Mondays since September because of a shortage of supervisory lifeguards, and swim lessons have no return date yet.",
+    "On December 15, Mayor Sean Easton gives notice he will ask staff for a plan by January 19 to open daily, 6 a.m. to 9 p.m., with lessons.",
+    "Council votes on the idea later, and even if it agrees, the target is about 90 days after the report, so mid-April 2027 at the earliest.",
+    "Council is also asked to approve 2027 utility fees, with sewer up 8.8%, garbage up 8.3% and water up 1.8%, but no typical household dollar figure is published."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Pool now",
+     "v": "Closed Sun and Mon, 69 hours a week"
+    },
+    {
+     "level": "mid",
+     "k": "Plan asked for",
+     "v": "Every day, 6 a.m. to 9 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Swim lessons",
+     "v": "Cancelled since Sept, no return date yet"
+    },
+    {
+     "level": "mid",
+     "k": "Staff report due",
+     "v": "January 19, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Council meets",
+     "v": "Tue Dec 15, 6 p.m."
+    }
+   ],
+   "bars": {
+    "hours": {
+     "title": "Squamish pool open hours per week",
+     "rows": [
+      {
+       "label": "Now (since Sept)",
+       "v": 69,
+       "say": "69 hours"
+      },
+      {
+       "label": "Mayor's plan",
+       "v": 105,
+       "say": "105 hours",
+       "hl": true
+      }
+     ],
+     "note": "Current hours from the Squamish Chief (Sept. 2026) and the motion on the December 15 agenda; weekly totals are our arithmetic."
+    },
+    "days": {
+     "title": "Squamish pool open hours per day now (the plan asks for 15 every day)",
+     "rows": [
+      {
+       "label": "Sunday",
+       "v": 0,
+       "say": "0 now, plan 15",
+       "hl": true
+      },
+      {
+       "label": "Monday",
+       "v": 0,
+       "say": "0 now, plan 15",
+       "hl": true
+      },
+      {
+       "label": "Tuesday to Friday",
+       "v": 15,
+       "say": "15 each, unchanged"
+      },
+      {
+       "label": "Saturday",
+       "v": 9,
+       "say": "9 now, plan 15",
+       "hl": true
+      }
+     ],
+     "note": "Current hours from the Squamish Chief (Sept. 2026); the plan's 6 a.m. to 9 p.m. is 15 hours a day, from the December 15 agenda. Hours per day are our arithmetic."
+    },
+    "rates": {
+     "title": "2027 utility fee increases up for final approval (%)",
+     "rows": [
+      {
+       "label": "Sewer",
+       "v": 8.8,
+       "say": "up 8.8%",
+       "hl": true
+      },
+      {
+       "label": "Garbage",
+       "v": 8.3,
+       "say": "up 8.3%"
+      },
+      {
+       "label": "Water",
+       "v": 1.8,
+       "say": "up 1.8%"
+      }
+     ],
+     "note": "Percentages from the Squamish Voters budget tracker. Council supported the rates at a December 8 special meeting (Squamish Chief)."
+    }
+   },
+   "take": "Council meets at 6 p.m. on December 15 at Municipal Hall, and you can attend, watch online or call in at 1-604-449-3026.",
+   "body": "[[glance]]\n\n## The pool motion\n\nOn December 15, [Mayor Sean Easton](/council/sean-easton/) gives notice of a motion about the Squamish pool at Brennan Park. It is notice only: council does not debate or vote on it that night. The motion asks the chief administrative officer to report back at the January 19, 2027 council meeting with a plan to:\n\n- Run the pool seven days a week\n- Open from 6:00 a.m. to 9:00 p.m.\n- Bring back swim lessons as soon as reasonably possible\n\nThe motion does not spend money or hire staff. No cost estimate has been published. It asks staff what restoring service would take: the actions, resources, timelines and council decisions needed to do it within about 90 days after the report. That 90 days is a target the report must test. If council approves and the target holds, that means around mid-April 2027 at the earliest (our arithmetic).\n\nThe [agenda](https://squamish.civicweb.net/document/272930/) says council will consider the motion on \"January 5, 2026.\" That date has passed and comes before the January 19 report date, so it is likely meant to be 2027.\n\n## Why the pool hours are short\n\nThe [District's pool page](https://squamish.ca/rec/pool/) says: \"Pool hours are currently reduced due to supervisory lifeguard staffing shortages.\" As of November 3, it had no timeline for lessons. It was hiring Lifeguard 1s first. These are entry level lifeguards, while the shortage is in supervisory lifeguards.\n\nThe pool now runs 6 a.m. to 9 p.m. Tuesday to Friday and noon to 9 p.m. Saturday ([Squamish Chief](https://www.squamishchief.com/local-news/squamishs-pool-to-shut-sundays-and-mondays-starting-sept-25-12740784)). The plan would add Sundays and Mondays, lengthen Saturdays and restart lessons. That is 36 more open hours a week, about 52% more than now (our arithmetic).\n\n[[bars hours]]\n[[bars days]]\n### Two years of pool closures\n\n- February 2025: Vancouver Coastal Health closed the pool after it failed slip safety tests ([Squamish Reporter](https://www.squamishreporter.com/2025/02/18/squamish-swimming-pool-could-remain-closed-for-over-a-month/)).\n- Fall 2025: it closed during a lockout of Canadian Union of Public Employees Local 2269 workers, then reopened in November without Sunday and Monday hours ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-pool-and-arena-set-to-reopen-after-month-long-labour-dispute-ends-11276689)).\n- September 2026: a staff report said staffing has been a problem since the 2025 closure. Council also approved a funding request worth several million dollars to the Squamish-Lillooet Regional District for the pool's 2027 to 2031 financial plan. The amount, and whether it pays for staff, was not reported ([Squamish Chief](https://www.squamishchief.com/local-news/planned-upgrades-aim-to-keep-squamish-pool-operational-12761318)).\n\nEaston won the mayor's race with 3,681 votes (41.93%), 175 ahead of Jenna Stoner ([Squamish Chief](https://www.squamishchief.com/highlights/sean-easton-wins-mayor-in-district-of-squamish-election-12906562)). During the campaign, he criticized Brennan Park's shortcomings and declining recreation services ([Squamish Reporter opinion piece](https://www.squamishreporter.com/2026/11/09/mayor-easton-lets-start-with-getting-our-pool-open-on-sundays/)).\n\nMore on the [Brennan Park and recreation page](/issues/brennan-park-and-recreation/).\n\n## Utility rates\n\nCouncil is asked to adopt Bylaw No. 3290, which sets 2027 utility rates. Adoption is the final vote that makes a bylaw law. Council supported the rates at a [December 8 special meeting](https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374). Sewer goes up 8.8%, garbage 8.3% and water 1.8% ([our budget tracker](https://squamishvoters.com/track/budget-2027/)). Staff linked garbage rate pressure to less waste coming in, and the landfill is expected to be full by the end of 2029 or early 2030 ([our budget tracker](https://squamishvoters.com/track/budget-2027/)). No dollar figure for a typical household bill has been published.\n\n[[bars rates]]\n## Other items\n\n- **Flood protection:** Deborah Carlson, staff lawyer with West Coast Environmental Law, presents for the Lower Fraser Floodplains Coalition. Council is asked to sign a joint statement asking Victoria and Ottawa to treat Lower Fraser flood resilience as a matter of national significance and to invest over the long term. Metro Vancouver's board endorsed it May 29 and Port Moody signed November 10 ([Tri-Cities Dispatch](https://tricitiesdispatch.com/port-moody-regional-flood-protection-call-lower-fraser-floodplains-coalition/)). Signing commits Squamish to advocacy only. No District money is mentioned. Squamish is outside the Lower Fraser, and the sources do not say why it was approached. See [flood protection](/issues/flood-protection/) and [river levels right now](/today/).\n- **Landfill road closure:** council is asked to give Bylaw No. 3292 its first three readings. Readings are the early votes on a bylaw; it still needs a final vote later. No public report explains which road would close or why. Notices must be published before final approval, which gives a later chance to comment.\n- **Bears:** resident Sol Diaz Jirash presents a community petition on conflicts between people and bears. We found no details of the petition. In March 2026, a black bear made a bluff charge at two trail users near the Squamish Estuary ([Squamish Reporter](https://www.squamishreporter.com/2026/03/17/cos-issue-safety-reminder-after-bear-charge-near-squamish-estuary/)).\n\n## How to take part\n\n- Tuesday, December 15, 2026, 6:00 p.m.\n- Council Chambers, Municipal Hall, 37955 Second Avenue\n- Open to the public\n- Unscheduled public attendance is on the agenda: a time when residents can address council\n- You can speak on December 15 or contact council before the later vote on the pool motion, whose date the District still needs to confirm\n- Watch live on the [District's YouTube channel](https://www.youtube.com/@DistrictofSquamish/streams); a recording is posted on the District website afterward\n- WebEx: [participating in meetings](https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/)\n- Phone: 1-604-449-3026, access code 2773 519 7595\n- [Full agenda](https://squamish.civicweb.net/document/272930/) and [our meeting page](/meetings/2026-12-15-regular/)",
+   "visual": {
+    "type": "big",
+    "big": "Dec 15",
+    "small": "Council meeting, 6 p.m."
+   },
+   "src": [
+    "Tuesday, December 15, 2026 council meeting agenda (District of Squamish)",
+    "https://squamish.civicweb.net/document/272930/"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2026-12-15-regular/"
+   ],
+   "review_scores": [
+    6.8,
+    7.8,
+    7.6,
+    7.8
+   ],
+   "researched": true,
+   "social": "Could the Squamish pool open every day again, with swim lessons back? It has been closed Sundays and Mondays, with no lessons, since September.\n\nThis is a request for a plan, not a decision yet: Mayor Sean Easton wants staff to report by January 19 on opening daily from 6 a.m. to 9 p.m. The same night, council gives final approval to 2027 utility fees, with sewer up 8.8% and garbage up 8.3%. What the motion asks and how to weigh in:",
+   "share": 4,
+   "auto": true,
+   "poll": {
+    "q": "What should Squamish do about pool hours at Brennan Park?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Full daily hours and lessons soon",
+      "means": "The District would aim for daily 6 a.m. to 9 p.m. service and lessons within about 90 days of the report."
+     },
+     {
+      "key": "b",
+      "label": "Bring back swim lessons first",
+      "means": "Lessons would return before Sunday and Monday hours are added."
+     },
+     {
+      "key": "c",
+      "label": "Phase hours in as staff allow",
+      "means": "Service would grow step by step as lifeguards are hired."
+     },
+     {
+      "key": "d",
+      "label": "Keep current hours for now",
+      "means": "Pool service would stay as it is while other budget needs are weighed."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/brennan-pool-hours-council-dec-15.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "brennan-pool-hours-council-dec-15.png"
+  },
+  {
    "slug": "squamish-2027-water-sewer-garbage-rates",
    "s": "money",
    "tier": "card",
