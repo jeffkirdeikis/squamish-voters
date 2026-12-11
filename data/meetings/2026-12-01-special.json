@@ -129,7 +129,7 @@
    "positions": [],
    "timestamp": "01:54:39",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=6879s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Putting the 2027 operating and capital budgets into the financial plan",
@@ -181,7 +181,7 @@
    ],
    "timestamp": "02:20:50",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=8450s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Adding new and expanded services to the 2027 budget",
@@ -216,7 +216,7 @@
    "positions": [],
    "timestamp": "02:23:12",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=8592s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Adding one time projects to the 2027 budget",
@@ -234,19 +234,32 @@
     "sean-easton": "no",
     "eric-andersen": "yes",
     "janice-desjardins": "no",
-    "sarah-ellis": "unknown",
+    "sarah-ellis": "yes",
     "luc-perreault": "yes",
     "laura-prosko": "yes",
     "shaun-veltkamp": "yes"
    },
-   "votes_confidence": "likely",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Budget",
    "related_q": [],
    "positions": [],
    "timestamp": "02:23:46",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=8626s",
-   "votes_source": "video"
+   "votes_source": "minutes",
+   "corrected_from": {
+    "result": "passed",
+    "votes": {
+     "sean-easton": "no",
+     "eric-andersen": "yes",
+     "janice-desjardins": "no",
+     "sarah-ellis": "unknown",
+     "luc-perreault": "yes",
+     "laura-prosko": "yes",
+     "shaun-veltkamp": "yes"
+    }
+   },
+   "corrected_on": "2026-12-10"
   },
   {
    "title": "Overview of the draft 2027 to 2036 financial plan",
@@ -261,14 +274,14 @@
    ],
    "result": "info",
    "votes": null,
-   "votes_confidence": "none",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Budget",
    "related_q": [],
    "positions": [],
    "timestamp": "00:08:31",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=511s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Proposed 2027 water, sewer and garbage rate increases",
@@ -283,14 +296,14 @@
    ],
    "result": "info",
    "votes": null,
-   "votes_confidence": "none",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Utilities",
    "related_q": [],
    "positions": [],
    "timestamp": "00:23:41",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=1421s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Revised community safety package",
@@ -306,14 +319,33 @@
    ],
    "result": "info",
    "votes": null,
-   "votes_confidence": "none",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Community safety",
    "related_q": [],
    "positions": [],
    "timestamp": "01:01:43",
    "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo&t=3703s",
-   "votes_source": "video"
+   "votes_source": "minutes"
+  },
+  {
+   "title": "Closing part of the meeting to the public",
+   "what": "Squamish council voted to close part of the meeting to the public. The closed session was for talking about staff and appointments, labour relations, possible lawsuits, legal advice, and progress reports for the District's annual report. Provincial law allows council to meet in private on these topics. The meeting was closed from 12:43 p.m. to 3:25 p.m.",
+   "result": "passed",
+   "topic": "Council governance",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "why_it_matters": "",
+   "related_q": [],
+   "votes_source": "minutes",
+   "votes_confidence": "clear"
   }
  ],
  "video_url": "https://www.youtube.com/watch?v=S6C-BwenVBo",
@@ -323,5 +355,9 @@
   "model": "claude-opus-5-5",
   "from": "meeting audio and the agenda"
  },
- "promise_updates": []
+ "promise_updates": [],
+ "votes_source": "minutes",
+ "minutes_url": "https://squamish.civicweb.net/FileStorage/9388E1E234954AFD96859B3440D06519-1201%20Special%20Minutes%202026.pdf",
+ "minutes_checked": "2026-12-11T05:56:00.416Z",
+ "minutes_corrections": 1
 }

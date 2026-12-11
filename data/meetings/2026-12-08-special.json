@@ -133,7 +133,7 @@
    "positions": [],
    "timestamp": "00:06:45",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=405s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "New plan for public input on the 2027 budget",
@@ -172,7 +172,7 @@
    ],
    "timestamp": "01:12:25",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=4345s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Amendment to drop the town hall from the budget event",
@@ -195,7 +195,7 @@
     "laura-prosko": "no",
     "shaun-veltkamp": "yes"
    },
-   "votes_confidence": "likely",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Budget",
    "related_q": [],
@@ -207,7 +207,7 @@
    ],
    "timestamp": "01:42:34",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=6154s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Amendment to shorten the budget workshop to one day",
@@ -223,21 +223,34 @@
    "result": "passed",
    "votes": {
     "sean-easton": "no",
-    "eric-andersen": "unknown",
+    "eric-andersen": "yes",
     "janice-desjardins": "no",
-    "sarah-ellis": "unknown",
-    "luc-perreault": "unknown",
-    "laura-prosko": "unknown",
-    "shaun-veltkamp": "unknown"
+    "sarah-ellis": "yes",
+    "luc-perreault": "no",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
    },
-   "votes_confidence": "unclear",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Budget",
    "related_q": [],
    "positions": [],
    "timestamp": "01:48:29",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=6509s",
-   "votes_source": "video"
+   "votes_source": "minutes",
+   "corrected_from": {
+    "result": "passed",
+    "votes": {
+     "sean-easton": "no",
+     "eric-andersen": "unknown",
+     "janice-desjardins": "no",
+     "sarah-ellis": "unknown",
+     "luc-perreault": "unknown",
+     "laura-prosko": "unknown",
+     "shaun-veltkamp": "unknown"
+    }
+   },
+   "corrected_on": "2026-12-10"
   },
   {
    "title": "Amendment to set February 2 as the budget deadline",
@@ -267,7 +280,7 @@
    "positions": [],
    "timestamp": "01:50:04",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=6604s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Councillor DesJardins named backup Regional District board member",
@@ -295,7 +308,7 @@
    "positions": [],
    "timestamp": "00:50:02",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=3002s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Letting a resident speak at the meeting",
@@ -325,7 +338,7 @@
    "positions": [],
    "timestamp": "01:08:12",
    "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM&t=4092s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   }
  ],
  "video_url": "https://www.youtube.com/watch?v=pWUGc-B0GQM",
@@ -344,5 +357,9 @@
    "note": "Councillor Prosko voted for holding a budget town hall before the 2027 budget decision and voted against the amendment to remove it.",
    "outcome": "Council voted to hold a town hall along with the December 14, 2026 budget open house and to adopt the 2027 financial plan by February 2, 2027."
   }
- ]
+ ],
+ "votes_source": "minutes",
+ "minutes_url": "https://squamish.civicweb.net/FileStorage/6ED025235FFE4241A8E5A516A2B28289-1208%20Special%20Minutes%202026.pdf",
+ "minutes_checked": "2026-12-11T05:56:09.880Z",
+ "minutes_corrections": 1
 }
