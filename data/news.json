@@ -66,6 +66,91 @@
  ],
  "stories": [
   {
+   "slug": "squamish-nation-community-support-line",
+   "s": "safety",
+   "tier": "brief",
+   "date": "2026-12-11",
+   "head": "Squamish Nation renames Public Safety Line; number stays 604-982-9938",
+   "dek": "The Squamish Nation's Public Safety Line is now called the Community Support Line, and the number has not changed. The Nation says the new name reflects more support through one phone line, answered 24 hours a day, 7 days a week. It does not send first responders, so emergencies still go to 9-1-1 first.",
+   "gist": [
+    "The Squamish Nation's Public Safety Line is now called the Community Support Line, and the phone number has not changed.",
+    "It is the first stop for Nation Public Safety and several of what the Nation calls People Services, for concerns outside regular Nation hours.",
+    "The notice does not list those services or say who can call the line.",
+    "In an emergency, call 9-1-1 first, then call the support line, which answers 24 hours a day."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "New name",
+     "v": "Community Support Line"
+    },
+    {
+     "level": "mid",
+     "k": "Phone",
+     "v": "604-982-9938 (same number)"
+    },
+    {
+     "level": "mid",
+     "k": "Hours",
+     "v": "24 hours a day, 7 days a week"
+    },
+    {
+     "level": "mid",
+     "k": "Sends first responders?",
+     "v": "No, call 9-1-1"
+    },
+    {
+     "level": "mid",
+     "k": "During office hours",
+     "v": "Call Nation departments directly"
+    }
+   ],
+   "take": "In any emergency call 9-1-1 first; outside regular Nation hours, the Community Support Line at 604-982-9938 can connect you to Nation services.",
+   "body": "[[glance]]\n\n## Emergencies still go to 9-1-1\n\nThe Squamish Nation's Community Support Line, at [604-982-9938](tel:6049829938), does not trigger first responders. That means it does not send police, fire or ambulance. For any emergency, a crime you are witnessing, or anything that needs an immediate response, call 9-1-1 first. The Nation asks people to call the Community Support Line after calling 9-1-1, and says it will make sure callers feel safe and supported.\n\nThe Nation also has a page of more contacts for support, linked from its [full notice](https://www.squamish.net/connect-with-our-community-support-line/). For more on local safety, see our [policing and safety](/issues/policing-and-safety/) page.\n\n## Which number when\n\n- **Emergency, a crime in progress, or anything needing an immediate response:** call 9-1-1 first.\n- **After a 9-1-1 call:** call the Community Support Line.\n- **Outside regular Nation hours:** call the Community Support Line, open 24 hours a day, 7 days a week.\n- **During regular operating hours:** contact Nation departments directly. The Nation says this is the quickest way to get a response.\n\nSource: Squamish Nation, Dec. 11, 2026.\n\n## What the line does\n\nThe Squamish Nation (Sḵwx̱wú7mesh Úxwumixw) says the line used to be called the Public Safety Line. The new name reflects the wider support people can now reach through it. The number stays the same.\n\nThe line is the first point of contact for Nation Public Safety and several of what the Nation calls People Services. It is a way to sort out concerns that come up outside regular Nation hours and to start any follow up that is needed.\n\nThe Nation says every call is logged and information is gathered. A call may result in dispatch or follow up care and services.\n\n## What the notice does not say\n\n- It does not list which People Services are reached through the line.\n- It does not say whether the line is only for Nation members.",
+   "visual": {
+    "type": "big",
+    "big": "24/7",
+    "small": "Community Support Line hours"
+   },
+   "src": [
+    "Sḵwx̱wú7mesh Úxwumixw (Squamish Nation)",
+    "https://www.squamish.net/connect-with-our-community-support-line/"
+   ],
+   "review_scores": [
+    6.8,
+    6.3,
+    6.5,
+    7.3
+   ],
+   "social": "The Squamish Nation's Public Safety Line has a new name: the Community Support Line. The number is still 604-982-9938.\n\nIt answers 24 hours a day and connects callers to more Nation services outside regular hours. It does not send police or ambulance: in an emergency call 9-1-1 first, then this line. The Nation hasn't said if it's only for members. Which number to call, and when:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/squamish-nation-community-support-line.jpg",
+    "alt": "Hazy evening view over Howe Sound with forested mountains and calm water",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Greg Rakozy, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_view.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-nation-community-support-line-2.jpg",
+     "alt": "Round carved cedar panel with a painted face, four salmon and blue and white design",
+     "caption": "A Squamish and Lil'wat carved design.",
+     "credit": "Tony Hisgett from Birmingham, UK, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_Lilwat_design_(8050745563).jpg"
+    },
+    {
+     "file": "/news/photos/squamish-nation-community-support-line-3.jpg",
+     "alt": "Granite face of the Stawamus Chief rising above the water under a partly cloudy sky",
+     "caption": "The Stawamus Chief in Squamish.",
+     "credit": "Stephenrees, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Stawamus_Chief,_Squamish,_BC.JPG"
+    }
+   ],
+   "og": "squamish-nation-community-support-line.png"
+  },
+  {
    "slug": "brennan-pool-hours-council-dec-15",
    "s": "council",
    "tier": "card",
