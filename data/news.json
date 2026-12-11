@@ -66,6 +66,387 @@
  ],
  "stories": [
   {
+   "slug": "brennan-park-wifi-now-live",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-11",
+   "head": "Wi-Fi now live at Brennan Park: connect to Squamish_Public",
+   "dek": "Visitors waiting in the lobby or watching lessons can now get online, the District of Squamish says. The network at Brennan Park Recreation Centre is called Squamish_Public.",
+   "gist": [
+    "Brennan Park Recreation Centre now has Wi-Fi for visitors.",
+    "To use it, connect your device to the network called Squamish_Public.",
+    "It is meant for people waiting in the lobby or watching lessons.",
+    "The short notice gives no other details, such as passwords or coverage."
+   ],
+   "take": "You can now get online at Brennan Park Recreation Centre by connecting to the Squamish_Public network.",
+   "body": "## What changed\n\nBrennan Park Recreation Centre now has Wi-Fi for visitors. The District of Squamish shared the news in its E-News on December 11, 2026. The District says the service is for people waiting in the lobby or watching lessons at the centre.\n\n## How to connect\n\n- Open the Wi-Fi settings on your device while at the recreation centre.\n- Pick the network called **Squamish_Public**.\n\n## What the notice doesn't say\n\nThe District's short notice does not give other details. It does not say:\n\n- whether you need a password\n- whether there is a time limit\n- which parts of the building the signal reaches\n\n## More on Brennan Park\n\nFollow other news about the centre on our [Brennan Park and recreation issue page](/issues/brennan-park-and-recreation/).\n\nSource: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/)",
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.3,
+    6.8,
+    7.3,
+    7.3
+   ],
+   "social": "Waiting in the lobby or watching lessons at Brennan Park?\n\nWi-Fi is now live at the recreation centre. Connect to the Squamish_Public network. What we know:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/brennan-park-wifi-now-live.jpg",
+    "alt": "Downtown Squamish street with the Stawamus Chief behind",
+    "caption": "Downtown Squamish, with the Stawamus Chief behind.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "og": "brennan-park-wifi-now-live.png"
+  },
+  {
+   "slug": "free-trial-dance-classes-january-13",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-11",
+   "head": "Try salsa or swing dancing free in Squamish on January 13",
+   "dek": "New to dancing? You can try a class for free on Wednesday, January 13, 2027 at The 55 Activity Centre. West Coast Swing and Jive runs 7 to 8 p.m., and Salsa and Bachata runs 8 to 9 p.m.",
+   "gist": [
+    "You can try a dance class for free on January 13.",
+    "The classes are at The 55 Activity Centre in Squamish.",
+    "There is a swing and jive class at 7 p.m. and a salsa and bachata class at 8 p.m.",
+    "Both classes are for people brand new to dancing or just starting out."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Free trial",
+     "v": "Wednesday, January 13"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "The 55 Activity Centre"
+    },
+    {
+     "level": "mid",
+     "k": "Swing and Jive",
+     "v": "7 to 8 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Salsa and Bachata",
+     "v": "8 to 9 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Level",
+     "v": "Absolute beginner / novice"
+    }
+   ],
+   "take": "You can try a beginner dance class for free on Wednesday, January 13 at The 55 Activity Centre; check with the centre about registration before you go.",
+   "body": "[[glance]]\n\n## The two classes\n\nThe District of Squamish shared the free trial night in its E-News.\n\nBoth classes are for absolute beginners and novices. That means people who have never danced before or have only just started. They run on Wednesday evenings, one after the other:\n\n- **West Coast Swing and Jive:** Wednesdays, 7 to 8 p.m. (free trial January 13)\n- **Salsa and Bachata:** Wednesdays, 8 to 9 p.m. (free trial January 13)\n\nThe notice does not say whether you can try both classes free on the same night.\n\n## Where and when\n\n- Date: Wednesday, January 13, 2027\n- Place: The 55 Activity Centre\n- West Coast Swing and Jive: 7 to 8 p.m.\n- Salsa and Bachata: 8 to 9 p.m.\n- Level: absolute beginner and novice\n\n## What we don't know yet\n\nThe trial class on January 13 is free. The notice leaves several things out:\n\n- whether you need to register for the trial night\n- what the classes cost after the free night\n- how many weeks the program runs\n- whether there is an age requirement\n\nCheck with The 55 Activity Centre or the District of Squamish before you go.\n\nFor other recreation news in Squamish, see our [recreation](/issues/brennan-park-and-recreation/) page.\n\nSource: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/)",
+   "visual": {
+    "type": "big",
+    "big": "Jan 13",
+    "small": "Free trial dance classes"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.5,
+    6.5,
+    6.7,
+    6.5
+   ],
+   "social": "Free beginner dance night: Wednesday, January 13 at The 55 Activity Centre.\n\nWest Coast Swing and Jive runs 7 to 8 p.m., and Salsa and Bachata runs 8 to 9 p.m. Check with the centre about registration. The class details and what the notice leaves out:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/free-trial-dance-classes-january-13.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "free-trial-dance-classes-january-13.png"
+  },
+  {
+   "slug": "swim-lifeguard-registration-dec-15",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-11",
+   "head": "Swimming lessons and lifeguard courses: registration opens Dec 15, 8 a.m.",
+   "dek": "Spots in these popular programs are limited, and registration opens Tuesday, December 15 at 8 a.m. Bronze Cross starts January 13 and National Lifeguard runs in March, both at Brennan Park Activity Centre. Swimming lessons for all ages open at the same time.",
+   "gist": [
+    "Registration for swimming lessons, Bronze Cross and National Lifeguard opens Tuesday, December 15 at 8 a.m.",
+    "Bronze Cross runs January 13 to February 10, and National Lifeguard runs March 16 to 25, both at Brennan Park Activity Centre.",
+    "Swimming lessons are for all ages, Bronze Cross is for ages 13 and up, and National Lifeguard is for ages 15 and up.",
+    "The notice does not give prices, how many spots there are, or where to register, so check before Tuesday."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Registration opens",
+     "v": "Tue, Dec 15 at 8 a.m."
+    },
+    {
+     "level": "mid",
+     "k": "Bronze Cross",
+     "v": "Ages 13 and up, Jan 13 to Feb 10"
+    },
+    {
+     "level": "mid",
+     "k": "National Lifeguard",
+     "v": "Ages 15 and up, March 16 to 25"
+    },
+    {
+     "level": "mid",
+     "k": "Swimming lessons",
+     "v": "All ages"
+    },
+    {
+     "level": "mid",
+     "k": "Course location",
+     "v": "Brennan Park Activity Centre"
+    }
+   ],
+   "bars": {
+    "length": {
+     "title": "Days on the calendar (not class days)",
+     "rows": [
+      {
+       "label": "Bronze Cross",
+       "v": 29,
+       "say": "29 days",
+       "hl": true
+      },
+      {
+       "label": "National Lifeguard",
+       "v": 10,
+       "say": "10 days"
+      }
+     ],
+     "note": "Source: District of Squamish E-News, December 11, 2026. Day counts are our arithmetic, counting both the first and last day."
+    },
+    "lead": {
+     "title": "Days from registration opening to course start",
+     "rows": [
+      {
+       "label": "Bronze Cross",
+       "v": 29,
+       "say": "29 days",
+       "hl": true
+      },
+      {
+       "label": "National Lifeguard",
+       "v": 91,
+       "say": "91 days"
+      }
+     ],
+     "note": "Source: District of Squamish E-News, December 11, 2026. Day counts from December 15 are our arithmetic."
+    }
+   },
+   "take": "Spots are limited. Registration opens Tuesday, December 15 at 8 a.m., and the District's notice does not say where to sign up, so look that up before Tuesday.",
+   "body": "[[glance]]\n\n## What opens\n\nThe District of Squamish says registration for several popular programs with limited spots opens on Tuesday, December 15 at 8 a.m. The notice does not say how or where to register, what the programs cost, or how many spots each one has. It also gives no dates or location for swimming lessons.\n\n## The programs\n\n- **Bronze Cross** (ages 13 and up): January 13 to February 10, at Brennan Park Activity Centre\n- **National Lifeguard** (ages 15 and up): March 16 to 25, at Brennan Park Activity Centre\n- **Swimming lessons**: for all ages\n\nThe ages above are the minimum ages the District lists for each course.\n\n## Course dates on the calendar\n\nBronze Cross spans 29 calendar days and National Lifeguard spans 10, counting the first and last day (our arithmetic).\n\n[[bars length]]\nBy our arithmetic, registration opens 29 days before Bronze Cross starts and about three months before National Lifeguard starts.\n\n[[bars lead]]\n## More information\n\nThe notice appeared in the District of Squamish E-News. You can read it in the [E-News archive](https://squamish.ca/government-and-administration/district-information/enews-archives/). For more on Brennan Park and recreation in Squamish, see our [Brennan Park and recreation issue page](/issues/brennan-park-and-recreation/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 15",
+    "small": "Registration opens, 8 a.m."
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.7,
+    6,
+    7,
+    6.8
+   ],
+   "social": "Want a swimming lesson for anyone in your family, or a lifesaving or lifeguard course for your teen? Spots are limited, and registration opens Tuesday, December 15 at 8 a.m.\n\nBronze Cross (ages 13 and up) runs January 13 to February 10, and National Lifeguard (ages 15 and up) runs March 16 to 25. The District's notice doesn't say where to register. Dates, ages and what's still missing:",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/swim-lifeguard-registration-dec-15.jpg",
+    "alt": "Adult swimmers practising strokes in an indoor pool lane while an instructor watches, with goggles on the pool deck in the foreground",
+    "caption": "An adult swimming lesson at an indoor pool (not Brennan Park).",
+    "credit": "Staff Sgt. Michael Selvage, Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Swimming_lessons_150325-A-CA521-044.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/swim-lifeguard-registration-dec-15-2.jpg",
+     "alt": "Close-up of a swimmer moving through bright blue pool water",
+     "caption": "A swimmer in a pool during lifeguard training (file photo, not Squamish).",
+     "credit": "Airman Nicole Sikorski, Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Lifeguard_Emergency_training_at_Shaw_120531-F-IM659-143.jpg"
+    }
+   ],
+   "og": "swim-lifeguard-registration-dec-15.png"
+  },
+  {
+   "slug": "xwuneqw-park-sea-dike-open-paddling-dock",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-11",
+   "head": "Downtown sea dike and paddle dock open; $5M estimate became $18M budget",
+   "dek": "Downtown Squamish has a new floating dock for kayaks, canoes, paddleboards and surf skis, plus paved parking and new coastal flood protection at X̱wún̓eḵw Park on the Mamquam Blind Channel. The District announced the opening on December 11, and the dike is about 200 metres of the roughly 7 km of sea dike the 2017 flood plan called for.",
+   "gist": [
+    "The new sea dike at X̱wún̓eḵw Park in downtown Squamish is now open to everyone.",
+    "It has a floating dock for kayaks, canoes, paddleboards and surf skis, plus a new paved parking area.",
+    "It covers only a small part of the roughly 7 km of downtown sea dike a 2017 flood plan called for.",
+    "The cost was first estimated at $5 million in 2020, and the budget is now about $18 million."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "What opened",
+     "v": "Paddle dock, paved parking, flood dike"
+    },
+    {
+     "level": "mid",
+     "k": "Budget",
+     "v": "About $18M, up from $5M estimate (2020)"
+    },
+    {
+     "level": "mid",
+     "k": "Dike length",
+     "v": "About 200 m of about 7 km planned"
+    },
+    {
+     "level": "mid",
+     "k": "Sea level rise dikes",
+     "v": "About $80M (est. about 2019)"
+    },
+    {
+     "level": "mid",
+     "k": "Value in planning area",
+     "v": "More than $1 billion"
+    }
+   ],
+   "bars": {
+    "budget": {
+     "title": "X̱wún̓eḵw Park Sea Dike cost estimate, millions of dollars",
+     "rows": [
+      {
+       "label": "2020 estimate",
+       "v": 5,
+       "say": "$5M"
+      },
+      {
+       "label": "2023 budget",
+       "v": 11.6,
+       "say": "$11.6M"
+      },
+      {
+       "label": "Current budget",
+       "v": 18,
+       "say": "About $18M",
+       "hl": true
+      }
+     ],
+     "note": "District of Squamish project page"
+    },
+    "funding": {
+     "title": "Parts of the $18.01 million sea dike budget, millions of dollars",
+     "rows": [
+      {
+       "label": "Investing in Canada grant",
+       "v": 4.05,
+       "say": "$4.05M"
+      },
+      {
+       "label": "Borrowing allowed",
+       "v": 5.06,
+       "say": "Up to $5.06M"
+      },
+      {
+       "label": "Rest (if full loan used)",
+       "v": 8.9,
+       "say": "About $8.90M",
+       "hl": true
+      }
+     ],
+     "note": "District of Squamish 2020 news release and Bylaw 3064, 2024. The last bar is our arithmetic: $18,011,700 minus the $4,049,878 grant and the full $5,063,402 borrowing allowed. It assumes the full loan was used; actual borrowing has not been published."
+    },
+    "length": {
+     "title": "Downtown sea dike length, metres",
+     "rows": [
+      {
+       "label": "Built at X̱wún̓eḵw Park",
+       "v": 200,
+       "say": "About 200 m",
+       "hl": true
+      },
+      {
+       "label": "Called for in 2017 plan",
+       "v": 7000,
+       "say": "About 7 km"
+      }
+     ],
+     "note": "Squamish Community Dashboard; 2017 flood plan via KWL submission"
+    }
+   },
+   "take": "Paddlers can now launch kayaks, canoes, paddleboards and surf skis from the new floating dock at X̱wún̓eḵw Park downtown, with a new paved parking area.",
+   "body": "[[glance]]\n\n## What is open\n\nThe new X̱wún̓eḵw Park Sea Dike is open to residents and visitors, the District of Squamish said in its December 11 [E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/). The name is pronounced \"Whoo-Nay-Oak\" and means \"where large canoes are beached\" in the Squamish language, [according to the Squamish Reporter](http://www.squamishreporter.com/2019/11/12/sea-dike-planned-for-downtown-squamish-park/).\n\n- A floating dock for kayaks, canoes, paddleboards and surf skis (no motorboats)\n- New public access to the Mamquam Blind Channel\n- A new paved parking area\n- New planting areas on the shore where the tide comes in and out, which the District says improve habitat\n- Paths for walking and cycling, landscaping and lighting along the top of the dike, plus road work at Main Street, as staff described them ([Squamish Chief](https://www.squamishchief.com/local-news/splash-park-sea-dike-and-more-squamish-project-updates-10676991))\n\n## Not yet known\n\nThe District's announcement did not give:\n\n- How many parking spaces there are\n- Whether parking is paid or time limited\n- The dock's rules or hours\n- How usable the dock is at low tide\n- The final cost\n- How much was borrowed\n\n## What was built\n\nIt is a sheet pile dike: a vertical steel wall facing the water, with the ground behind it strengthened. It also has a waterfront walkway and a concrete pier with fixed ramps down to the dock ([contract documents](https://squamish.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/897ea292-8f4f-488d-9697-d696cd508d55)). It continues the flood protection from the Sirocco development ([Squamish Chief](https://www.squamishchief.com/local-news/splash-park-sea-dike-and-more-squamish-project-updates-10676991)). The park is home to a Squamish Nation canoe restoration shelter and a paddling club storage building ([Canada in a Changing Climate](https://changingclimate.ca/map/xwunekw-park-sea-dike/)). A vertical wall was chosen so the dike would not push into them ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/)). The District said the dike would be designed for one metre of sea level rise ([District climate page](https://squamish.ca/sustainability-and-green-living/climate-action/climate-action/local-action/adaptation/)).\n\n## What it cost\n\nThe budget is about $18 million. The 2020 estimate was $5 million, and the 2023 budget listed $11.6 million. The District blames extra fish habitat work required under its federal Fisheries Act approval and higher construction costs ([project page](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/)).\n\n[[bars budget]]\nA $4,049,878 grant came in 2020 from the federal and provincial Investing in Canada Infrastructure Program ([District](https://squamish.ca/government-and-administration/district-information/news/district-of-squamish-receives-4-million-grant-for-downtown-flood-protection-improvements/)). The District planned to borrow up to $5,063,402 under [Bylaw 3064](https://squamish.ca/assets/AAP/DOS-Xwunekw-Park-Sea-Dike-Loan-Authorization-Bylaw-No.3064-2024.pdf). The rest comes from grants, borrowing and community amenity contributions, which are payments developers make to the District.\n\n[[bars funding]]\n## Why it matters for downtown\n\nAfter the December 27, 2022 flood, the District said a major reason was that downtown's ocean edge has no sea dike. It also said water came in through private land where it has no rights to build one ([Squamish Chief](https://www.squamishchief.com/local-news/who-will-protect-squamish-from-the-floods-6313184)).\n\nThis dike is about 200 metres long ([Community Dashboard](https://opendata-squamish.hub.arcgis.com/datasets/dike-upgrades/about)). The 2017 Integrated Flood Hazard Management Plan called for about 7 km of sea dike around downtown ([KWL submission](https://www.canadianconsultingengineer.com/awards/pdfs/2018/C-08_KWL_Squamish_IFHMP_AOE.pdf)). That is about 3%, by our arithmetic. Around 2019 the District estimated all sea level rise dikes at about $80 million, and valued land and buildings in the sea level rise planning area at more than $1 billion ([Squamish Chief](https://www.squamishchief.com/community/squamish-river-dike-upgrades-underway-in-brackendale-1.23827117)).\n\n[[bars length]]\n## How long it took\n\n- 2014: District bought the park ([Squamish Reporter](http://www.squamishreporter.com/2019/11/12/sea-dike-planned-for-downtown-squamish-park/))\n- 2017: dike recommended in the flood plan ([Canada in a Changing Climate](https://changingclimate.ca/map/xwunekw-park-sea-dike/))\n- 2019: staff asked council to endorse the design ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- November 2021: archaeological assessment done ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- August 1, 2024: Fisheries and Oceans Canada approval ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- October 24, 2024: construction tender published ([tender](https://squamish.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/897ea292-8f4f-488d-9697-d696cd508d55))\n- June 3, 2025: contract to Jacob Bros Construction ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- July 2025: work set to start ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- December 2025: habitat benches built at overnight low tides ([District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- Spring 2026, then summer 2026: completion targets ([Squamish Chief](https://www.squamishchief.com/local-news/splash-park-sea-dike-and-more-squamish-project-updates-10676991); [District](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/))\n- December 11, 2026: opening announced, several months after the latest target ([E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/))\n\nFollow the issue on our [flood protection page](/issues/flood-protection/).\n\nThis is not the separate kayak dock planned off Scott Crescent near Redbridge ([Squamish Reporter](https://www.squamishreporter.com/2026/01/05/squamish-public-kayak-dock-lease/)), and not the 2026 provincial dike funding for Brackendale and Garibaldi Estates ([BC Gov News](https://news.gov.bc.ca/releases/2026EMCR0033-000896)).",
+   "visual": {
+    "type": "big",
+    "big": "$18M",
+    "small": "Project budget"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6,
+    6.7,
+    7.2,
+    7
+   ],
+   "researched": true,
+   "social": "A new floating dock for kayaks, canoes and paddleboards is now open at X̱wún̓eḵw Park (say Whoo-Nay-Oak) on the Mamquam Blind Channel downtown, along with paved parking and a new sea dike. After the December 2022 flood, the District said a big reason was that downtown's ocean edge has no sea dike.\n\nThis dike covers about 200 metres of the roughly 7 km a 2017 flood plan called for, and its cost went from a $5 million estimate in 2020 to a budget of about $18 million. Cost, who paid, and what the District hasn't said yet (parking, dock rules, low tide):",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "poll": {
+    "q": "How should Squamish pay for the rest of the downtown sea dike?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Wait for more senior government grants",
+      "means": "Work would move at the pace of federal and provincial funding."
+     },
+     {
+      "key": "b",
+      "label": "Rely more on developer contributions",
+      "means": "New waterfront projects would carry more of the cost."
+     },
+     {
+      "key": "c",
+      "label": "Borrow to build it sooner",
+      "means": "Protection would come faster, with loan payments over many years."
+     },
+     {
+      "key": "d",
+      "label": "Raise property taxes for it",
+      "means": "Current property owners would pay more each year toward the dike."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/xwuneqw-park-sea-dike-open-paddling-dock.jpg",
+    "alt": "Aerial view of downtown Squamish with the Mamquam Blind Channel running along its waterfront, framed by trees and forested hills.",
+    "caption": "Downtown Squamish and the Mamquam Blind Channel, seen from the Stawamus Chief.",
+    "credit": "trougnouf (Benoit Brummer), CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:View_of_Squamish_from_the_Chief_Hike_in_Stawamus_Chief_Provincial_Park,_BC_(DSCF7786).jpg"
+   },
+   "og": "xwuneqw-park-sea-dike-open-paddling-dock.png"
+  },
+  {
    "slug": "squamish-nation-community-support-line",
    "s": "safety",
    "tier": "brief",
