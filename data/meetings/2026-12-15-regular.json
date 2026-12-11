@@ -7,5 +7,142 @@
  "source": "District of Squamish 2026 meeting schedule",
  "civicweb_id": 2126,
  "civicweb_name": "Regular Council - 15 Dec 2026",
- "agenda_url": "https://squamish.civicweb.net/Portal/MeetingInformation.aspx?Id=2126"
+ "agenda_url": "https://squamish.civicweb.net/document/272930/",
+ "agenda_pdf": "https://squamish.civicweb.net/document/272930/?printPdf=true",
+ "attachments": [
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/434BD516C59B46D5BFD0EA2B8BE0ADED-Application%20to%20Appear%20-%20Community%20Petition%20Address.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/DAED40C025E84609978ED38659467DB1-Application%20to%20Appear%20-%20Flood%20Resilience.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/0C126FAB3A8F438AA3C2758188569AF0-1201%20Regular%20Minutes%202026.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/9388E1E234954AFD96859B3440D06519-1201%20Special%20Minutes%202026.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/6ED025235FFE4241A8E5A516A2B28289-1208%20Special%20Minutes%202026.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/C70616067F9E4599B2A0062B2D201B5D-Report%20To%20Council%20District%20of%20Squamish%20Landfill%20Ro.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/43877EC3451449B1BB33305E3A84921F-Attachment%201%20Landfill%20Road%20Closure%20Bylaw.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/8EA341BEADF64ED88B079D50CF35C29B-District%20of%20Squamish%20Fees%20and%20Charges%20Bylaw%20No.%2031.pdf",
+   "name": ""
+  }
+ ],
+ "preview": "A short meeting where council will vote on 2027 utility rates, a bylaw to close a road near the landfill, and whether to sign a joint statement asking senior governments for flood protection help. Mayor Easton will also give notice of a motion about bringing back full pool hours and swim lessons at Brennan Park.",
+ "has_public_hearing": false,
+ "closed_only": false,
+ "agenda_items": [
+  {
+   "plain": "Mayor Easton gives notice that he will ask council to have staff report back by January 19, 2027 with a plan to reopen the Squamish pool seven days a week, from 6:00 a.m. to 9:00 p.m., and bring back swim lessons.",
+   "ask": "",
+   "yes_means": "",
+   "no_means": "",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "discussion",
+   "topic": "recreation_facilities",
+   "for_you": "Could lead to longer pool hours and the return of swim lessons at Brennan Park, likely within about 90 days after a staff report.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "brennan-park"
+   ]
+  },
+  {
+   "plain": "Council is asked to give final approval to the 2027 utility rates, which set what households pay for services like water and sewer next year.",
+   "ask": "Should the District adopt the 2027 utility rates?",
+   "yes_means": "The new utility rates take effect for 2027.",
+   "no_means": "The 2027 utility rates are not adopted and council would need to revisit them.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "taxes_spending",
+   "for_you": "Sets what your household will pay for utilities in 2027.",
+   "areas": [
+    "all"
+   ],
+   "issues": []
+  },
+  {
+   "plain": "Council is asked to sign a joint statement with the Lower Fraser Floodplains Coalition asking the provincial and federal governments for help making Lower Mainland communities more resilient to floods.",
+   "ask": "Should the District sign the Lower Fraser Floodplains Coalition's joint statement asking senior governments for flood resilience support?",
+   "yes_means": "Squamish adds its name to the joint statement calling for provincial and federal support for flood resilience.",
+   "no_means": "Squamish does not sign the joint statement.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "flood_hazards_climate_resilience",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": []
+  },
+  {
+   "plain": "Council is asked to give the first three readings to a bylaw closing a road near the landfill, with public notices to be published before final approval.",
+   "ask": "Should the District move forward with a bylaw to close a road near the landfill?",
+   "yes_means": "The bylaw passes three readings and public notices are published before a final vote.",
+   "no_means": "The road closure does not move forward for now.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "other",
+   "for_you": "",
+   "areas": [],
+   "issues": []
+  },
+  {
+   "plain": "A resident presents a community petition about conflicts between people and bears.",
+   "ask": "",
+   "yes_means": "",
+   "no_means": "",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "presentation",
+   "topic": "other",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": []
+  }
+ ],
+ "agenda_hash": "d96588919e7428f9",
+ "agenda_checked": "2026-12-11T04:57:35.630Z"
 }
