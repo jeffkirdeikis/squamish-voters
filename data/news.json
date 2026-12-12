@@ -66,6 +66,156 @@
  ],
  "stories": [
   {
+   "slug": "sea-to-sky-regional-bus-new-government",
+   "s": "move",
+   "tier": "card",
+   "date": "2026-12-12",
+   "head": "Sea to Sky bus left off new transport minister's priority list. What now?",
+   "dek": "B.C.'s new government left the Sea to Sky regional bus off its transportation minister's priority list. The ministry won't say if September's planning deal still stands.",
+   "gist": [
+    "Local leaders have pushed for about a decade for a public bus linking Squamish, Whistler, Pemberton and Líl̓wat Nation to Metro Vancouver.",
+    "The old government listed Sea to Sky transit as a priority for its transportation minister, but the new government's priority letter leaves it out.",
+    "The ministry would not say whether a September planning deal still stands, and only the local member of the legislature says talks restart in January.",
+    "If a bus does come, local governments including Squamish would help pay, partly through property taxes."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Committee partners",
+     "v": "6 local governments and First Nations"
+    },
+    {
+     "level": "mid",
+     "k": "Planning deal",
+     "v": "Signed Sept 17, 2026; planning only"
+    },
+    {
+     "level": "mid",
+     "k": "Talks restart",
+     "v": "January; Valeriote says, not confirmed by province"
+    },
+    {
+     "level": "mid",
+     "k": "$15M pledge",
+     "v": "One candidate's 2 year pilot, not in party platform"
+    },
+    {
+     "level": "mid",
+     "k": "2017 cost estimate",
+     "v": "About $3.31M; no newer figure found"
+    }
+   ],
+   "bars": {
+    "timeline": {
+     "title": "Sea to Sky regional bus: key moments, by year",
+     "rows": [
+      {
+       "label": "Transit Future Plan",
+       "v": 2015,
+       "say": "2015"
+      },
+      {
+       "label": "Cost study, funding model rejected",
+       "v": 2018,
+       "say": "2017 and 2018"
+      },
+      {
+       "label": "Committee forms",
+       "v": 2019,
+       "say": "2019"
+      },
+      {
+       "label": "Planning deal signed, election",
+       "v": 2026,
+       "say": "Sept 17, Oct 24"
+      },
+      {
+       "label": "New letter leaves it out",
+       "v": 2026,
+       "say": "Nov 24, 2026",
+       "hl": true
+      },
+      {
+       "label": "Reengagement (Valeriote says)",
+       "v": 2027,
+       "say": "January 2027"
+      }
+     ],
+     "note": "Sources: CivicInfo BC, Pique, District of Squamish, SLRD, Province of B.C., The Squamish Chief. January date comes only from Valeriote."
+    }
+   },
+   "take": "The ministry would not say whether September's planning deal still stands; Valeriote says the province will reengage with the regional transit committee in January.",
+   "body": "[[glance]]\n## What changed with the new government\nA mandate letter is the list of priorities a premier gives a minister. Then premier David Eby's [January 2025 letter](https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_mike_farnworth.pdf) to transportation minister Mike Farnworth named Sea to Sky transit as a priority. The [new letter, dated November 24](https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_trevor_halford.pdf), from Premier Lorne Doerkson to Transportation and Infrastructure Minister Trevor Halford does not mention the Sea to Sky or regional transit. It asks him to support more transit where population and ridership show a need and the cost is financially sustainable for taxpayers.\n\nThe only specific transit project it names is a [SkyTrain Expo Line extension along King George Boulevard](https://dailyhive.com/vancouver/doerkson-conservative-government-translink-bc-ferries-independent-reviews). It also directs Halford to deliver [BC Future Corridors](https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_trevor_halford.pdf), including roads, bridges and public transit.\n\nThe bus would link Líl̓wat Nation, Pemberton, Whistler and Squamish to Metro Vancouver. Jeremy Valeriote, the Green member of the Legislative Assembly for West Vancouver-Sea to Sky, said that if a proposed return to office order for public servants goes ahead, transit to Metro Vancouver offices will be more important than ever for corridor workers.\n\n## What the province and Valeriote say\nAsked about the September planning agreement, a ministry spokesperson did not say whether it still stands. The ministry said \"the province is committed to working collaboratively with local governments, First Nations and regional partners\" on corridor transportation needs, with an immediate focus on its own priorities and responsible use of public resources.\n\nValeriote said: \"There is no need to study this further, the demand is unquestionable.\" He says the agreement still stands, that BC Transit is now authorized to actively plan the service, and that the province told the committee it will reengage in January. None of this has been confirmed by the province. He plans to meet Halford in the next few weeks.\n\nConservative candidate Ayla Dumais pledged [up to $15 million over two years](https://conservativebc.ca/conservative-party-of-bc-candidate-commits-to-sea-to-sky-regional-express-bus-pilot/) to cover full capital and operating costs of an express bus pilot. In October, Valeriote said the [party's platform did not include it](https://www.squamishreporter.com/2026/10/21/valeriote-conservative-regional-transit-promise/). Dumais lost to Valeriote on October 24.\n\n## How we got here\n- 2015: BC Transit's [Sea to Sky Transit Future Plan](https://www.civicinfo.bc.ca/news?newsid=10020) first highlights the service.\n- 2017: a study puts total costs at [about $3.31 million](https://www.piquenewsmagazine.com/whistler-news/province-rejects-funding-model-for-regional-transit-2507494). That is an old figure, and we found no newer estimate.\n- 2018: local governments propose fares, property tax and a 2.5 cent fuel tax. [The province turns it down](https://squamish.ca/government-and-administration/district-information/news/creative-funding-solutions-for-regional-transit-system-needed/).\n- 2019: the [committee forms](https://www.slrd.bc.ca/inside-slrd/news-notices/memorandum-understanding-continue-advancing-interregional-transit-signed): District of Squamish, Sḵwx̱wú7mesh Úxwumixw (Squamish Nation), Líl̓wat Nation, Pemberton, Whistler and the Squamish-Lillooet Regional District.\n- 2024: the agreement between the New Democrats and Greens includes [\"a focus on Sea to Sky corridor transit in 2025\"](https://www.piquenewsmagazine.com/local-news/greens-valeriote-sea-to-sky-regional-transit-10144386).\n- September 2026: the planning deal is [signed September 17](https://www.piquenewsmagazine.com/local-news/bc-greens-promise-sea-to-sky-transit-within-a-year-new-funding-for-tourism-infrastructure-12887621). It covers planning governance, funding and service models, not running buses.\n\n[[bars timeline]]\n## Who would pay and run it\n- Under BC Transit, the [province pays its share](https://www.bctransit.com/about/funding-and-governance/regional/) and local governments set fares and use property taxes for theirs.\n- Under BC Transit's model, the local governments involved, including the District of Squamish, would approve their share of costs. In Squamish that means Mayor [Sean Easton](/council/sean-easton/) and councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/). See [how council works](/how-council-works/).\n- Who would operate it is unresolved. In 2025 Valeriote floated [BC Transit, TransLink or a private pilot](https://www.piquenewsmagazine.com/local-news/greens-valeriote-sea-to-sky-regional-transit-10144386).\n- Separate federal money, [about $8 million over 10 years](https://www.coastreporter.net/local-news/sea-to-sky-region-to-receive-almost-8m-over-10-years-for-transit-maintenance-10412858), is not being used to start regional transit.\n\n## What comes next\nAny new service goes through BC Transit's Transit Improvement Program, which [sets out expansion plans for the next three years](https://www.bctransit.com/about/funding-and-governance/regional/). The ministry said it needs local and provincial funding approval, plus enough buses and operating capacity. No route, fares, start date or cost split has been published. The regional district's [project page](https://www.slrd.bc.ca/inside-slrd/current-projects-initiatives/proposed-new-sea-sky-regional-transit-service) has background; questions can go to the regional district or Valeriote's office. Read the [Squamish Chief story](https://www.squamishchief.com/local-news/with-a-new-provincial-government-will-the-sea-to-sky-get-regional-transitfinally-13124566) and follow our [transit and Highway 99 page](/issues/transit-and-highway-99/).",
+   "visual": {
+    "type": "big",
+    "big": "0",
+    "small": "Mentions of Sea to Sky transit in new minister's letter"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/with-a-new-provincial-government-will-the-sea-to-sky-get-regional-transitfinally-13124566"
+   ],
+   "review_scores": [
+    5.8,
+    6.8,
+    6.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "Commute down Highway 99 to work in Metro Vancouver, or know someone who does? The regional bus local leaders have chased for a decade just went missing from the new transportation minister's priority list.\n\nThe ministry won't say if September's planning deal still stands, and the $15 million pledge was one candidate's two year pilot promise, not in the party platform. What the province said, what our local member of the legislature expects in January, and who would pay:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How should a Sea to Sky regional bus be paid for?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Mostly by the province",
+      "means": "The province would cover most of the cost of the service."
+     },
+     {
+      "key": "b",
+      "label": "Shared by province and local towns",
+      "means": "Costs would be split under BC Transit's usual model, with local property taxes paying a share."
+     },
+     {
+      "key": "c",
+      "label": "Mostly by riders through fares",
+      "means": "Higher fares would cover more of the cost."
+     },
+     {
+      "key": "d",
+      "label": "Not needed right now",
+      "means": "No regional bus would be funded for now."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/sea-to-sky-regional-bus-new-government.jpg",
+    "alt": "Sea to Sky Highway curving along Howe Sound with forested mountains across the water",
+    "caption": "The Sea to Sky Highway along Howe Sound at Porteau Road.",
+    "credit": "Ruth Hartnup, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sea_to_Sky_Highway_and_Howe_Sound_at_Porteau_Road.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/sea-to-sky-regional-bus-new-government-2.jpg",
+     "alt": "Highway 99 passing rock cuts and forest with snowy peaks behind",
+     "caption": "Highway 99, the Sea to Sky corridor.",
+     "credit": "Vince Alongi from Delta, B.C., Canada, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Hwy_99_(5965627597).jpg"
+    },
+    {
+     "file": "/news/photos/sea-to-sky-regional-bus-new-government-3.jpg",
+     "alt": "3D map view of the corridor from Squamish north to Whistler",
+     "caption": "The Sea to Sky corridor from Squamish to Whistler, shown in a 3D map.",
+     "credit": "NASA & OSM, Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_%26_Cheakamus_World_Wind.png"
+    }
+   ],
+   "og": "sea-to-sky-regional-bus-new-government.png"
+  },
+  {
    "slug": "brennan-park-wifi-now-live",
    "s": "community",
    "tier": "brief",
