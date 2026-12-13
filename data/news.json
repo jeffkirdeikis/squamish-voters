@@ -66,6 +66,152 @@
  ],
  "stories": [
   {
+   "slug": "squamish-bear-alliance-new-group",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-12",
+   "head": "Four Squamish residents start Bear Alliance to stop bears being killed",
+   "dek": "One newcomer's daily cleanup of garbage scattered by bears led four Squamish residents to start the Squamish Bear Alliance. The group wants to teach people to live with bears so fewer are killed. It plans to launch in January.",
+   "gist": [
+    "Four Squamish residents have started the Squamish Bear Alliance, a new nonprofit that wants to stop bears from being killed.",
+    "A poor berry crop sent more bears into town this year, and at least two bears were killed in or near downtown since mid-September.",
+    "The group launches in January, when mother bears give birth, and plans home visits, event booths and fruit picking as the year goes on.",
+    "You can learn more at squamishbears.ca and report garbage or fruit left out to the District's Bylaw Office at 604-815-5067."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Launch",
+     "v": "January, the group says"
+    },
+    {
+     "level": "mid",
+     "k": "Garbage, fruit tickets",
+     "v": "90 by late September"
+    },
+    {
+     "level": "mid",
+     "k": "B.C. bears killed 2024",
+     "v": "303, down from 603 in 2023"
+    },
+    {
+     "level": "mid",
+     "k": "Report problems",
+     "v": "Bylaw 604-815-5067"
+    },
+    {
+     "level": "mid",
+     "k": "Learn more",
+     "v": "squamishbears.ca"
+    }
+   ],
+   "bars": {
+    "killed": {
+     "title": "Bears killed in Squamish, by year (2020 to 2022 not found)",
+     "rows": [
+      {
+       "label": "2019",
+       "v": 15,
+       "say": "15 bears"
+      },
+      {
+       "label": "2023",
+       "v": 11,
+       "say": "11 bears"
+      },
+      {
+       "label": "2024",
+       "v": 2,
+       "say": "2 bears"
+      },
+      {
+       "label": "2025",
+       "v": 2,
+       "say": "2 bears"
+      },
+      {
+       "label": "2026 (partial)",
+       "v": 2,
+       "say": "at least 2 (partial count)",
+       "hl": true
+      }
+     ],
+     "note": "Sources: Squamish Chief (2019, 2023, 2024), The Fur-Bearers (2025), Squamish Chief and CBC News (2026 known cases, our count). Counts for 2020, 2021 and 2022 were not found, so those years are missing. The full 2026 count was not found; the 2026 bar is a partial count. Not comparable to full years."
+    },
+    "region": {
+     "title": "Bears killed in 2024: Squamish vs whole Sea to Sky",
+     "rows": [
+      {
+       "label": "Squamish",
+       "v": 2,
+       "say": "2 bears",
+       "hl": true
+      },
+      {
+       "label": "Sea to Sky area",
+       "v": 11,
+       "say": "11 bears"
+      }
+     ],
+     "note": "Source: Squamish Chief, 2025."
+    }
+   },
+   "take": "Lock up garbage, pick your tree fruit and keep dogs leashed near the estuary and riverbeds, since bears can be active until December.",
+   "body": "[[glance]]\n**Quick steps for your home:** lock garbage and pick tree fruit. Bins that are not bear resistant are [not allowed anywhere in the District](https://squamish.ca/business-permits-and-services/filming-and-events/filming-in-squamish/sustainable-filming-practices/), the District says. Bears can be active until December, and some don't hibernate if they find human food, [the District says](https://squamish.ca/home-and-property/bylaws-and-guidelines/wildlife/bears/). Keep dogs leashed in the estuary and riverbeds, where bears feed. Avoid the backcountry in late fall, when bears are focused on eating to build fat for hibernation and startle easily. Report wildlife attractant problems to the District's Bylaw Office at 604-815-5067. If a bear puts public safety at risk, call RAPP, the province's line for reporting wildlife conflicts, at 1-877-952-7277.\n\n## Why the group started\nBear activity has gone up in the Sea to Sky over the past year, [The Squamish Chief reports](https://www.squamishchief.com/local-news/new-organization-aims-to-reduce-human-bear-conflicts-in-squamish-13125551), because a poor berry crop pushed bears into town for food. Conservation officers confirmed the poor crop [on October 13](https://www.squamishchief.com/local-news/conservation-officers-warn-of-increased-bear-activity-in-squamish-12888672), and the province [blamed drought](https://www.squamishchief.com/local-news/more-than-50-suspected-cases-of-orphaned-bear-cubs-in-the-south-coast-this-year-squamishs-mla-says-13099309).\n\nCo-founder Erika Sohni moved to Squamish from Vernon in June. \"Every day I was picking up garbage from the bears getting into the dumpsters,\" she said. She started a cleanup group, the Sea2Sky Community Stewardship Network, and asked businesses to lock dumpsters. An online post connected her with Grace MacLeod, Kathleen Desmond-Gourlay and Jane Clark, and the four founded the alliance.\n\nMacLeod, in the Sea to Sky for over 50 years, says many newcomers have never lived with bears. \"They don't know how to haze.\" Hazing means scaring a bear away with things like noisemakers or rubber bullets, Parks Canada says. MacLeod warns that scaring a bear after it has found food can make it guard the food.\n\n\"There's so much fear-based education and that's wrong because they're very gentle, timid animals,\" Sohni said.\n\n## A hard year for bears\n- May: a female bear swiped a runner near Spit Road, and officers began enforcing leash rules ([Squamish Chief](https://www.squamishchief.com/local-news/black-bear-charges-runner-near-squamish-estuary-conservation-officers-urge-public-to-stay-out-12332660)).\n- August: bluff charges on the Ray Peters trails, including a grizzly with three cubs ([Squamish Chief](https://www.squamishchief.com/local-news/give-them-their-space-squamish-cyclist-has-close-call-with-grizzly-bear-three-cubs-12700863)).\n- September 17: a male black bear walked into Stong's Market downtown and was killed ([CBC News](https://www.cbc.ca/news/canada/british-columbia/zombie-scaring-bears-from-squamish-garbage-bin-9.7358769)).\n- October 29: officers killed a bear near Bailey Street with a history of getting into garbage. They said bears that learn to link people with food are not candidates for relocation ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-bear-with-extensive-conflict-history-destroyed-12958680)).\n- The North Shore had 6 bears killed by October 1 ([Squamish Chief](https://www.squamishchief.com/animal-stories/6-bears-killed-by-conservation-officers-or-police-on-north-shore-this-season-12847918)).\n- Squamish's MLA says there were more than 50 suspected orphaned cubs on the South Coast this year ([Squamish Chief](https://www.squamishchief.com/local-news/more-than-50-suspected-cases-of-orphaned-bear-cubs-in-the-south-coast-this-year-squamishs-mla-says-13099309)).\n\nAttractants are things that draw bears, like garbage and tree fruit. By late September the District had written 90 attractant tickets ([CBC News](https://www.cbc.ca/news/canada/british-columbia/zombie-scaring-bears-from-squamish-garbage-bin-9.7358769)). An [updated District bylaw](https://squamish.ca/government-and-administration/district-information/news/district-of-squamish-wildlife-attractant-bylaw-update-aims-to-eliminate-wildlife-attractants-through-stricter-guidelines-and-simplified-language/) counts fallen fruit and nuts no matter how long they have been on the ground, plus home food deliveries and backyard animals, and damaged garbage totes must be repaired or replaced. The date of that update is not confirmed.\n\nSquamish had 11 bears killed in 2023 and ranked eighth deadliest in B.C. for bears that year. In 2019, 15 were killed ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-named-one-of-the-top-10-deadliest-communities-for-black-bears-in-bc-9230147)). In 2025, one of the two Squamish bears was killed over conflict and one was put down for welfare reasons ([The Fur-Bearers](https://thefurbearers.com/bc-black-bears/)). We could not find the full 2026 count.\n\n[[bars killed]]\nIn 2024, Squamish had 2 of the 11 bears killed in the Sea to Sky. Across B.C., 303 bears were killed that year, down from 603 in 2023. That was the lowest since conservation officers began sharing the numbers in 2011 ([Squamish Chief](https://www.squamishchief.com/local-news/black-bear-killings-in-sea-to-sky-corridor-drop-to-historic-low-10129820)).\n\n[[bars region]]\n## What the group plans\nThe group says it will launch in January, when mother bears give birth, and grow its work through the year. \"We want to do this through the lens of the bear to get people to understand where the bears are,\" Sohni said. Plans include:\n- Door-to-door visits in hotspots\n- Booths at local events\n- Fruit picking projects\n- A \"Bear Care\" program for businesses with good waste handling\n- A conflict database shared with bylaw and conservation officers\n\nIt wants to work with the District, Sḵwx̱wú7mesh Úxwumixw (Squamish Nation) and wildlife groups. Sohni and MacLeod say they aim to be a neutral group that works with the public, businesses and governments. The Chief asked the District about its recent bear deterrent work but heard nothing back before deadline. The Conservation Officer Service has been in touch with the group and said \"everyone has a role to play to keep wildlife wild.\" Officers decide whether a bear is killed, and District bylaw handles tickets ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-bear-with-extensive-conflict-history-destroyed-12958680)). \"There's one goal, and that is to prevent any bear deaths,\" Sohni said.\n\nTo get involved, visit squamishbears.ca.\n\n## Bear Smart\nSquamish became B.C.'s [second Bear Smart Community, after Kamloops](https://archive.news.gov.bc.ca/releases/news_releases_2009-2013/2010ENV0061-001143.htm), on Sept. 25, 2010. There are [12 such communities](https://www2.gov.bc.ca/gov/content/environment/plants-animals-ecosystems/wildlife/human-wildlife-conflict/staying-safe-around-wildlife/bears/bear-smart), and no new applications are taken now. Records obtained by The Fur-Bearers [suggest](https://thefurbearers.com/blog/status-of-bear-smart-surprises-bc/) the program is understaffed and has not been clear about its status.\n\nYou can follow related local news on our [climate and environment page](/issues/climate-and-environment/), and see who sits on council in our [guide to council](/how-council-works/).",
+   "visual": {
+    "type": "big",
+    "big": "90",
+    "small": "Squamish tickets for garbage, fruit left out, by late September"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/new-organization-aims-to-reduce-human-bear-conflicts-in-squamish-13125551"
+   ],
+   "review_scores": [
+    6.8,
+    7,
+    6.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "A poor berry crop pushed more bears into Squamish this year, and at least two were killed in or near downtown since mid-September, including one that walked into Stong's Market.\n\nFour residents have now started the Squamish Bear Alliance. Co-founder Erika Sohni says there is one goal: \"to prevent any bear deaths.\" Their ask: lock garbage, pick your fruit, leash dogs near the estuary. They launch in January: squamishbears.ca.",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "What would do the most to cut bear trouble in Squamish?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Tougher enforcement of garbage rules",
+      "means": "Bylaw would focus more on the existing locking rules for bins and dumpsters."
+     },
+     {
+      "key": "b",
+      "label": "More education for residents",
+      "means": "Groups would focus on teaching people how to live with bears."
+     },
+     {
+      "key": "c",
+      "label": "Picking fruit trees across town",
+      "means": "Volunteers would remove fruit before bears find it."
+     },
+     {
+      "key": "d",
+      "label": "More checks on dogs off leash",
+      "means": "Existing leash rules near the estuary and riverbeds would be enforced more."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-bear-alliance-new-group.jpg",
+    "alt": "Howe Sound's turquoise water framed by trees, with forested mountains and a docked ship in the distance at Squamish",
+    "caption": "Howe Sound and the Squamish waterfront under cloudy skies.",
+    "credit": "dvs from Vermont, USA, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ship_at_dock_on_Howe_Sound_in_Squamish_(48772521681).jpg"
+   },
+   "og": "squamish-bear-alliance-new-group.png"
+  },
+  {
    "slug": "sea-to-sky-regional-bus-new-government",
    "s": "move",
    "tier": "card",
