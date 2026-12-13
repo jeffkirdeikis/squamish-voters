@@ -66,6 +66,173 @@
  ],
  "stories": [
   {
+   "slug": "squamish-bird-friendly-town-certification",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-13",
+   "head": "Squamish is now a Bird Friendly Town. What volunteers did to earn it",
+   "dek": "Squamish is now one of 43 places in Canada certified by Nature Canada as safe for birds, at a high level that is below the program's highest level. Volunteers with Nature Squamish have worked toward it since 2022 and sent their application in September 2026. The result was announced on November 25.",
+   "gist": [
+    "Nature Canada, a national nature group, has certified Squamish as a Bird Friendly Town at its high level, which is below its highest level.",
+    "Squamish is one of 43 certified places in Canada and sits on a major bird migration route, with more than 240 species in the corridor.",
+    "Local volunteers earned it by fixing risky glass, counting birds, running a yearly bird festival and working with groups including the District.",
+    "There are no new rules, but residents can help at home and join volunteer bird counts, and the town must reapply after three years."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Level",
+     "v": "High, below the highest level"
+    },
+    {
+     "level": "mid",
+     "k": "Places certified",
+     "v": "43 in Canada, at any level"
+    },
+    {
+     "level": "mid",
+     "k": "Window deaths",
+     "v": "16 to 42 million birds a year in Canada"
+    },
+    {
+     "level": "mid",
+     "k": "Announced",
+     "v": "November 25, 2026"
+    },
+    {
+     "level": "mid",
+     "k": "Renewal",
+     "v": "About late 2029 (our estimate)"
+    }
+   ],
+   "bars": {
+    "ladder": {
+     "title": "Bird Friendly levels named in Nature Canada documents, lowest to highest",
+     "rows": [
+      {
+       "label": "Vancouver (2024 renewal)",
+       "v": 1,
+       "say": "Entry"
+      },
+      {
+       "label": "Caledon, Ont.",
+       "v": 1,
+       "say": "Entry"
+      },
+      {
+       "label": "Ottawa",
+       "v": 2,
+       "say": "Intermediate"
+      },
+      {
+       "label": "Squamish",
+       "v": 3,
+       "say": "High",
+       "hl": true
+      },
+      {
+       "label": "Devon, Alta.",
+       "v": 3,
+       "say": "High"
+      },
+      {
+       "label": "Mont-Saint-Hilaire",
+       "v": 4,
+       "say": "Highest"
+      }
+     ],
+     "note": "Nature Canada releases, May 2026 and Nov. 2026, and Vancouver's 2024 renewal document; bar heights show order of levels only, our arithmetic"
+    },
+    "windows": {
+     "title": "Where window strikes kill birds in Canada, per cent of deaths",
+     "rows": [
+      {
+       "label": "Private homes",
+       "v": 90,
+       "say": "About 90%",
+       "hl": true
+      },
+      {
+       "label": "All other buildings",
+       "v": 10,
+       "say": "About 10%"
+      }
+     ],
+     "note": "The Squamish Chief; other buildings share is our arithmetic"
+    }
+   },
+   "take": "There are no new rules, but residents can help by making home windows visible to birds and by joining Nature Squamish bird counts, eagle counts or the yearly Bird Festival.",
+   "body": "[[glance]]\n\nNature Canada has certified Squamish as a Bird Friendly Town at its high level, announced November 25, 2026, after an application from local volunteer group Nature Squamish. It matters at home: about 90 per cent of window strike deaths in Canada happen at private homes, and while the certification brings no new rules, residents can help with their windows, their cats and as volunteers.\n\n## What it took\n\nIt started with glass. The group, then called the Squamish Environment Society, [launched Bird Friendly Squamish in June 2022](https://www.squamishenvironment.ca/working-towards-a-safer-squamish-for-birds/) and began tracking where birds hit windows. Glass railings along the Mamquam Blind Channel were fitted with decals birds can see. In 2022 the society also got a [$3,000 District of Squamish Community Enhancement Grant](https://www.squamishenvironment.ca/2022-dos-community-enhancement-grant-3000/) to start work toward the designation.\n\nNature Squamish formed the Bird Friendly Team in Squamish with groups including:\n\n- Sea to Sky Invasive Species Council\n- Howe Sound Biosphere Region Initiative Society\n- Youth Climate Corps BC\n- District of Squamish\n\nThe team worked with residential building owners, schools and kids' camps to cut window strikes, ran a yearly Bird Festival and gathered data on what the District does for birds. It also pushed for tree canopy goals and bird friendly design standards. We found no District document showing these have been adopted.\n\n\"Squamish is a town with nature at its core,\" team coordinator Claudia Cridge said in a press release. \"Achieving the Bird-Friendly Town certification demonstrates the strong and wide-ranging work already taking place across our community to protect biodiversity and support a resilient and community-inclusive environment for the future.\"\n\nThe District celebrated with an announcement late last week, [The Squamish Chief reports](https://www.squamishchief.com/local-news/local-efforts-lead-to-squamish-receiving-high-level-bird-friendly-status-13125749). [Mayor Sean Easton](/council/sean-easton/) called it \"a welcome designation that will help to protect our local bird population.\"\n\n## Timeline\n\n- June 2022: Bird Friendly Squamish launches\n- 2022: $3,000 District grant\n- 2025: the group becomes Nature Squamish, [about its fourth name change](https://www.coastreporter.net/local-latest/the-squamish-skwxxwu7mesh-bird-festival-is-on-this-may-10565124)\n- September 2026: 57 page application sent\n- November 25, 2026: certification announced\n- About late 2029: renewal, by our estimate, since [certification lasts three years](https://naturecanada.ca/defend-nature/how-you-help-us-take-action/bfc/resources/application-for-bird-friendly-city-certification/)\n\n## How the levels work\n\nA town is scored in three areas: reducing threats; protecting and restoring habitat and climate resilience; and outreach and education. The [lowest of the three scores sets the level](https://naturecanada.ca/defend-nature/how-you-help-us-take-action/bfc/resources/application-for-bird-friendly-city-certification/). A town that shows no progress at renewal can be turned down or moved down. Squamish and Saskatoon [joined 41 places already certified](https://naturecanada.ca/news/press-releases/canadian-municipalities-reach-new-heights-under-nature-canadas-bird-friendly-city-program/). In the same release, Devon, Alta., says it was the first Bird Friendly Town to reach High Level, on renewal this fall.\n\n[[bars ladder]]\n## Why birds here matter\n\nThe corridor has more than 240 bird species, according to Tourism Squamish, and one of North America's largest gatherings of eagles. It sits on the Pacific Flyway, a migration route that brings birds such as belted kingfishers and trumpeter swans through twice a year.\n\n- Nature Canada: North American birds down more than 25 per cent in 50 years, nearly 3 billion birds\n- The Chief: windows kill an estimated 16 to 42 million birds a year in Canada, about 90 per cent at private homes\n- Outdoor cats are the second leading cause of bird deaths\n\n[[bars windows]]\n## What you can do\n\n- Windows: decals like those on the Mamquam railings make glass visible. The team has worked with building owners; reach it through [Nature Squamish](https://www.squamishenvironment.ca/working-towards-a-safer-squamish-for-birds/).\n- Cats: we found no Squamish bylaw stopping cats from roaming; [Bylaw 2124](https://squamish.civicweb.net/document/103402/) limits homes to four cats. Keeping a cat indoors is a choice.\n- Volunteer: Nature Squamish [runs monthly bird counts, eagle counts and nest box cameras](https://www.squamishreporter.com/2026/04/29/meet-the-volunteers-helping-nature-squamish-thrive/).\n- Festival: the [Bird Festival](https://www.squamishenvironment.ca/the-squamish-s%E1%B8%B5wx%CC%B1wu7mesh-bird-festival-is-coming-to-town/) runs on World Migratory Bird Day. The [2025 festival](https://www.coastreporter.net/local-latest/the-squamish-skwxxwu7mesh-bird-festival-is-on-this-may-10565124) was May 10 at Junction Park and O'Siyam Pavilion.\n\n## What we don't know yet\n\n- Under the main standard, high level needs a bylaw that stops cats from roaming. Places of 15,000 to 30,000 people can [choose a separate small municipality standard](https://naturecanada.ca/defend-nature/how-you-help-us-take-action/bfc/resources/application-for-bird-friendly-city-certification/); which one Squamish used is not confirmed.\n- Whether council passed a resolution of support.\n- Squamish's scores in each area, since the application is not public.\n\nMore on our [climate and environment page](/issues/climate-and-environment/).",
+   "visual": {
+    "type": "big",
+    "big": "90%",
+    "small": "Window strike deaths at private homes"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/local-efforts-lead-to-squamish-receiving-high-level-bird-friendly-status-13125749"
+   ],
+   "review_scores": [
+    6.5,
+    7,
+    6.8,
+    7
+   ],
+   "researched": true,
+   "social": "Ever heard a thud on your window and found a bird on the deck? About 90 per cent of birds killed by glass in Canada die at private homes.\n\nSquamish is now one of 43 places certified by Nature Canada, a national nature group, and it got the high level, below the program's highest level. Vancouver renewed at entry level in 2024. Tap to see what local volunteers did to earn it and how to make your own windows safer for birds.",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "Should Squamish require bird friendly glass on new buildings?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, on all new buildings",
+      "means": "Every new home and building would need glass that birds can see."
+     },
+     {
+      "key": "b",
+      "label": "Only on large buildings",
+      "means": "Rules would cover bigger projects while houses stay voluntary."
+     },
+     {
+      "key": "c",
+      "label": "Keep it voluntary",
+      "means": "Owners would choose for themselves, with education from volunteers."
+     },
+     {
+      "key": "d",
+      "label": "No rules needed",
+      "means": "Building design would stay as it is now."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-bird-friendly-town-certification.jpg",
+    "alt": "Aerial view of downtown Squamish surrounded by forest, with the river in the foreground, seen through pine branches",
+    "caption": "Downtown Squamish, seen from the Stawamus Chief.",
+    "credit": "trougnouf (Benoit Brummer), CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:View_of_Squamish_from_the_Chief_Hike_in_Stawamus_Chief_Provincial_Park,_BC_(DSCF7786).jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-bird-friendly-town-certification-2.jpg",
+     "alt": "Several bald eagles and a gull on a rocky riverbank beside the water",
+     "caption": "Bald eagles and a gull on a rocky riverbank.",
+     "credit": "Analise Zocher, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Bald_eagles_eating_salmon_(39714815601).jpg"
+    },
+    {
+     "file": "/news/photos/squamish-bird-friendly-town-certification-3.jpg",
+     "alt": "A white trumpeter swan swimming on dark water",
+     "caption": "A trumpeter swan on the water.",
+     "credit": "Woodigo, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Tumpeter1byWoodigo.JPG"
+    }
+   ],
+   "og": "squamish-bird-friendly-town-certification.png"
+  },
+  {
    "slug": "squamish-bear-alliance-new-group",
    "s": "community",
    "tier": "card",
