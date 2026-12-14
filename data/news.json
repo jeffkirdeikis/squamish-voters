@@ -66,6 +66,217 @@
  ],
  "stories": [
   {
+   "slug": "sea-to-sky-school-trustee-pay-2027",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-14",
+   "head": "Sea to Sky trustees raise own pay to $20,628 a year; chair gets $25,913",
+   "dek": "Sea to Sky school trustees approved their own 2027 pay on December 9, matching the average of three south coast boards, their own included, plus a cost of living increase. The vice chair's extra pay rises fastest, up 10.6%, while base pay rises 4.9% to $20,628 a year from January 1.",
+   "gist": [
+    "Sea to Sky school trustees voted to raise their own pay, starting January 1, 2027.",
+    "Each of the seven trustees gets $20,628 a year, up $968, and the vice chair's extra pay rises $248, or 10.6%.",
+    "The chair, Squamish's April Lowe, gets $25,913 in total, and the cost of living rate used was not in the reporting or documents we could find.",
+    "The district's budget survey is open until January 7, 2027, if you want a say on school spending."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Trustee base pay",
+     "v": "$20,628 from Jan 1, up from $19,660"
+    },
+    {
+     "level": "mid",
+     "k": "Chair total",
+     "v": "$25,913, up from $24,687"
+    },
+    {
+     "level": "mid",
+     "k": "Vice chair total",
+     "v": "$23,208, up from $21,992"
+    },
+    {
+     "level": "mid",
+     "k": "Total cost",
+     "v": "About $152,261 in 2027 (our arithmetic)"
+    },
+    {
+     "level": "mid",
+     "k": "Budget survey",
+     "v": "Open until January 7, 2027"
+    }
+   ],
+   "bars": {
+    "extra": {
+     "title": "Extra yearly pay for chair and vice chair roles (dollars)",
+     "rows": [
+      {
+       "label": "Chair 2026",
+       "v": 5027,
+       "say": "$5,027"
+      },
+      {
+       "label": "Chair 2027",
+       "v": 5285,
+       "say": "$5,285",
+       "hl": true
+      },
+      {
+       "label": "Average chair 2027",
+       "v": 3824,
+       "say": "$3,824"
+      },
+      {
+       "label": "Vice chair 2026",
+       "v": 2332,
+       "say": "$2,332"
+      },
+      {
+       "label": "Vice chair 2027",
+       "v": 2580,
+       "say": "$2,580",
+       "hl": true
+      }
+     ],
+     "note": "Role amounts: The Squamish Chief. Average chair extra: documents provided by Danielle Haverstock, as reported by the Chief."
+    },
+    "raise": {
+     "title": "Size of the 2027 raise, by type of pay (percent)",
+     "rows": [
+      {
+       "label": "Base pay",
+       "v": 4.9,
+       "say": "4.9%"
+      },
+      {
+       "label": "Chair extra",
+       "v": 5.1,
+       "say": "5.1%"
+      },
+      {
+       "label": "Vice chair extra",
+       "v": 10.6,
+       "say": "10.6%",
+       "hl": true
+      }
+     ],
+     "note": "Our arithmetic from figures reported by The Squamish Chief"
+    },
+    "chair": {
+     "title": "Total yearly pay for a school board chair (dollars)",
+     "rows": [
+      {
+       "label": "Sea to Sky 2026",
+       "v": 24687,
+       "say": "$24,687"
+      },
+      {
+       "label": "Sea to Sky 2027",
+       "v": 25913,
+       "say": "$25,913",
+       "hl": true
+      },
+      {
+       "label": "Kootenay Lake (year not stated)",
+       "v": 25079,
+       "say": "$25,079"
+      },
+      {
+       "label": "BCSTA survey figure 2026",
+       "v": 27923,
+       "say": "$27,923"
+      },
+      {
+       "label": "Vancouver 2026",
+       "v": 54100,
+       "say": "$54,100"
+      }
+     ],
+     "note": "Sources: The Squamish Chief; Sea to Sky School District election page; Kootenay Lake School District (year not stated); Vancouver School Board; figure cited from the 2026 BC School Trustees Association survey by Saanich School District, not stated whether it is an average. Sea to Sky 2027 total is our arithmetic."
+    },
+    "history": {
+     "title": "Yearly base pay for a Sea to Sky school trustee (dollars)",
+     "rows": [
+      {
+       "label": "About 2018, low end",
+       "v": 11457,
+       "say": "$11,457"
+      },
+      {
+       "label": "About 2018, high end",
+       "v": 13900,
+       "say": "$13,900"
+      },
+      {
+       "label": "2026",
+       "v": 19660,
+       "say": "$19,660"
+      },
+      {
+       "label": "2027",
+       "v": 20628,
+       "say": "$20,628",
+       "hl": true
+      }
+     ],
+     "note": "Sources: The Squamish Chief (2026 and 2027); older Squamish Chief story, about 2018, date not confirmed, which gave a range"
+    }
+   },
+   "take": "The vice chair's extra pay rises 10.6%, about twice the 4.9% base raise, and the board sets its own pay with no outside approval step we could find; residents can weigh in on school spending through the district budget survey until January 7, 2027.",
+   "body": "[[glance]]\n\n## What trustees will earn\n\nThe Sea to Sky board of education has approved its own pay for 2027, starting January 1, The Squamish Chief [reported](https://www.squamishchief.com/local-news/heres-how-much-sea-to-sky-trustees-will-make-in-2027-13129387). Trustees are the elected members of the board that runs the Sea to Sky School District, and they serve four years, 2026 to 2030 ([district election page](https://www.sd48seatosky.org/apps/pages/trusteeelections2026)). If you want a say on school spending, the district's 2027/2028 budget survey is open until January 7, 2027 on the [district website](https://www.sd48seatosky.org/).\n\nThe totals, dollar increases and percentages below are our arithmetic from the approved figures.\n\n- Base pay for each of the seven trustees: $20,628 a year, up $968 (4.9%) from $19,660.\n- Chair: $5,285 extra, up $258 (5.1%) from $5,027. With base pay, that is $25,913, up from $24,687 in 2026. Squamish's April Lowe is the chair.\n- Vice chair: $2,580 extra, up $248 (10.6%) from $2,332, about twice the rate of base pay. The total is $23,208, up from $21,992. Cynthia Higgins of Whistler is vice chair.\n\nLowe and Higgins were [chosen to continue](https://www.squamishchief.com/local-news/sd48-trustees-call-for-stricter-air-emission-regulations-for-woodfibre-lng-13045150) in their roles in November.\n\n[[bars extra]]\n[[bars raise]]\n## Cost and history\n\nThe Chief reports base pay for all seven trustees costs the district $144,398 in 2027. Seven times $20,628 gives $144,396. Two committee motions had inaccurate figures, which were corrected before the board ratified them. We could not see the official minutes. Using $144,396 plus the chair and vice chair extras, total trustee pay comes to about $152,261.\n\nIn 2024/25, trustee pay totalled $122,082, plus $31,375 in expenses, so expenses were about a quarter of pay, according to the district's [yearly financial report](https://www2.gov.bc.ca/assets/gov/education/administration/resource-management/school-district-financial-reporting/financial-information/sd48-sofi-2025.pdf). Those are amounts paid out, while the 2027 numbers are approved rates.\n\nAn [older Chief story](https://www.squamishchief.com/local-news/school-briefs-3348323), from about 2018 (date not confirmed), put trustee pay between $11,457 and $13,900 a year. The 2027 base pay is at least 48% higher than the top of that range (our arithmetic).\n\n[[bars history]]\n## How it compares\n\nDocuments provided by Danielle Haverstock put the average extra pay for a chair across all districts at $3,824 for 2027. Sea to Sky's chair extra is $1,461 above that. We don't know which districts or year make up that average.\n\n- Kootenay Lake (year not stated): trustee $21,728, vice chair $22,213, chair $25,079 ([Kootenay Lake School District](https://sd8.bc.ca/elections)).\n- Figure cited from the 2026 BC School Trustees Association (BCSTA) survey: chair $27,923, vice chair $25,730 ([Saanich report](https://saanichschools.ca/sites/default/files/Create%20Meetings-Files-2026-06/FFT%20Report%2017June2026.pdf)). The report does not say whether these are averages.\n- Vancouver: trustee $41,600, vice chair $47,800, chair $54,100 ([Vancouver School Board](https://www.vsb.bc.ca/2026-trustee-election)).\n\n[[bars chair]]\nTrustee Celeste Bickford, who represents Area D of the Squamish-Lillooet Regional District, spoke for the chair's raise. \"When you look at the remuneration for our chair versus some other school districts, ours is a little bit higher but the total remuneration for all trustees for our school districts, versus Metro, for example, is quite a lot less,\" she said. She said the role matters \"in maintaining harmony, order, peace.\" The board backed the chair increase unanimously.\n\nHow her points line up with the numbers: the chair's extra pay is $1,461 above the cross district average. The chair's total of $25,913 is lower than the $27,923 BCSTA survey figure. By Metro she referred to the Metro Vancouver area; there, Vancouver trustees earn $41,600, about twice Sea to Sky's base pay.\n\n## How the numbers were set\n\nHaverstock, the district's secretary-treasurer, presented the plan at a committee meeting on December 9. She said the board usually matches the average pay of three south coast boards: Sunshine Coast, Sea to Sky and qathet (once called Powell River). Sea to Sky is itself one of the three boards in that average. This year it did the same, then added an increase tied to the consumer price index, a measure of the cost of living. The board ratified it at its regular meeting that evening.\n\nThe board sets its own pay, and we found no outside approval step. The rules are in district Policy 210. Not in the reporting or documents we could find: the cost of living rate used, the actual pay on the Sunshine Coast and qathet boards, and whether benefits or expense allowances come on top of base pay.\n\n## How to take part\n\n- Budget survey: open until January 7, 2027 on the [district website](https://www.sd48seatosky.org/).\n- Board meetings: an older [district board page](https://sd48seatosky.org/board/) says regular meetings are monthly during the school year, usually the second Wednesday, at 6 p.m. If that pattern holds, the next would be January 13, 2027. This is our estimate; confirm with the district.\n- Trustee pay and expenses are published every year in the district's [financial report](https://www2.gov.bc.ca/assets/gov/education/administration/resource-management/school-district-financial-reporting/financial-information/sd48-sofi-2025.pdf).",
+   "visual": {
+    "type": "big",
+    "big": "$20,628",
+    "small": "Trustee base pay in 2027"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/heres-how-much-sea-to-sky-trustees-will-make-in-2027-13129387"
+   ],
+   "review_scores": [
+    6.2,
+    7.2,
+    7.7,
+    7.2
+   ],
+   "researched": true,
+   "social": "Your school trustees set their own pay, and it goes up in January.\n\nEach Sea to Sky trustee will earn $20,628 a year, up from $19,660, and the vice chair's extra pay rises 10.6%. The district's budget survey is open until January 7. What each role gets and how it compares with other boards:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How do you feel about Sea to Sky school trustees' 2027 pay?",
+    "options": [
+     {
+      "key": "a",
+      "label": "About right for the work",
+      "means": "The new pay levels would stay as approved."
+     },
+     {
+      "key": "b",
+      "label": "Too high, should be lower",
+      "means": "Trustees would be paid less than the approved amounts."
+     },
+     {
+      "key": "c",
+      "label": "Too low for the workload",
+      "means": "Trustees would be paid more than the approved amounts."
+     },
+     {
+      "key": "d",
+      "label": "Fine, but chair extra too high",
+      "means": "Base pay would stay, with less extra pay for the chair."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/sea-to-sky-school-trustee-pay-2027.jpg",
+    "alt": "Aerial view of Squamish with mountains behind",
+    "caption": "Squamish from above.",
+    "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+   },
+   "og": "sea-to-sky-school-trustee-pay-2027.png"
+  },
+  {
    "slug": "squamish-bird-friendly-town-certification",
    "s": "community",
    "tier": "card",
