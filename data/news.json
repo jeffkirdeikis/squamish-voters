@@ -66,6 +66,109 @@
  ],
  "stories": [
   {
+   "slug": "cheekeye-water-system-upgrade-timeline",
+   "s": "recon",
+   "tier": "card",
+   "date": "2026-12-15",
+   "head": "Squamish Nation's Cheekeye water upgrade set to start 2028, finish 2029",
+   "dek": "Crews are expected to start on the Squamish Nation's Ch’iyakmesh (Cheekeye) water system upgrade in April or May 2028, with a target finish in summer 2029. Detailed design is underway, and Indigenous Services Canada's design review and budget approval is targeted for July to September 2027. The Nation says it will warn residents before any water or road disruptions.",
+   "gist": [
+    "The Squamish Nation is upgrading the old water system in its Ch’iyakmesh (Cheekeye) community in the Squamish Valley.",
+    "The system dates from 1980, and the new one aims to give safe, reliable, high quality water and more water for fighting fires.",
+    "Design work runs to mid 2027, then Indigenous Services Canada reviews the budget and Nation Council approves the plan before it goes out for bids.",
+    "Crews are expected on site in April or May 2028, and the Nation says it will warn residents about any water or road disruptions."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "System built",
+     "v": "1980"
+    },
+    {
+     "level": "mid",
+     "k": "Federal budget review",
+     "v": "Target July to Sept 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Crews on site",
+     "v": "Estimated April/May 2028"
+    },
+    {
+     "level": "mid",
+     "k": "Target finish",
+     "v": "Summer 2029"
+    },
+    {
+     "level": "mid",
+     "k": "Design start to finish",
+     "v": "About 2.5 to 3 years (our arithmetic)"
+    }
+   ],
+   "bars": {
+    "timeline": {
+     "title": "Water upgrade milestones, months after detailed design began in November 2026",
+     "rows": [
+      {
+       "label": "Detailed design done",
+       "v": 8,
+       "say": "About 7 to 8"
+      },
+      {
+       "label": "Federal review done",
+       "v": 10,
+       "say": "About 10"
+      },
+      {
+       "label": "Tender issued",
+       "v": 12,
+       "say": "About 12"
+      },
+      {
+       "label": "Crews on site",
+       "v": 18,
+       "say": "About 17 to 18"
+      },
+      {
+       "label": "Construction finished",
+       "v": 32,
+       "say": "About 31 to 33",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Nation target dates, Dec 15, 2026. Months are our arithmetic, using the later end of each target window, and are approximate. Some phases overlap."
+    }
+   },
+   "take": "Ch’iyakmesh residents can send questions about the water upgrade to project manager Peyman Taher at Peyman_Taher@squamish.net or (604) 904-7474.",
+   "body": "[[glance]]\n\n## What is happening\n\nThe Squamish Nation's Planning and Capital Projects team (Ta na wa Shéway I7x̱w ta Úxwumixw) is upgrading the water system in the Ch’iyakmesh (Cheekeye) community in the Squamish Valley. Work on site is not expected to start until April or May 2028.\n\nThe current system was built in 1980. The Nation calls the upgrade a long term investment to make sure the community has safe, reliable and high quality water. It will also mean more water is available for fire protection.\n\nThe Nation says it will alert Ch’iyakmesh residents about any service disruptions or road and access impacts.\n\n## Updated target dates\n\nThe Nation has set these target dates:\n\n- Detailed design: November 2026 to June or July 2027\n- Design review and budget approval with Indigenous Services Canada: July to September 2027\n- Nation Council approval of the construction plan and going to tender (asking contractors for bids): September or October 2027\n- Construction tender issued: November 2027\n- Nation Council approval of the construction contract: December 2027 or January 2028\n- Construction mobilization (crews set up on site): estimated April or May 2028\n- Construction finished: summer 2029\n\nOnce crews are on site, construction itself is expected to take roughly 13 to 16 months, by our arithmetic. From the start of detailed design to the finish is about 2.5 to 3 years.\n\n[[bars timeline]]\n## Progress so far\n\n- A design contract was awarded to McElhanney this year.\n- McElhanney started the early (schematic) design in the summer.\n- That design was reviewed and approved by the end of October.\n- Detailed design is now underway and will carry into the new year.\n\n## How to ask questions\n\nQuestions or concerns can go to Peyman Taher, Project Manager with Capital Projects and Infrastructure:\n\n- Email: Peyman_Taher@squamish.net\n- Phone: (604) 904-7474\n\nRead the Nation's full update at [squamish.net](https://www.squamish.net/update-on-cheekeye-community-water-system-upgrades/). More local news by area is on our [neighbourhoods page](/neighbourhoods/).",
+   "visual": {
+    "type": "big",
+    "big": "Summer 2029",
+    "small": "Target construction finish"
+   },
+   "src": [
+    "Sḵwx̱wú7mesh Úxwumixw (Squamish Nation)",
+    "https://www.squamish.net/update-on-cheekeye-community-water-system-upgrades/"
+   ],
+   "review_scores": [
+    6.5,
+    6.5,
+    7.2,
+    7
+   ],
+   "social": "Crews are expected in spring 2028 to start replacing the 1980 water system in the Squamish Nation’s Ch’iyakmesh (Cheekeye) community.\n\nThe upgrade aims to bring safe, reliable, high quality water and more water for fighting fires, with a target finish of summer 2029. The Nation says it will warn residents before any water or road disruptions. Full timeline and who to call:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/cheekeye-water-system-upgrade-timeline.jpg",
+    "alt": "The Stawamus Chief seen from the Chief Overlook trail",
+    "caption": "The Stawamus Chief (Siyám Smánit), seen from the Chief Overlook trail.",
+    "credit": "Daniel Lu (User:dllu), CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stawamus_Chief_from_Chief_Overlook_Panorama_Trail_Sea_to_Sky_Gondola_Squamish_dllu.jpg"
+   },
+   "og": "cheekeye-water-system-upgrade-timeline.png"
+  },
+  {
    "slug": "sea-to-sky-school-trustee-pay-2027",
    "s": "money",
    "tier": "card",
