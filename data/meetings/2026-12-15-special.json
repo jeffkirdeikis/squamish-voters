@@ -3,19 +3,19 @@
  "date": "2026-12-15",
  "type": "special",
  "civicweb_id": 2127,
- "civicweb_name": "Special Business Meeting - 15 Dec 2026",
+ "civicweb_name": "Special Business Meeting - 15 Dec 2026 AMENDED",
  "time": "09:00",
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
  "agenda_url": "https://squamish.civicweb.net/document/272928/",
  "agenda_pdf": "https://squamish.civicweb.net/document/272928/?printPdf=true",
  "attachments": [],
  "agenda_place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "preview": "This short meeting exists only so council can move into a closed session, out of public view. Council will discuss a staff or appointee matter, legal advice, and confidential talks with other governments and a First Nation.",
+ "preview": "This short meeting exists only so council can move into a closed session (not open to the public). The listed reasons include staffing, a possible or ongoing lawsuit, legal advice, early talks about a municipal service, and confidential talks with the provincial or federal government and with a First Nation.",
  "has_public_hearing": false,
  "closed_only": true,
  "agenda_items": [
   {
-   "plain": "Council will vote to close the meeting to the public so it can privately discuss a person being considered for a District job or appointment, legal advice from its lawyers, and confidential talks with the provincial or federal government and with a First Nation.",
+   "plain": "Council will vote to close the meeting to the public so it can talk privately about staffing, a lawsuit or possible lawsuit, legal advice, early talks about providing a municipal service, and confidential talks with other governments and a First Nation.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -34,6 +34,6 @@
    "issues": []
   }
  ],
- "agenda_hash": "090d6be12b2864bb",
- "agenda_checked": "2026-12-11T04:57:39.423Z"
+ "agenda_hash": "1c0d5a865532fbf7",
+ "agenda_checked": "2026-12-15T05:06:32.082Z"
 }
