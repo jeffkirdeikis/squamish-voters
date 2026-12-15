@@ -66,6 +66,164 @@
  ],
  "stories": [
   {
+   "slug": "woodfibre-lng-oil-sheen-garbage-notices",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-15",
+   "head": "Woodfibre LNG cited for oily sheen beside barge, garbage open to wildlife",
+   "dek": "A provincial inspector saw oily sheens in the water beside a crane barge at the Woodfibre LNG site and garbage left where wildlife could reach it. B.C.'s Environmental Assessment Office issued two notices of non-compliance, its lowest enforcement step, in a final inspection record on December 7, and the company says it has taken steps to fix both problems.",
+   "gist": [
+    "A provincial inspector checked eight rules at the Woodfibre LNG construction site on November 10 and found two not being met.",
+    "The inspector saw oil or fuel sheens on the water beside a crane barge and garbage left where wildlife could get at it.",
+    "These notices are the lowest level of enforcement, and the company has had other findings and several warnings since 2024.",
+    "Provincial officers keep watching the site, and the full inspection report can be read online."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Inspection date",
+     "v": "November 10, 2026"
+    },
+    {
+     "level": "mid",
+     "k": "Rules checked",
+     "v": "8 checked, 2 not met"
+    },
+    {
+     "level": "mid",
+     "k": "Enforcement level",
+     "v": "Lowest of four steps"
+    },
+    {
+     "level": "mid",
+     "k": "Final record",
+     "v": "December 7, 2026"
+    },
+    {
+     "level": "mid",
+     "k": "Company says",
+     "v": "Steps taken to fix both"
+    }
+   ],
+   "bars": {
+    "rules": {
+     "title": "Requirements checked at the November 10, 2026 inspection",
+     "rows": [
+      {
+       "label": "Met",
+       "v": 6,
+       "say": "6 met"
+      },
+      {
+       "label": "Not met",
+       "v": 2,
+       "say": "2 not met",
+       "hl": true
+      }
+     ],
+     "note": "Source: Environmental Assessment Office inspection record, via The Squamish Chief"
+    },
+    "warnings": {
+     "title": "Warnings for minor worker conduct breaches at Woodfibre LNG, 2026, by quarter",
+     "rows": [
+      {
+       "label": "Jan to Mar",
+       "v": 21,
+       "say": "21 warnings"
+      },
+      {
+       "label": "Apr to Jun",
+       "v": 9,
+       "say": "9 warnings"
+      },
+      {
+       "label": "Jul to Sep",
+       "v": 7,
+       "say": "7 warnings",
+       "hl": true
+      }
+     ],
+     "note": "Source: Environmental Assessment Office inspection record, via The Squamish Chief"
+    },
+    "removed": {
+     "title": "People removed from the project for serious conduct breaches, 2026",
+     "rows": [
+      {
+       "label": "Jan to Mar",
+       "v": 20,
+       "say": "20 people"
+      },
+      {
+       "label": "Apr to Jun",
+       "v": 15,
+       "say": "15 people"
+      },
+      {
+       "label": "Jul to Sep",
+       "v": 6,
+       "say": "6 people",
+       "hl": true
+      }
+     ],
+     "note": "Source: Environmental Assessment Office inspection record, via The Squamish Chief"
+    }
+   },
+   "take": "The province has formally flagged oily sheens and loose garbage at the Woodfibre LNG site, officers continue to monitor it, and the full inspection report is linked from The Squamish Chief.",
+   "body": "[[glance]]\n\n## What the inspector found\n\nWoodfibre LNG is a liquefied natural gas (LNG) plant under construction near Squamish. On November 10, B.C.'s Environmental Assessment Office did a site inspection and document review there, The Squamish Chief [reports](https://www.squamishchief.com/local-news/woodfibre-lng-issued-two-notices-of-non-compliance-by-environmental-assessment-office-13135555). More background is on our [Woodfibre LNG issue page](/issues/woodfibre-lng/).\n\nThe inspector checked eight requirements in the company's environmental assessment certificate. That certificate is the provincial approval (E15-02) that B.C. issued in 2015 with [25 legally binding conditions](https://news.gov.bc.ca/releases/2015ENV0065-001772). Two of the eight were not met. On December 7, officers gave the company a final inspection record with two notices of non-compliance.\n\n[[bars rules]]\nThe office's enforcement steps, from lowest to highest, are:\n\n- notice of non-compliance\n- advisory\n- warning\n- referral for further action\n\n## Sheens on the barge and in the water\n\nThe inspector looked at equipment on a floating crane barge, which The Squamish Chief calls the Dynamic Beast Barge. The officer saw:\n\n- several small hydrocarbon sheens (oil or fuel) in the water beside the barge, which can be caused by petroleum spills\n- sheens linked to the crane cable reels\n- pooled hydrocarbons on the deck\n- spill trays full of water with hydrocarbon residue\n\nThe officer was told the sheens in the water were likely from a spill earlier that day, still under investigation. The Squamish Chief's report does not say how big that spill was, what leaked, or what the investigation found. It also does not say whether officers have rechecked the fixes.\n\nNo cleanup or maintenance was under way during the visit. The notice was for breaking the requirement to \"maintain the cleanliness of all machinery and equipment on site and ensure that it is properly maintained to prevent leaks or other failures that may enable deleterious substances to enter the marine environment.\"\n\n## Garbage open to wildlife\n\nA bag of mixed waste with items that attract wildlife sat outside a container built to keep wildlife out. About an hour later it had holes and was leaking, which suggests animals may have got into it. The officer also saw coffee cups and drink cans in buckets and in the backs of pickup trucks and utility vehicles around the site.\n\n## What the company says\n\nIn an email to The Squamish Chief on December 15, spokesperson Sean Beardow said the company \"takes any regulatory non-compliance seriously.\" He said it has directed corrective action, including a full inspection of marine work areas for leak sources and reminding workers of waste rules, and will monitor both issues closely. Provincial officers continue to monitor the site.\n\n## What passed\n\nSix requirements were met:\n\n- moving vessels in shallow water without disturbing the seabed\n- reporting spills to the provincial emergency program\n- collecting and treating stormwater\n- protecting uncured concrete in bad weather\n- erosion and sediment control\n- tracking worker conduct under the Gender and Cultural Safety Plan, which covers behavioural indicators, incident reports and use of reporting mechanisms\n\n## Worker conduct numbers\n\nThe inspector asked for the conduct records on October 29, and the company supplied them on November 5. The site has about 1,300 workers.\n\nWarnings for minor breaches of the worker code of conduct fell each quarter, from 21 to 9 to 7. That is 37 warnings in the first nine months of 2026 (our arithmetic).\n\n[[bars warnings]]\nRemovals for serious breaches also fell, from 20 to 15 to 6, or 41 people in total (our arithmetic). The company says it cannot fire contractor employees, so it removes them from the project and puts them on a Denied Access List. One sexual harassment case in the first quarter was confirmed, and that person was permanently removed. No others were reported in the second or third quarter.\n\n[[bars removed]]\n## Not the first time\n\n- About September 2024: a warning for not setting up a [required community committee](https://www.piquenewsmagazine.com/environment/woodfibre-lng-issued-a-warning-for-non-compliance-by-environmental-regulator-9503599).\n- About October 2024: a warning over [how it published procurement information](https://www.squamishchief.com/local-news/woodfibre-lng-issued-a-warning-over-publication-of-procurement-process-9603676).\n- December 2024: after a warning in October, the office [ordered the company to stop](https://www.squamishreporter.com/2024/12/13/eao-orders-woodfibre-lng-to-stop-unauthorized-use-of-boat-ramps-to-ferry-material/) using boat ramps to bring in material. It was the second marine transport breach that year. Materials are supposed to come by vessel from the Port of Vancouver to limit spill risk.\n- February 2025 inspection: a [warning over hazardous material storage](https://www.timescolonist.com/environment/woodfibre-lng-receives-eao-warning-over-hazardous-material-storage-10491022). Officers also found spill kits missing contents and construction lights shining into sensitive marine areas.\n- July 2025: a warning on [housing workers who are not local residents](https://projects.eao.gov.bc.ca/demi-search/documents/688cf5b1f05bd00022d278ee/download?inline=1).\n- August 2025: a notice of non-compliance for not monitoring young salmon during stream work. It was not in public records until December, [The Narwhal reported](https://thenarwhal.ca/woodfibre-lng-squamish-salmon-infraction/).\n- June 1, 2026: a record found [two other areas](https://www.squamishchief.com/local-news/woodfibre-lng-issued-two-notices-of-non-compliance-after-eao-inspections-12412707) not meeting conditions, one about materials on ramps and gangways.\n\nBreaking a certificate can bring a fine of up to $1 million, and up to $2 million for each later conviction, [the office has said](https://projects.eao.gov.bc.ca/demi-search/documents/688cf5b1f05bd00022d278ee/download?inline=1).\n\n## About the project\n\nThe Squamish Nation [issued its own Environmental Certificate](https://projects.eao.gov.bc.ca/api/document/5966a0e53acbf9001de7ea44/fetch) in October 2015. The plant is set to make 2.1 million tonnes of LNG a year and is expected in service in 2027, [Enbridge says](https://www.enbridge.com/projects-and-infrastructure/projects/woodfibre-lng). On November 13, 2026, Ottawa announced [$200 million to help raise output](https://www.pressreader.com/canada/times-colonist/20261121/281754161382592) to up to 2.6 million tonnes a year. More: [Woodfibre LNG](/issues/woodfibre-lng/) and [climate and environment](/issues/climate-and-environment/).",
+   "visual": {
+    "type": "big",
+    "big": "2 of 8",
+    "small": "Rules not met at inspection"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/woodfibre-lng-issued-two-notices-of-non-compliance-by-environmental-assessment-office-13135555"
+   ],
+   "review_scores": [
+    6.5,
+    7,
+    7,
+    7.2
+   ],
+   "researched": true,
+   "social": "A provincial inspector saw oily sheens in the water beside a crane barge at the Woodfibre LNG site. A garbage bag left outside a bin built to keep wildlife out had holes and was leaking about an hour later.\n\nWoodfibre LNG did not meet 2 of the 8 rules checked in a November 10 provincial inspection and got the province's lowest level of enforcement for each. Inspectors also flagged two problems in June 2026. The company says it has taken steps to fix the two latest problems. What the inspector saw, and the company's past record:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How should the province handle rule breaks at Woodfibre LNG?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Notices are enough for now",
+      "means": "The lowest enforcement step stays the response unless problems repeat."
+     },
+     {
+      "key": "b",
+      "label": "Move faster to warnings or fines",
+      "means": "Repeat or serious problems would draw tougher penalties sooner."
+     },
+     {
+      "key": "c",
+      "label": "Inspect the site more often",
+      "means": "Officers would visit more regularly to catch problems early."
+     },
+     {
+      "key": "d",
+      "label": "Post findings to the public sooner",
+      "means": "Residents would learn about problems closer to when they are found."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/woodfibre-lng-oil-sheen-garbage-notices.jpg",
+    "alt": "Panoramic view of Howe Sound's blue-green water surrounded by forested mountains, seen from a granite slope above Squamish",
+    "caption": "Howe Sound, seen from the Stawamus Chief above Squamish.",
+    "credit": "Thom Quine, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stawamish_chief_squamish.jpg"
+   },
+   "og": "woodfibre-lng-oil-sheen-garbage-notices.png"
+  },
+  {
    "slug": "cheekeye-water-system-upgrade-timeline",
    "s": "recon",
    "tier": "card",
