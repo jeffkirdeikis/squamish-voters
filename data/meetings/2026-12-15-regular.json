@@ -6,7 +6,7 @@
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
  "source": "District of Squamish 2026 meeting schedule",
  "civicweb_id": 2126,
- "civicweb_name": "Regular Council - 15 Dec 2026",
+ "civicweb_name": "Regular Council - 15 Dec 2026 - AMENDED",
  "agenda_url": "https://squamish.civicweb.net/document/272930/",
  "agenda_pdf": "https://squamish.civicweb.net/document/272930/?printPdf=true",
  "attachments": [
@@ -23,7 +23,7 @@
    "name": ""
   },
   {
-   "url": "https://squamish.civicweb.net/FileStorage/9388E1E234954AFD96859B3440D06519-1201%20Special%20Minutes%202026.pdf",
+   "url": "https://squamish.civicweb.net/FileStorage/08E283D0686140EA90FEF797D061E003-1201%20Special%20Minutes%202026.pdf",
    "name": ""
   },
   {
@@ -43,12 +43,33 @@
    "name": ""
   }
  ],
- "preview": "A short meeting where council will vote on 2027 utility rates, a bylaw to close a road near the landfill, and whether to sign a joint statement asking senior governments for flood protection help. Mayor Easton will also give notice of a motion about bringing back full pool hours and swim lessons at Brennan Park.",
+ "preview": "This meeting is mostly about adopting next year's water and other utility rates, a first step on closing a road at the landfill, and whether Squamish should sign a regional statement on flood protection. Mayor Easton is also giving notice of a motion to restore full hours and swim lessons at the Brennan Park pool.",
  "has_public_hearing": false,
  "closed_only": false,
  "agenda_items": [
   {
-   "plain": "Mayor Easton gives notice that he will ask council to have staff report back by January 19, 2027 with a plan to reopen the Squamish pool seven days a week, from 6:00 a.m. to 9:00 p.m., and bring back swim lessons.",
+   "plain": "Council will vote on final approval of the 2027 utility rates, which set what households and businesses pay for District utility services next year.",
+   "ask": "Should the District adopt the 2027 utility rates?",
+   "yes_means": "The new utility rates are approved and take effect for 2027.",
+   "no_means": "The 2027 utility rates are not approved, and council would need to decide on rates another way.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "taxes_spending",
+   "for_you": "Sets the utility charges on your District bills for 2027. The agenda does not list the amounts.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  },
+  {
+   "plain": "Mayor Easton is giving notice of a motion asking staff to report back by January 19, 2027, with a plan to reopen the Squamish Pool seven days a week from 6:00 a.m. to 9:00 p.m. and bring back swim lessons.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -60,7 +81,7 @@
    "factors": [],
    "kind": "discussion",
    "topic": "recreation_facilities",
-   "for_you": "Could lead to longer pool hours and the return of swim lessons at Brennan Park, likely within about 90 days after a staff report.",
+   "for_you": "Could lead to longer pool hours and the return of swim lessons at Brennan Park. Council is not voting on it at this meeting. The agenda says the vote is set for a later meeting.",
    "areas": [
     "all"
    ],
@@ -69,28 +90,9 @@
    ]
   },
   {
-   "plain": "Council is asked to give final approval to the 2027 utility rates, which set what households pay for services like water and sewer next year.",
-   "ask": "Should the District adopt the 2027 utility rates?",
-   "yes_means": "The new utility rates take effect for 2027.",
-   "no_means": "The 2027 utility rates are not adopted and council would need to revisit them.",
-   "depth": "simple",
-   "context": "",
-   "facts": [],
-   "supporters": [],
-   "concerns": [],
-   "factors": [],
-   "kind": "vote",
-   "topic": "taxes_spending",
-   "for_you": "Sets what your household will pay for utilities in 2027.",
-   "areas": [
-    "all"
-   ],
-   "issues": []
-  },
-  {
-   "plain": "Council is asked to sign a joint statement with the Lower Fraser Floodplains Coalition asking the provincial and federal governments for help making Lower Mainland communities more resilient to floods.",
-   "ask": "Should the District sign the Lower Fraser Floodplains Coalition's joint statement asking senior governments for flood resilience support?",
-   "yes_means": "Squamish adds its name to the joint statement calling for provincial and federal support for flood resilience.",
+   "plain": "A lawyer from West Coast Environmental Law will speak for the Lower Fraser Floodplains Coalition, and council will vote on signing a joint statement asking the provincial and federal governments to help communities protect themselves from floods.",
+   "ask": "Should the District sign the Joint Statement for Action on Floodplain Resilience in the Lower Mainland?",
+   "yes_means": "Squamish joins other communities in asking the provincial and federal governments for support to build flood protection.",
    "no_means": "Squamish does not sign the joint statement.",
    "depth": "simple",
    "context": "",
@@ -104,12 +106,14 @@
    "areas": [
     "all"
    ],
-   "issues": []
+   "issues": [
+    "flood-protection"
+   ]
   },
   {
-   "plain": "Council is asked to give the first three readings to a bylaw closing a road near the landfill, with public notices to be published before final approval.",
-   "ask": "Should the District move forward with a bylaw to close a road near the landfill?",
-   "yes_means": "The bylaw passes three readings and public notices are published before a final vote.",
+   "plain": "Council will vote on the first three readings of a bylaw (a local law) to close a road at the District landfill. Public notices would be published before final approval.",
+   "ask": "Should the District move ahead with a bylaw to close a road at the landfill?",
+   "yes_means": "The bylaw passes its first three readings, public notices are published, and it comes back later for final approval.",
    "no_means": "The road closure does not move forward for now.",
    "depth": "simple",
    "context": "",
@@ -124,7 +128,7 @@
    "issues": []
   },
   {
-   "plain": "A resident presents a community petition about conflicts between people and bears.",
+   "plain": "A resident will present a community petition about conflicts between people and bears.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -143,6 +147,6 @@
    "issues": []
   }
  ],
- "agenda_hash": "d96588919e7428f9",
- "agenda_checked": "2026-12-11T04:57:35.630Z"
+ "agenda_hash": "537ddebdfff844b0",
+ "agenda_checked": "2026-12-15T17:08:47.558Z"
 }
