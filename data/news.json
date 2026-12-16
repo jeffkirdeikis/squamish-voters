@@ -66,6 +66,170 @@
  ],
  "stories": [
   {
+   "slug": "squamish-rcmp-body-cameras-january",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-16",
+   "head": "Squamish RCMP to wear body cameras in January. Here's when they record",
+   "dek": "From late January 2027, RCMP officers in Squamish, Whistler, Pemberton and Bowen Island will record their dealings with the public on chest cameras, part of a national rollout meant to make policing more open.",
+   "gist": [
+    "Police officers in Squamish and across the Sea to Sky will start wearing chest cameras that record sound and video by the end of January 2027.",
+    "A flashing red light shows when a camera is recording, and officers must turn it on before they reach a call.",
+    "Local governments pay a share under their police contracts, the Union of B.C. Municipalities says, but we could not find what Squamish will pay.",
+    "Officers start using the cameras right after training in late January, and the local RCMP is running an online survey on its policing priorities."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Start date",
+     "v": "By end of January 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Records",
+     "v": "Video and sound, red light when on"
+    },
+    {
+     "level": "mid",
+     "k": "Footage kept",
+     "v": "30 days to years"
+    },
+    {
+     "level": "mid",
+     "k": "Training",
+     "v": "4 days, late January"
+    },
+    {
+     "level": "mid",
+     "k": "Squamish's cost",
+     "v": "No public figure found"
+    }
+   ],
+   "bars": {
+    "money": {
+     "title": "Federal money for RCMP body cameras (millions of dollars)",
+     "rows": [
+      {
+       "label": "Setup, over six years",
+       "v": 238.5,
+       "say": "$238.5M",
+       "hl": true
+      },
+      {
+       "label": "Each year after",
+       "v": 50,
+       "say": "$50M a year"
+      }
+     ],
+     "note": "Source: RCMP, rcmp.ca/en/body-worn-cameras. Set aside in the 2020 Fall Economic Statement."
+    },
+    "bc": {
+     "title": "B.C. RCMP police offices with body cameras, as of February 2026",
+     "rows": [
+      {
+       "label": "Had cameras",
+       "v": 90,
+       "say": "90 offices",
+       "hl": true
+      },
+      {
+       "label": "Still waiting",
+       "v": 95,
+       "say": "95 offices"
+      }
+     ],
+     "note": "Source: BC RCMP, March 2026. Offices without cameras is our arithmetic (185 minus 90). Data is from February 2026."
+    },
+    "cameras": {
+     "title": "B.C. RCMP body cameras in use, as of February 2026 (of 3,600)",
+     "rows": [
+      {
+       "label": "In use",
+       "v": 1650,
+       "say": "About 1,650",
+       "hl": true
+      },
+      {
+       "label": "Still to come",
+       "v": 1950,
+       "say": "About 1,950"
+      }
+     ],
+     "note": "Source: BC RCMP, March 2026. Cameras still to come is our arithmetic (3,600 minus 1,650). Data is from February 2026."
+    }
+   },
+   "take": "Once Sea to Sky RCMP start using cameras in late January 2027, a flashing red light on an officer's chest means you are being recorded, even if the officer hasn't said so.",
+   "body": "[[glance]]\n## When the cameras record\nOfficers get their cameras as soon as they finish training, The Squamish Chief [reported](https://www.squamishchief.com/local-news/body-cameras-coming-to-sea-to-sky-rcmp-detachments-in-january-13117854). Here is how they work:\n- The cameras are worn on the chest and record both video and sound.\n- A flashing red light shows people when an officer is recording.\n- Officers may not tell you right away. In Golden, the RCMP said notice [\"may be provided when appropriate.\"](https://rcmp.ca/en/bc/golden/news/2026/11/4358757) On P.E.I., officers [must tell people](https://www.cbc.ca/lite/story/9.7371780) when they are recording. We could not find a published Sea to Sky rule on telling people.\n- Officers must turn the camera on before they reach a call, so it may also capture talk with dispatchers on the way.\n- When turned on, the camera also keeps the [30 seconds of video from just before](https://rcmp.ca/en/bc/news/2026/03/4351270).\n- It stays on until the officer finishes the first part of the call or investigation.\n- Officers must write down any time the camera is turned off, on purpose or by accident.\n\nAt the same time, the Sea to Sky RCMP is running a [survey on its policing priorities](https://www.squamishchief.com/local-news/sea-to-sky-rcmp-launches-survey-12976226). More below.\n\n## When they don't\n- When a person in custody speaks with their lawyer.\n- The RCMP says the cameras [won't be used](https://rcmp.ca/en/news/2024/11/rcmp-begins-national-deployment-body-worn-cameras) for surveillance or recording all day, and won't record in very private places like washrooms, hospitals and treatment centres, or during strip searches or body cavity searches.\n\n## Why police want them\nInspector Robert Dykstra of the Sea to Sky RCMP called himself \"really a big proponent.\" He said footage adds evidence alongside officer notes, witness statements and public video. Speaking of an officer (an RCMP \"member\"), he said: \"if there are questions or challenges to what the member may have done or not done, then this can become a record that we can use for that from an accountability perspective.\"\n\nHe pointed to the time officers now spend interviewing complainants and witnesses when looking into misconduct claims. With a camera, he said, a complaint that an officer swore, was aggressive or used too much force can be checked very quickly. It also helps in criminal cases. The RCMP says some cases at B.C.'s police watchdog, the Independent Investigations Office, [closed faster](https://rcmp.ca/en/bc/news/2026/03/4351270) because footage showed police had not caused an injury or death.\n\n## What happens to the footage\nFootage can be kept from 30 days to several years or longer, depending on the incident. Dykstra said footage from an unsolved homicide should not be destroyed within two years. A team at RCMP provincial headquarters in Surrey prepares footage before it is shared, including hiding bystanders. Footage falls under the federal [Privacy Act](https://rcmp.ca/en/body-worn-cameras/body-worn-cameras-privacy-notice-statement). The RCMP's [privacy assessment](https://rcmp.ca/en/corporate-information/privacy-impact-assessments/body-worn-camera-bwc-and-digital-evidence-management-service-dems) says \"most\" privacy issues were dealt with. The RCMP pages we found don't say how to ask for footage of yourself.\n\nB.C. RCMP is also testing Draft One, an AI tool that drafts police reports from camera audio. It was in [eight B.C. police offices](https://rcmp.ca/en/bc/news/2026/03/4351270) as of January 2026 and is still under review. No public source says whether Sea to Sky will use it.\n\n## Who pays\nLocal governments pay a share under their RCMP contracts, the [Union of B.C. Municipalities says](https://www.ubcm.ca/about-ubcm/latest-news/rcmp-body-worn-cameras-nearing-implementation). We could not find what Squamish will pay. In 2020, Ottawa set aside money for cameras and a footage system.\n\n[[bars money]]\nThat money was first meant to cover local governments' costs for their first three years. After delays, Ottawa confirmed in May 2023 that it would not pay, even though the [Union of B.C. Municipalities objected](https://www.ubcm.ca/about-ubcm/latest-news/rcmp-body-worn-cameras-nearing-implementation). Network upgrades were needed in Pemberton and Bowen Island to handle the video. We found no public source on who paid for them.\n\n## The bigger picture\n- Around 2013: the RCMP [started looking at body cameras](https://www.cbc.ca/news/politics/rcmp-body-cameras-interim-policy-1.3597243), testing them in Alberta and Nova Scotia and at protests, including in Burnaby.\n- Late 2016: cameras [paused](https://www.theglobeandmail.com/news/national/rcmp-postponing-body-worn-cameras-deployment-over-tech-hurdles/article33247008/) over battery and durability problems.\n- [November 18, 2024](https://rcmp.ca/en/news/2024/11/rcmp-begins-national-deployment-body-worn-cameras): national rollout begins. Axon supplies [cameras for more than 10,000 officers](https://www.aap.com.au/aapreleases/cision20241114ae57434/).\n- November 2024: Mission and Prince George, among the first in B.C.\n- November 2026: Golden, Salmon Arm, Chase and Sicamous.\n- Late January 2027: Sea to Sky officers.\n- Fall 2027: national rollout expected to finish. By July 2026, 79 per cent of officers who answer calls across Canada wore them.\n\nB.C. is getting [3,600 cameras](https://rcmp.ca/en/bc/news/2026/03/4351270). As of February 2026, 90 of the province's 185 RCMP offices had them.\n\n[[bars bc]]\nAt that time, about 1,650 cameras were in use in B.C.\n\n[[bars cameras]]\n## What comes next\nLocal officers have done online training. Four days of in person training happen across the region in late January, and officers start using cameras right after. Still not found: exact retention periods, whether Lions Bay and highway patrol officers are included, and how many Squamish officers get cameras.\n\nThe [survey](https://www.squamishchief.com/local-news/sea-to-sky-rcmp-launches-survey-12976226) feeds the Sea to Sky RCMP's 2026 to 2030 plan. It is [open to residents and businesses](https://www.piquenewsmagazine.com/local-news/survey-sea-to-sky-rcmp-asks-residents-to-help-shape-policing-priorities-through-2030-12979314) in Squamish, Whistler, Pemberton, Bowen Island, Lions Bay and rural parts of the regional district, and Pique called it the first step in a wider consultation. The RCMP has said it will hold town halls along the corridor; we found no closing date or town hall dates. More on our [policing and safety page](/issues/policing-and-safety/).",
+   "visual": {
+    "type": "big",
+    "big": "Jan 2027",
+    "small": "Body cameras for Sea to Sky RCMP"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/body-cameras-coming-to-sea-to-sky-rcmp-detachments-in-january-13117854"
+   ],
+   "review_scores": [
+    6.6,
+    7.3,
+    7.5,
+    7
+   ],
+   "researched": true,
+   "social": "From late January, when you deal with Squamish RCMP officers, they may be recording.\n\nA flashing red light shows when the chest camera is on, and the RCMP says the cameras won't record in places like washrooms or hospitals. Who pays and how long footage is kept:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How do you feel about Squamish RCMP officers wearing body cameras?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Good idea, it helps everyone",
+      "means": "Supports recording police interactions for both accountability and evidence."
+     },
+     {
+      "key": "b",
+      "label": "Good, but privacy rules matter most",
+      "means": "Supports cameras as long as limits on recording and sharing are strict."
+     },
+     {
+      "key": "c",
+      "label": "Local money is better spent elsewhere",
+      "means": "Would rather Squamish's policing share go to other needs."
+     },
+     {
+      "key": "d",
+      "label": "Against recording people this way",
+      "means": "Opposes officers routinely recording interactions with the public."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-rcmp-body-cameras-january.jpg",
+    "alt": "A downtown Squamish street lined with shops and parked cars, with a snow-capped mountain under a clear blue sky",
+    "caption": "Downtown Squamish, with Mount Garibaldi in the distance.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-rcmp-body-cameras-january-2.jpg",
+     "alt": "A stone sign reading Squamish Town Centre beside a road, with the granite cliffs of the Stawamus Chief behind",
+     "caption": "The entrance to Squamish town centre, below the Stawamus Chief.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    },
+    {
+     "file": "/news/photos/squamish-rcmp-body-cameras-january-3.jpg",
+     "alt": "Aerial view of Squamish neighbourhoods and Highway 99 in a forested valley surrounded by mountains",
+     "caption": "Squamish, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    }
+   ],
+   "og": "squamish-rcmp-body-cameras-january.png"
+  },
+  {
    "slug": "squamish-urban-forest-strategy-tree-nominations",
    "s": "council",
    "tier": "card",
