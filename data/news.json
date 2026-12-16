@@ -66,6 +66,176 @@
  ],
  "stories": [
   {
+   "slug": "budget-town-hall-cuts",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-16",
+   "head": "Most speakers at Squamish budget town hall ask council to cut spending",
+   "dek": "Most people who spoke at council's 2027 budget town hall on Monday, December 14 asked for spending cuts to lower taxes, and several named where. About 75 people came to Howe Sound Inn & Brewing, where the draft budget asks for about 11.6% more in total property tax revenue.",
+   "gist": [
+    "About 75 people went to a town hall on the 2027 District of Squamish budget on Monday night.",
+    "Most speakers asked council to spend less so taxes go down, and a few said they support a tax increase.",
+    "The draft asks for about 11.6% more tax money overall, and keeping taxes flat would take $6.3 million in savings or new money.",
+    "Council aims to vote in early February, and tax rates must be set by May 14."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Draft tax revenue",
+     "v": "Up about 11.6% overall for 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Cost of a freeze",
+     "v": "$6.3 million in savings or revenue"
+    },
+    {
+     "level": "mid",
+     "k": "2026 increase",
+     "v": "$382 more per average home"
+    },
+    {
+     "level": "mid",
+     "k": "Final vote target",
+     "v": "Early February 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Tax rate deadline",
+     "v": "On or before May 14"
+    }
+   ],
+   "bars": {
+    "options": {
+     "title": "Rise in total property tax revenue for 2027: options council faced (per cent)",
+     "rows": [
+      {
+       "label": "Campaign promise",
+       "v": 0,
+       "say": "0%"
+      },
+      {
+       "label": "Easton cap motion",
+       "v": 6.6,
+       "say": "6.6% (failed)"
+      },
+      {
+       "label": "Current draft",
+       "v": 11.6,
+       "say": "about 11.6%",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief story on the December 1 budget votes"
+    },
+    "increase": {
+     "title": "Rise in total property tax revenue the District collects (per cent)",
+     "rows": [
+      {
+       "label": "2026 adopted",
+       "v": 12.8,
+       "say": "12.8%"
+      },
+      {
+       "label": "2027 draft, Sept",
+       "v": 10.4,
+       "say": "10.4%"
+      },
+      {
+       "label": "2027 draft, now",
+       "v": 11.6,
+       "say": "about 11.6%",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief (2026 adopted; 2027 draft as reported) and ptax.ca (September draft, citing a District report). We could not find which 2027 figure the District considers current."
+    },
+    "revenue": {
+     "title": "Property tax revenue for District operations and reserves ($ millions, 2026 is our estimate)",
+     "rows": [
+      {
+       "label": "2026 (our estimate)",
+       "v": 54.7,
+       "say": "about $54.7M"
+      },
+      {
+       "label": "2027 draft",
+       "v": 61,
+       "say": "about $61M",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Reporter, Nov 30 2026. The 2026 bar is our arithmetic on the same base ($61M minus $6.3M)."
+    }
+   },
+   "take": "Tax rates must be set by May 14 and council has to consult the public before adopting the plan, with a final vote aimed for early February.",
+   "body": "[[glance]]\n## What residents asked for\nMost people who spoke at council's budget town hall on Monday, December 14 asked for less spending so taxes can come down. A few disagreed and said they support a tax increase. About 75 people came, The Squamish Chief [reported](https://www.squamishchief.com/local-news/squamish-budget-town-hall-attendees-mostly-call-for-cuts-and-specifics-13138742).\n\nThe night at Howe Sound Inn & Brewing started with an open house, with poster boards, District staff and council members. The second hour was a question and answer session with councillors in the Garibaldi meeting room, for people who registered in advance.\n\n- **Cleveland Avenue:** One speaker said council should push back on the District's urge to grow its budget. The speaker said another business on Cleveland shut this month, three or four storefronts sit empty, and tipping fees (charges to dump garbage) for businesses just went up again. \"There is a limit,\" they said.\n- **Police and fire:** A man said police and fire cost about $30 million. He said he compared Emergency Health Services data and towns such as Courtenay, Comox and Fort St. John, and the numbers did not support current full time staff levels.\n- **Economic development:** Others asked for stronger work to grow local business.\n\nWe have not checked the $30 million figure or the tipping fee claim against District documents.\n\n## What it could mean for your tax bill\nAs drafted, the 2027 budget needs about 11.6% more in total property tax revenue, the [Chief reported](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953). That is what the District collects overall, not each bill. A September draft showed a 10.4% rise in the total needed from property tax, about $342 a year for the average home, [ptax.ca reported](https://ptax.ca/news/squamish-mayor-zero-property-tax-revenue-increase-2027/). We could not find which figure the District considers current. In 2026, tax revenue rose 12.8% ($6.4 million), about $382 more for the average home, [the Chief reported](https://www.squamishchief.com/local-news/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524). Property taxes paid for 27% of the 2026 plan, the [District says](https://letstalksquamish.ca/budget-2027).\n\n[[bars increase]]\nThe draft calls for about $61 million in property tax for operations and money set aside for future roads, pipes and buildings, up $6.3 million, the [Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/) reported. Staff said a freeze would mean finding that $6.3 million in savings or new revenue, [CBC reported](https://ca.news.yahoo.com/mayors-promise-property-tax-freeze-161454619.html).\n\n[[bars revenue]]\nEaston and other council members campaigned on no increase in tax revenue. On December 1, a majority kept the existing budget path to avoid disrupting staff and projects, and Easton's motion to cap the rise at 6.6% failed, [the Chief reported](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953).\n\n[[bars options]]\n## What council said\n- [Mayor Sean Easton](/council/sean-easton/) ran the event. He said the last council built the budget but this council has to own it. \"Council is here to listen, learn, and reflect back what we hear,\" he said.\n- [Councillor Janice DesJardins](/council/janice-desjardins/) said a budget does not have to pass before Christmas. Last year's budget was adopted January 13, 2026, [the District says](https://letstalksquamish.ca/budget-2026). She said a long-term plan already covers 2027; the adopted 2026 to 2035 plan is a 10 year plan. She wants council to review each department with senior staff from January to April. \"We were handed a budget we didn't know,\" she said, to applause.\n- [Councillor Eric Andersen](/council/eric-andersen/) said economic development has mostly run on grant funded projects, and many are at risk if council does something drastic. A business retention and expansion department would need tax money. He said council is committed to looking at economic development in its strategic planning in the new year.\n- [Councillor Luc Perreault](/council/luc-perreault/) said police and fire may have savings, but warned against deep cuts to an essential service with standards to meet.\n- [Councillor Shaun Veltkamp](/council/shaun-veltkamp/) was absent due to illness, Mayor Sean Easton said.\n\n## Timing\n- December 1: council keeps the budget path; 6.6% cap fails ([Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953))\n- Before the town hall: final vote moved to [early February](https://www.squamishchief.com/local-news/squamish-council-adds-town-hall-to-dec-14-budget-meeting-13114228) for deeper review\n- May 14: last day to set tax rates, under a [B.C. Ministry circular](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/local-governments/finance/cir_2603_-_statutory_deadlines_for_municipal_adoption_of_financial_plan_and_tax_rates.pdf)\n\nWest Vancouver and the District of North Vancouver adopt budgets in spring. The City of North Vancouver and Whistler pass theirs over the winter. Vancouver usually passes its budget in December, but its new council moved the vote to January. \"It does make it a little complicated with some of our capital expenditures,\" Mayor Pete Fry said, according to CBC News as reported by the Chief.\n\n## How to have your say\n- Council must consult the public before adopting the plan, the same circular says.\n- Reach council: [Sean Easton](/council/sean-easton/), [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/), [Shaun Veltkamp](/council/shaun-veltkamp/).\n- The District's [budget page](https://letstalksquamish.ca/budget-2027) still lists December adoption. We found no feedback deadline posted.\n- Follow along on our [property taxes](/issues/property-taxes/) page.",
+   "visual": {
+    "type": "big",
+    "big": "$6.3M",
+    "small": "Needed to hold taxes flat in 2027"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-budget-town-hall-attendees-mostly-call-for-cuts-and-specifics-13138742"
+   ],
+   "review_scores": [
+    6.7,
+    6.7,
+    6.7,
+    7
+   ],
+   "researched": true,
+   "social": "Most speakers at Monday's Squamish budget town hall asked council to cut spending.\n\nAbout 75 people came to the town hall. The draft 2027 budget asks for about 11.6% more in total property tax revenue. Where speakers want cuts and what council said:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "When should council vote on the 2027 Squamish budget?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Early February, as now planned",
+      "means": "The budget is adopted on the timeline council has already set."
+     },
+     {
+      "key": "b",
+      "label": "After a review through April",
+      "means": "Council goes department by department before voting, ahead of the May tax deadline."
+     },
+     {
+      "key": "c",
+      "label": "Early February, but with cuts first",
+      "means": "Council trims spending in the next few weeks and keeps the February vote."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/budget-town-hall-cuts.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/budget-town-hall-cuts-2.jpg",
+     "alt": "Cleveland Avenue in downtown Squamish with shops and parked cars, snow-capped mountains under a clear blue sky",
+     "caption": "Cleveland Avenue in downtown Squamish.",
+     "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+    },
+    {
+     "file": "/news/photos/budget-town-hall-cuts-3.jpg",
+     "alt": "Stone Squamish Town Centre sign in a flowered median, with the Stawamus Chief behind",
+     "caption": "The Squamish Town Centre sign, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    }
+   ],
+   "og": "budget-town-hall-cuts.png"
+  },
+  {
    "slug": "squamish-living-wage-2905-an-hour",
    "s": "money",
    "tier": "card",
