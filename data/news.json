@@ -66,6 +66,160 @@
  ],
  "stories": [
   {
+   "slug": "squamish-urban-forest-strategy-tree-nominations",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-15",
+   "head": "Squamish writes its first 25 year tree plan. Nominations open in January",
+   "dek": "Starting in January 2027, Squamish residents can nominate heritage trees and whole groves for the District's first urban forest strategy, a 25 year plan for trees on public and private land. Under rules the District described in about 2022, nominating a tree does not protect it, and no source says whether the new strategy will change that. The final plan goes to council in early 2028.",
+   "gist": [
+    "The District of Squamish is writing its first plan for caring for trees across town over the next 25 years.",
+    "It will cover trees on public and private land, an issue that comes up often as neighbourhoods redevelop.",
+    "A $120,000 federal grant helps pay for the planning, but staff say it is too early to know what the plan will cost to carry out.",
+    "Starting in January 2027, residents can fill out surveys, use an online map and nominate special trees and groves."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Public input",
+     "v": "January to March 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Planning grant",
+     "v": "$120,000, federal"
+    },
+    {
+     "level": "mid",
+     "k": "Final plan",
+     "v": "To council in early 2028"
+    },
+    {
+     "level": "mid",
+     "k": "Bylaw target",
+     "v": "50 trees per hectare per property"
+    },
+    {
+     "level": "mid",
+     "k": "Replacement fee",
+     "v": "$500 per tree not planted"
+    }
+   ],
+   "bars": {
+    "grant": {
+     "title": "Federal tree planning grants (dollars)",
+     "rows": [
+      {
+       "label": "Squamish",
+       "v": 120000,
+       "say": "$120,000",
+       "hl": true
+      },
+      {
+       "label": "Niagara-on-the-Lake (maximum)",
+       "v": 175000,
+       "say": "$175,000"
+      }
+     ],
+     "note": "Source: Federation of Canadian Municipalities and Town of Niagara-on-the-Lake. $175,000 is the program maximum."
+    },
+    "lifespan": {
+     "title": "Average street tree life vs. length of the plan (years)",
+     "rows": [
+      {
+       "label": "Street tree, low end",
+       "v": 15,
+       "say": "15 years"
+      },
+      {
+       "label": "Street tree, high end",
+       "v": 28,
+       "say": "28 years"
+      },
+      {
+       "label": "Urban forest plan",
+       "v": 25,
+       "say": "25 years",
+       "hl": true
+      }
+     ],
+     "note": "Source: Jackson Gillies, Sylva Environmental, and the District, via The Squamish Chief. The 15 to 28 years applies to street trees, not groves."
+    },
+    "metro": {
+     "title": "Metro Vancouver tree cover: 2050 goal vs. a report's prediction (% of region)",
+     "rows": [
+      {
+       "label": "2050 goal",
+       "v": 40,
+       "say": "40%"
+      },
+      {
+       "label": "Report's prediction",
+       "v": 29,
+       "say": "29%",
+       "hl": true
+      }
+     ],
+     "note": "Source: Squamish Chief/Glacier, about 2024, citing a Metro Vancouver report"
+    }
+   },
+   "take": "From January 2027, residents can take surveys, mark places on an online map and nominate heritage trees and groves for the District's new urban forest strategy.",
+   "body": "[[glance]]\n\n## What is happening\n\nThe District of Squamish has started work on its first urban forest strategy, [The Squamish Chief reports](https://www.squamishchief.com/local-news/as-squamish-launches-its-first-urban-forest-strategy-experts-weigh-infill-pressures-against-long-term-canopy-costs-13136263). It will be a 25 year guide for protecting, planting and caring for trees on public and private land. Councillor [Eric Andersen](/council/eric-andersen/) pointed to the coming public input at the [December 1 council meeting](/meetings/2026-12-01-regular/). He said council receives \"not a few letters of concern about trees in property redevelopment.\" The scope could also take in parks, forest parcels and other topics residents raise.\n\n## How to take part\n\n- January 2027: a new District engagement website launches surveys, an interactive map and heritage tree nominations\n- January to March 2027: public input\n- Summer 2027: workshops\n- Early 2028: final strategy goes to council\n\nWe could not find the new engagement site yet. The District has not said what makes a tree or grove eligible for nomination.\n\n## Which trees and groves could be protected\n\nThe strategy will include long delayed heritage tree protections, first recommended in Squamish reports in the 1990s and flagged again in the 2023 heritage strategy. Andersen wants people to nominate whole groves, not just single trees like the copper beech at Leski's Crossing. He named Rose Park and the Cheekye Fan Memorial Forest, planted in the late 1930s as part of a 1939 community forest reserve. Several of the young planters later died in the Second World War. Schoolchildren and residents replanted it in 2012 for the BC Forest Service's centenary. The [J.A. Quick Memorial Forest](https://www.squamishchief.com/in-the-community/war-remembrance-squamish-and-the-wars-3347345) there honours the first person from Squamish to die in that war. In November 2026, an [opinion piece asked people not to cut Christmas trees](https://www.squamishchief.com/opinion/opinion-please-dont-cut-your-christmas-tree-from-the-squamish-memorial-forest-13001964) from the memorial forest. Andersen said the Memorial Grove could be a candidate for some kind of designation, and that local Ministry of Forests staff are keen to help. We could not confirm that with the Province.\n\nIn about 2022, before the current bylaw, the District said it had [no power to save particular trees on private land](https://www.squamishchief.com/living/squamish-family-hopes-to-have-copper-beech-tree-protected-for-its-heritage-5944111) unless they sit in an environmentally sensitive area, such as beside a stream. Under those rules, nominating a tree does not protect it; no source says whether the new strategy will change that. The District also said provincial law lets towns name trees as significant for heritage, landmark or wildlife value. We could not confirm how that power to name trees fits with any power to stop their removal.\n\n## The bylaw and who pays\n\nThe District first floated [an urban forest plan to help keep mature trees](https://letstalksquamish.ca/garibaldi-estates-plan/emerging-ideas-tree-canopy-retention) during the Garibaldi Estates neighbourhood plan. A downtown canopy study, [planned since 2023](https://www.squamishreporter.com/2023/08/09/district-to-conduct-tree-canopy-study-in-downtown-squamish/), ran in 2025-26 and was [a first step toward the strategy](https://letstalksquamish.ca/tree-canopy), paid for by a PlanH Healthy Communities Grant. It worked with the Our Squamish Placemaking Society and the British Columbia Institute of Technology, pairing drone images with neighbourhood walks to catch details that LiDAR, laser mapping usually done from aircraft, can miss.\n\nThe [Tree Management Bylaw](https://squamish.ca/building-and-land-development/home-land-and-property-development/tree-and-soils-management/tree/), adopted May 19, 2026, sets a target of at least 50 trees per hectare on each property. Owners can meet it partly by paying $500 into a District environment fund for each replacement tree they do not plant. \"The bylaw and the Urban Forest Strategy are tandem initiatives and will be works in progress over time,\" Andersen said.\n\nThe planning is funded by a [$120,000 federal grant](https://fcm.ca/en/news-media/news-release/government-canada-fcm-invest-67_8-million-urban-forestry-projects-through-growing-canada-community-canopies-initiative/backgrounder) through the Federation of Canadian Municipalities. It covers the consultant, Diamond Head Consulting, and a quarter of a District mapping staffer's wages. The program pays [up to 80 per cent of costs](https://media.fcm.ca/documents/programs/gmf/gccc-urban-forestry-plans-studies-application-guide-gmf.pdf), to a maximum of $175,000, so the District likely pays part. We could not find that amount. [Niagara-on-the-Lake received $175,000](https://www.notl.com/media/8843).\n\n[[bars grant]]\nStaff said it is too early to estimate what carrying out the plan will cost. Jackson Gillies of Sylva Environmental said \"the average lifespan of a street tree is only 15 to 28 years,\" and urged Squamish to focus on caring for existing trees rather than planting many new ones.\n\n[[bars lifespan]]\n## Growth, wildfire and views\n\nAndrew Almas, who runs the urban forestry degree at the University of British Columbia, said \"Trees need other trees,\" and groves give benefits single trees cannot. \"Preserve your groves of trees while you still have them,\" he said, urging infill where single family homes stand. Otherwise, \"it will go the exact way that the rest of Metro Vancouver has gone.\" Metro Vancouver's goal is [40 per cent tree cover by 2050](https://www.squamishchief.com/bc-news/are-metro-vancouvers-urban-forest-goals-sunk-8718515), but a report cited in 2024 predicts 29 per cent.\n\n[[bars metro]]\nAndersen said there is a backlog of FireSmart work in every neighbourhood, and the strategy \"might better inform us on this.\" He said shade and blocked views, like hedges grown into walls of trees, are common. \"The Tree Management Bylaw contains various incentives and disincentives for management of trees, including old hedges,\" he said. More on [climate and environment](/issues/climate-and-environment/).",
+   "visual": {
+    "type": "big",
+    "big": "January 2027",
+    "small": "Surveys and tree nominations open"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/as-squamish-launches-its-first-urban-forest-strategy-experts-weigh-infill-pressures-against-long-term-canopy-costs-13136263"
+   ],
+   "review_scores": [
+    6.8,
+    7,
+    6.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "Is there a tree or a grove in Squamish you would hate to lose to a new building?\n\nStarting in January 2027, residents can nominate heritage trees and whole groves for the District's first 25-year urban forest plan. A $120,000 federal grant pays for the planning, but staff say it is too early to know what carrying out the plan will cost. Under rules the District described in 2022, a nomination alone does not protect a tree. What is on the table and when to have your say:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "What should Squamish's new tree plan put first?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Protect groves from development",
+      "means": "Wooded stands would be harder to build on, with housing directed elsewhere."
+     },
+     {
+      "key": "b",
+      "label": "Care for the trees we already have",
+      "means": "Money would go mainly to maintaining existing trees rather than planting new ones."
+     },
+     {
+      "key": "c",
+      "label": "Plant more new trees",
+      "means": "The plan would focus on adding trees to grow the town's tree cover."
+     },
+     {
+      "key": "d",
+      "label": "Clear trees for wildfire safety and views",
+      "means": "The plan would focus on FireSmart work and easing shade and view problems."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-urban-forest-strategy-tree-nominations.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "squamish-urban-forest-strategy-tree-nominations.png"
+  },
+  {
    "slug": "woodfibre-lng-oil-sheen-garbage-notices",
    "s": "safety",
    "tier": "card",
