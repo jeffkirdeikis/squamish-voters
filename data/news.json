@@ -605,6 +605,175 @@
    "og": "squamish-rcmp-body-cameras-january.png"
   },
   {
+   "slug": "pool-motion-flood-funding-landfill-road",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-15",
+   "head": "Squamish mayor wants pool open Sundays and Mondays again, with lessons",
+   "dek": "Mayor Sean Easton wants Sunday and Monday swims and lessons back; council debates it January 5. Council also backed flood funding, a landfill road closure and final 2027 utility rates.",
+   "gist": [
+    "The mayor wants the Squamish pool open every day again, with swim lessons back, and council will debate the idea on January 5.",
+    "The pool has been closed Sundays and Mondays since September because there are not enough lifeguard supervisors, the District says.",
+    "Council also asked the provincial and federal governments for steady money to protect towns from floods, and took a step to let the landfill grow.",
+    "Higher 2027 utility rates are now final, with sewer up 8.8%, garbage pickup up 8.3% and water up 1.8%."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Pool motion debate",
+     "v": "January 5, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Pool closed now",
+     "v": "Sundays and Mondays"
+    },
+    {
+     "level": "mid",
+     "k": "Weekly pool hours (our count)",
+     "v": "69 now vs 105 proposed"
+    },
+    {
+     "level": "mid",
+     "k": "Biggest utility rise",
+     "v": "Sewer, up 8.8%"
+    },
+    {
+     "level": "mid",
+     "k": "Landfill full by",
+     "v": "2030, District says"
+    }
+   ],
+   "bars": {
+    "poolweek": {
+     "title": "Pool open hours per week",
+     "rows": [
+      {
+       "label": "Now",
+       "v": 69,
+       "say": "69 hours"
+      },
+      {
+       "label": "Mayor's proposal",
+       "v": 105,
+       "say": "105 hours",
+       "hl": true
+      }
+     ],
+     "note": "Current hours (6 a.m. to 9 p.m. Tuesday to Friday, 12 to 9 p.m. Saturday, closed Sunday and Monday) from the Squamish Chief, Sept 3, 2026, https://www.squamishchief.com/local-news/squamishs-pool-to-shut-sundays-and-mondays-starting-sept-25-12740784; proposal of 6 a.m. to 9 p.m. daily from the mayor's notice of motion. Weekly totals are our arithmetic."
+    },
+    "utility": {
+     "title": "2027 utility rate increases (per cent)",
+     "rows": [
+      {
+       "label": "Sewer (waste water)",
+       "v": 8.8,
+       "say": "up 8.8%",
+       "hl": true
+      },
+      {
+       "label": "Garbage pickup (adopted)",
+       "v": 8.3,
+       "say": "up 8.3%"
+      },
+      {
+       "label": "Garbage, option not chosen",
+       "v": 10.3,
+       "say": "10.3%, not chosen"
+      },
+      {
+       "label": "Water",
+       "v": 1.8,
+       "say": "up 1.8%"
+      }
+     ],
+     "note": "Squamish Chief, December 2026, https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374. The 10.3% bar is the solid waste increase that was not chosen; 8.3% was adopted instead."
+    },
+    "landfill": {
+     "title": "Two separate landfill projects (millions of dollars)",
+     "rows": [
+      {
+       "label": "2017: build higher (spent)",
+       "v": 6.5,
+       "say": "$6.5 million"
+      },
+      {
+       "label": "New land next door (2022 estimate)",
+       "v": 23,
+       "say": "about $23 million",
+       "hl": true
+      }
+     ],
+     "note": "These are two different projects, not one rising cost: money spent building higher in 2017, and a 2022 estimate for spreading onto new land. District of Squamish landfill page, https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives-original/landfill-lateral-expansion/ (2017); Squamish Chief, 2022, https://www.squamishchief.com/local-news/district-of-squamish-eyes-2029-for-completion-of-lateral-landfill-expansion-5332404 (estimate)."
+    }
+   },
+   "take": "Council debates the mayor's motion to open the pool seven days a week with swim lessons on January 5, 2027, and if it passes, staff report back on steps and costs January 19.",
+   "body": "[[glance]]\n\n[Mayor Sean Easton](/council/sean-easton/) wants the Squamish pool open seven days a week again, with swim lessons back. At the December 15 council meeting he gave notice of a motion, which only sets up a future debate. Nothing about the pool has been decided yet. Council will debate and vote on it January 5. At the same short meeting, council made three decisions, all with no one opposed: it signed a call for flood protection funding, gave three of four votes to closing a road so the landfill can expand, and gave final approval to 2027 utility rates.\n\n## The pool motion\n\nThe mayor asked for a staff plan to return the pool to seven days a week, 6 a.m. to 9 p.m., and bring back swim lessons. The pool already runs those hours Tuesday to Friday. Since September 25 it has been closed Sundays and Mondays, and open 12 to 9 p.m. Saturdays ([Squamish Chief](https://www.squamishchief.com/local-news/squamishs-pool-to-shut-sundays-and-mondays-starting-sept-25-12740784)). So the real change would be reopening Sundays and Mondays, full Saturday hours, and lessons coming back. That would take the pool from 69 to 105 open hours a week (our arithmetic).\n\n[[bars poolweek]]\nIf council passes the motion January 5, staff report back January 19, 2027, with the steps, costs and timelines to restore full service within about 90 days. To weigh in, see [have your say](/have-your-say/).\n\n## Why hours were cut\n\n- The District says: \"Pool hours are currently reduced due to supervisory lifeguard staffing shortages.\" A pool deck supervisor must be on duty whenever the pool is open ([District pool page](https://squamish.ca/rec/pool/)).\n- By the District's own explanation, running full hours would need enough pool deck supervisors. We could not find how many supervisor jobs are empty or any hiring timeline.\n- In September the District said the shortage is not new and it would regularly reassess hours, with no date given ([Squamish Chief](https://www.squamishchief.com/local-news/squamishs-pool-to-shut-sundays-and-mondays-starting-sept-25-12740784)).\n- In September, council reviewed the pool's 2027 to 2031 financial plan, to be submitted to the Squamish-Lillooet Regional District ([Squamish Chief](https://www.squamishchief.com/local-news/planned-upgrades-aim-to-keep-squamish-pool-operational-12761318)).\n- In fall 2025 the District locked out some unionized workers from CUPE Local 2269, and CBC reported the pool had closed twice that year ([CBC News](https://www.cbc.ca/news/canada/british-columbia/pool-rink-closed-during-strike-lock-out-in-squamish-9.6947270)).\n- A Squamish Reporter opinion piece noted Easton criticized declining recreation services while campaigning ([Squamish Reporter](https://www.squamishreporter.com/2026/11/09/mayor-easton-lets-start-with-getting-our-pool-open-on-sundays/)).\n\nMore: [Brennan Park and recreation](/issues/brennan-park-and-recreation/).\n\n## Flood protection funding\n\nCouncil signed the Lower Fraser Floodplains Coalition's joint statement. The coalition is a network led by First Nations, made up of organizations, technical experts and advocates ([Watershed Watch](https://watershedwatch.ca/media-advisories/statement-74m-in-insured-losses-masks-the-true-cost-of-flooding-in-the-lower-fraser-says-floodplains-coalition/)). The statement asks the provincial and federal governments for steady, long term funding for local governments and First Nations, in place of a patchwork of single projects and competitive grants. It asks for no money for any one project.\n\n- Port Moody supported the statement on November 10 ([Tri-City News](https://ca.news.yahoo.com/port-moody-joins-regional-call-063140935.html)).\n- The coalition says the region experienced significant flooding in 2021, 2024 and 2025 ([Tri-City News](https://ca.news.yahoo.com/port-moody-joins-regional-call-063140935.html)).\n\n[Councillor Eric Andersen](/council/eric-andersen/) said the work ties in with Squamish's interest in keeping rail and transportation routes working during storms. The mayor put the motion forward as meeting chair, and [Councillor Janice DesJardins](/council/janice-desjardins/) seconded it. See [flood protection](/issues/flood-protection/).\n\n## Landfill road closure\n\nThe District says the landfill is [on track to be full by 2030](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives-original/landfill-lateral-expansion/). Bylaw No. 3292 would close a District road between the landfill and the expansion area to the east, so the Province can join it with nearby Crown land (land owned by the Province) and grant it to the District at no cost.\n\n- 2017: the District put $6.5 million into a vertical expansion, meaning building the landfill higher on the same spot ([District landfill page](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives-original/landfill-lateral-expansion/)).\n- 2021: the District began this road closure work with the Province.\n- 2022: the new expansion and related upgrades were estimated at about $23 million ([Squamish Chief](https://www.squamishchief.com/local-news/district-of-squamish-eyes-2029-for-completion-of-lateral-landfill-expansion-5332404)).\n- Now: the plan is a lateral expansion, meaning spreading onto new land next door.\n- The expansion land is unceded Squamish Nation territory claimed by the Crown. Unceded means the Nation never signed it away. The District has applied for a sponsored Crown grant ([District landfill page](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives-original/landfill-lateral-expansion/)).\n- Garbage company GFL uses the road. Staff said its access will be kept.\n\n[[bars landfill]]\nEaston asked if public notice over the holidays was enough time. Staff said they could make it longer. Public notices will run before a final vote.\n\n## 2027 utility rates are final\n\nUtility fees cover sewer, water and curbside pickup. Sewer (waste water) rises 8.8 per cent, garbage collection 8.3 per cent and water 1.8 per cent ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374)). The Squamish Chief reports that Councillor Stoner moved for the garbage increase to be 8.3 per cent rather than 10.3 per cent. Garbage fees depend on the tote size you choose. [Councillor Sarah Ellis](/council/sarah-ellis/) moved final approval and Andersen seconded. Easton said it followed the discussion at the previous meeting.\n\n[[bars utility]]\n## Bears in Garibaldi Highlands garbage\n\nA resident spoke for neighbours who signed a petition about bears getting into garbage, mainly in Garibaldi Highlands. According to the District's meeting summary, the resident asked for stronger bins and longer weekly pickup. Council made no decision on it at this meeting.\n\n## Other business and where to watch\n\n- Council approved the consent agenda, a bundle of routine items passed in one vote, including minutes from December 1 and December 8.\n- Watch the December 15 meeting: [District video](https://www.youtube.com/watch?v=dbPoDrV4Aco)\n- Our page: [December 15 regular meeting](/meetings/2026-12-15-regular/)\n\nTo share your view on the pool before January 5, see the pages of [Mayor Sean Easton](/council/sean-easton/) and councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/).",
+   "visual": {
+    "type": "big",
+    "big": "Jan 5",
+    "small": "Council debates pool motion"
+   },
+   "checked_meetings": [
+    "2026-12-15-regular@2026-12-16T20:55:11.050Z"
+   ],
+   "src": [
+    "Tuesday, December 15, 2026 council meeting (District of Squamish)",
+    "https://www.youtube.com/watch?v=dbPoDrV4Aco"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2026-12-15-regular/"
+   ],
+   "review_scores": [
+    7.3,
+    6.8,
+    7.8,
+    7.2
+   ],
+   "researched": true,
+   "social": "Has your family missed Sunday or Monday swims since September? The Squamish pool has been closed both days, and swim lessons stopped.\n\nThe mayor wants a plan to reopen it every day, 6 a.m. to 9 p.m., and council debates it January 5. Council also made 2027 utility rates final, with sewer up 8.8%. Why the hours were cut and what else council decided:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "garibaldi-highlands"
+   ],
+   "poll": {
+    "q": "What should Squamish do about pool hours?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Restore 7 days, 6 a.m. to 9 p.m.",
+      "means": "Staff would plan to bring back full hours and swim lessons within about 90 days."
+     },
+     {
+      "key": "b",
+      "label": "Add some hours, not all",
+      "means": "The pool would open more than now but less than the mayor's proposal."
+     },
+     {
+      "key": "c",
+      "label": "Keep current hours",
+      "means": "The pool would stay closed Sundays and Mondays with shorter Saturday hours."
+     },
+     {
+      "key": "d",
+      "label": "Wait for the cost report first",
+      "means": "Council would decide after seeing staff's costs and timelines."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/pool-motion-flood-funding-landfill-road.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "pool-motion-flood-funding-landfill-road.png"
+  },
+  {
    "slug": "squamish-urban-forest-strategy-tree-nominations",
    "s": "council",
    "tier": "card",
@@ -2327,7 +2496,10 @@
     "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
     "link": "https://squamishvoters.com/council/"
    },
-   "og": "brennan-pool-hours-council-dec-15.png"
+   "og": "brennan-pool-hours-council-dec-15.png",
+   "checked_meetings": [
+    "2026-12-15-regular@2026-12-16T20:55:11.050Z"
+   ]
   },
   {
    "slug": "squamish-2027-water-sewer-garbage-rates",
@@ -2766,7 +2938,10 @@
      "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
     }
    ],
-   "og": "new-council-2027-budget-drop-in-dec-14.png"
+   "og": "new-council-2027-budget-drop-in-dec-14.png",
+   "checked_meetings": [
+    "2026-12-15-regular@2026-12-16T20:55:11.050Z"
+   ]
   },
   {
    "slug": "november-flood-recovery-help-slrd",
