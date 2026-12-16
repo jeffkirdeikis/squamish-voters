@@ -148,5 +148,197 @@
   }
  ],
  "agenda_hash": "537ddebdfff844b0",
- "agenda_checked": "2026-12-15T17:08:47.558Z"
+ "agenda_checked": "2026-12-15T17:08:47.558Z",
+ "summary": {
+  "headline": "On December 15, 2026, Squamish council voted to sign a joint statement asking the provincial and federal governments for long-term flood protection funding, and took a first step toward closing a road so the landfill can expand.",
+  "key_points": [
+   "Council voted to sign the Lower Fraser Floodplains Coalition's joint statement. It asks the provincial and federal governments to set up long-term funding for flood protection. No one was opposed.",
+   "Council gave the first three of four votes to a bylaw that would close a District road next to the landfill. This helps the Province hand over land for a landfill expansion at no cost. No one was opposed.",
+   "Council gave final approval to the bylaw that sets 2027 utility rates. No one was opposed.",
+   "Council approved the routine consent agenda, including minutes from December 1 and December 8.",
+   "A resident spoke for neighbours who signed a petition about bears getting into garbage, mainly in Garibaldi Highlands. The resident asked for stronger bins and longer weekly pickup.",
+   "Mayor Easton gave notice of a motion asking staff for a plan to return the Squamish pool to seven days a week, 6 a.m. to 9 p.m., and bring back swim lessons. Council will debate it on January 5."
+  ],
+  "explainer": [
+   "This was a short meeting. Every motion passed with no one voting against it.",
+   "The flood statement comes from a group of flood experts led by an organization that serves First Nations in the region. It does not ask for money for any one project. It asks the two senior governments to set up a steady, long-term funding program for local governments and First Nations. Councillor Andersen said the work ties in with Squamish's interest in keeping rail and transportation routes working during storms.",
+   "The landfill road closure is part of a process the District has been working on with the Province since 2021. The Province wants the road closed so it can be joined with nearby Crown land (land owned by the Province) into one piece for the whole landfill. The garbage company GFL uses the road, and staff said its access will be kept. Mayor Easton asked whether public notice over the holidays was enough time. Staff said they could make the notice period longer. Council will hold a final vote after public notices run.",
+   "The pool motion was only announced at this meeting. Council will discuss and vote on it on January 5. If it passes, staff would report back on January 19, 2027, with the steps, costs and timelines needed to restore full pool service within about 90 days."
+  ]
+ },
+ "decisions": [
+  {
+   "title": "Signing a joint call for flood protection funding",
+   "what": "Squamish council voted to sign the Lower Fraser Floodplains Coalition's Joint Statement for Action on Floodplain Resilience. The statement asks the provincial and federal governments to set up long-term funding so local governments and First Nations can protect communities from floods. The motion was moved from the chair and seconded by Councillor DesJardins, and no one was opposed.",
+   "why_it_matters": "Much of Squamish sits on a floodplain, and dikes and other flood work are very expensive for the town to pay for alone.",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "flood-protection"
+   ],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Flood protection",
+   "related_q": [],
+   "positions": [
+    {
+     "id": "sean-easton-s-791f60",
+     "yes_is": 1
+    },
+    {
+     "id": "laura-prosko-s-5c5552",
+     "yes_is": 1
+    }
+   ],
+   "timestamp": "00:17:16",
+   "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1036s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Closing a road next to the landfill for its expansion",
+   "what": "Squamish council voted to give first, second and third reading to the Landfill Road Closure Bylaw No. 3292. The bylaw would close a District road between the current landfill and the planned expansion area, so the Province can grant the land to the District at no cost. Public notices will run before a final vote.",
+   "why_it_matters": "The landfill needs more room, and this step is required before the Province will hand over the land for the expansion.",
+   "for_you": "The road is used by the garbage company GFL, and staff said its access will be kept.",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Landfill",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:30:28",
+   "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1828s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Final approval of 2027 utility rates",
+   "what": "Squamish council voted to adopt the bylaw that sets the District's utility rates for 2027. Councillor Ellis moved it and Councillor Andersen seconded it, and no one was opposed. Mayor Easton said it followed the discussion at the previous meeting.",
+   "why_it_matters": "Utility rates are charged to every home and business in town.",
+   "for_you": "Sets the utility charges residents will pay in 2027. The amounts were not read out at this meeting.",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": false,
+   "topic": "Utility rates",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:37:31",
+   "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=2251s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Routine items approved together",
+   "what": "Squamish council approved the consent agenda, a group of routine items passed in one vote. It included the minutes of the December 1 regular and special meetings and the December 8 special meeting, with a correction to one set of minutes. Councillor DesJardins moved it and Councillor Perreault seconded it.",
+   "why_it_matters": "",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [],
+   "result": "passed",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "votes_confidence": "clear",
+   "consent_agenda": true,
+   "topic": "Consent agenda",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:29:00",
+   "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1740s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Resident petition on bears and garbage",
+   "what": "Squamish council heard from a resident speaking for neighbours who signed a petition about rising conflicts between people and bears. The resident said the current garbage bins are not bear resistant enough, and asked for a pilot of large bear resistant shared bins, weekly pickup for as long as bears are active (now May to October), more reliable pickup times and stronger enforcement of garbage rules. Council did not vote; the Mayor said the request was noted for future consideration.",
+   "why_it_matters": "Bears getting into garbage can put people at risk and often leads to bears being destroyed.",
+   "for_you": "Mainly affects neighbourhoods like Garibaldi Highlands where bears have been getting into bins, cars and garages.",
+   "areas": [
+    "garibaldi-highlands"
+   ],
+   "issues": [],
+   "result": "info",
+   "votes": null,
+   "votes_confidence": "none",
+   "consent_agenda": false,
+   "topic": "Wildlife and garbage",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:11:18",
+   "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=678s",
+   "votes_source": "video"
+  },
+  {
+   "title": "Notice of motion to restore full pool hours and swim lessons",
+   "what": "Squamish council heard Mayor Easton give notice of a motion asking the Chief Administrative Officer to report back on January 19, 2027, with a plan to return the Squamish pool to seven days a week, 6 a.m. to 9 p.m., and bring back swim lessons. The report would list the steps, resources, timelines and council decisions needed to do this within about 90 days. There was no vote; council will debate it on January 5.",
+   "why_it_matters": "The pool is the town's only public pool, and many families rely on it for swimming and lessons.",
+   "for_you": "Would mean the pool open 6 a.m. to 9 p.m. every day and swim lessons back, if council approves it and the plan goes ahead.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "brennan-park"
+   ],
+   "result": "info",
+   "votes": null,
+   "votes_confidence": "none",
+   "consent_agenda": false,
+   "topic": "Recreation",
+   "related_q": [],
+   "positions": [],
+   "timestamp": "00:38:55",
+   "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=2335s",
+   "votes_source": "video"
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco",
+ "transcript": true,
+ "generated": {
+  "at": "2026-12-16T20:55:11.050Z",
+  "model": "claude-opus-5-5",
+  "from": "meeting video’s automatic captions and the agenda"
+ },
+ "promise_updates": []
 }
