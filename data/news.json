@@ -66,6 +66,211 @@
  ],
  "stories": [
   {
+   "slug": "squamish-living-wage-2905-an-hour",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-16",
+   "head": "Squamish living wage rises to $29.05 an hour, second only to Whistler",
+   "dek": "Squamish households need $29.05 an hour for each working adult, averaged across three household types, to cover basics like rent and groceries. That is up 3.8% from last year. It is the second highest of 22 B.C. communities that set a rate this year, behind only Whistler.",
+   "gist": [
+    "Squamish's living wage, the hourly pay each working adult needs to cover basic costs, averaged across three household types, is now $29.05.",
+    "That is $10.80 more than B.C.'s minimum wage and second highest of 22 communities that worked out a rate this year.",
+    "It is not a legal requirement, and only six Squamish employers are certified as paying it.",
+    "Workers who need a car, for example to commute out of town, need even more, because the single person figure assumes no car."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Living wage",
+     "v": "$29.05 an hour"
+    },
+    {
+     "level": "mid",
+     "k": "Up this year",
+     "v": "Up $1.05 (3.8%)"
+    },
+    {
+     "level": "mid",
+     "k": "Ranking",
+     "v": "2nd of 22 B.C. communities"
+    },
+    {
+     "level": "mid",
+     "k": "B.C. minimum wage",
+     "v": "$18.25 (since June 1, 2026)"
+    },
+    {
+     "level": "mid",
+     "k": "Gap",
+     "v": "$10.80 an hour"
+    }
+   ],
+   "bars": {
+    "compare": {
+     "title": "2026 living wage in B.C. communities, dollars per hour",
+     "rows": [
+      {
+       "label": "Whistler",
+       "v": 30.5,
+       "say": "$30.50"
+      },
+      {
+       "label": "Squamish",
+       "v": 29.05,
+       "say": "$29.05",
+       "hl": true
+      },
+      {
+       "label": "Metro Vancouver",
+       "v": 28.55,
+       "say": "$28.55"
+      },
+      {
+       "label": "Greater Victoria",
+       "v": 28.2,
+       "say": "$28.20"
+      },
+      {
+       "label": "Sunshine Coast",
+       "v": 27.4,
+       "say": "$27.40"
+      },
+      {
+       "label": "Grand Forks (lowest)",
+       "v": 22.15,
+       "say": "$22.15"
+      }
+     ],
+     "note": "BC Policy Solutions 2026 living wage report, Pique Newsmagazine and CHEK News."
+    },
+    "gap": {
+     "title": "Squamish living wage vs B.C. minimum wage, 2025 and 2026, dollars per hour",
+     "rows": [
+      {
+       "label": "2025 living wage",
+       "v": 28,
+       "say": "$28.00"
+      },
+      {
+       "label": "2025 minimum wage",
+       "v": 17.85,
+       "say": "$17.85 (gap $10.15)"
+      },
+      {
+       "label": "2026 living wage",
+       "v": 29.05,
+       "say": "$29.05",
+       "hl": true
+      },
+      {
+       "label": "2026 minimum wage",
+       "v": 18.25,
+       "say": "$18.25 (gap $10.80)"
+      }
+     ],
+     "note": "Living Wage BC, Squamish Community Foundation, Pique Newsmagazine and Province of B.C. Minimum wage was $17.85 until June 1, 2026. Gaps are our arithmetic."
+    },
+    "metro": {
+     "title": "Metro Vancouver workers earning less than the living wage, percent",
+     "rows": [
+      {
+       "label": "Women",
+       "v": 40,
+       "say": "40%",
+       "hl": true
+      },
+      {
+       "label": "Men",
+       "v": 31,
+       "say": "31%"
+      },
+      {
+       "label": "Racialized workers",
+       "v": 42,
+       "say": "42%",
+       "hl": true
+      },
+      {
+       "label": "Non-racialized workers",
+       "v": 25,
+       "say": "25%"
+      }
+     ],
+     "note": "BC Policy Solutions, May 2026; no Squamish figures exist."
+    }
+   },
+   "take": "The single person rate assumes no car, so workers who drive to their jobs, especially outside Squamish, need more than $29.05 an hour to cover basics.",
+   "body": "[[glance]]\n\n## Where Squamish ranks\n\nSquamish's living wage rose 3.8% this year, a bigger jump than Whistler's 3.0% or Metro Vancouver's 2.5%, according to the [BC Policy Solutions report](https://bcpolicy.ca/wp-content/uploads/2026/11/261119-2026LivingWage.pdf). Only Whistler, at $30.50, is higher among the [22 B.C. communities](https://www.livingwagebc.ca/living_wage_report_2026) that set a rate. In 2024 Squamish was [sixth of 25](https://www.squamishchief.com/local-news/heres-the-living-wage-for-squamish-this-year-9847111). The Squamish Chief calls Squamish \"once again\" second. Squamish Voters could not confirm its 2025 rank.\n\n[[bars compare]]\nThe living wage is the hourly pay each working adult needs to cover basic costs, averaged across three household types: two parents with two children, a single parent with one child, and a single adult, [The Tyee explains](https://thetyee.ca/News/2026/12/03/Food-Costs-Metro-Vancouver-Living-Wage/). It [already counts taxes and government benefits](https://www.piquenewsmagazine.com/local-news/whistler-living-wage-tops-30-an-hour-remains-highest-in-bc-13028042). The figures come from Living Wage BC and a local report by the Squamish Community Foundation, [The Squamish Chief reported](https://www.squamishchief.com/local-news/squamish-living-wage-hits-2905-an-hour-second-highest-in-bc-13137827). In 2025 the foundation said Squamish was slightly above Metro Vancouver, [mostly because child care costs more here](https://www.squamishreporter.com/2025/11/18/squamish-living-wage-rises-to-28-per-hour-amid-rising-costs/). Coverage of this year's report does not say what drove the Squamish increase.\n\n## Living wage vs minimum wage\n\nThe Squamish rate is [$10.80 an hour more](https://www.piquenewsmagazine.com/local-news/whistler-living-wage-tops-30-an-hour-remains-highest-in-bc-13028042) than B.C.'s minimum wage. The living wage is not the law. The Province sets the minimum wage, which [rose from $17.85 to $18.25 on June 1, 2026](https://news.gov.bc.ca/releases/2026LBR0002-000191). The next change is expected June 1, 2027, [Business Examiner reports](https://businessexaminer.ca/bc-minimum-wage/).\n\n[[bars gap]]\n## Help that exists\n\nA Living Wage BC news release lists programs that ease costs:\n\n- B.C. Rental Assistance Program\n- Canadian Dental Care Plan\n- Canada Groceries and Essentials Benefit\n\nThe same release says the cut to the B.C. Climate Action Tax Credit makes life harder.\n\n## How the number has grown\n\nThe rate is 15.6% higher than in 2023, the first year the foundation made a Squamish report. It went from [$25.13 in 2023 to $26.76 in 2024](https://www.squamishchief.com/local-news/heres-the-living-wage-for-squamish-this-year-9847111) and [$28.00 in 2025](https://www.squamishfoundation.com/community/). Yearly increases are getting smaller:\n\n- 2024: up 6.5%\n- 2025: up 4.6%\n- 2026: up 3.8%\n\nThe number leaves out retirement savings, debt payments, the cost of owning a home, caring for family members other than children, and an emergency fund. In 2024 the foundation said a Squamish family of four needed [more than $91,000 a year in gross household income](https://www.squamishchief.com/local-news/squamish-community-foundation-hones-in-on-local-living-wage-9968017). In 2021, [38% of Squamish renters](https://www.squamishchief.com/local-news/squamish-community-foundation-hones-in-on-local-living-wage-9968017) spent more than 30% of their income on rent and utilities.\n\nIglika Ivanova, the report's lead author and senior economist at BC Policy Solutions, said rents have stabilized. But citing the Canada Mortgage and Housing Corporation, she said cheaper rents and empty units are mostly in new, pricier buildings. The market stays tight for families with lower incomes who need two or more bedrooms.\n\n## Who feels it most\n\n\"Squamish is gentrifying. We have people who've moved into the community who have higher incomes, but then we also have this component of the community who is really struggling to make ends meet,\" said Carol Coffey of the foundation's board.\n\n- A family of four may have to weigh child care costs against working at all.\n- A single person may not afford rent alone and may need roommates.\n- The single person figure assumes no car.\n\n\"So if you were to add in them having to have a car, which they may need for work, like especially if they're commuting outside of the community, then it's going to be more expensive for them to live,\" Coffey said.\n\nIn Metro Vancouver, more women and racialized workers earn below the living wage, [BC Policy Solutions found](https://bcpolicy.ca/2026/05/28/wage-gap/). There are no such figures for Squamish.\n\n[[bars metro]]\n## Few employers pay it\n\nSix Squamish employers are certified, the Squamish Chief reports, up from three in 2025, [according to BC Policy Solutions](https://bcpolicy.ca/wp-content/uploads/2025/11/2025-lw-Squamish.pdf). They include Blue Water Concepts, the Squamish Nation and the office of Member of the Legislative Assembly Jeremy Valeriote. Certified employers pay it to staff and contracted workers. The Nation was [certified in 2020](https://www.squamishreporter.com/2020/08/18/squamish-nation-certified-as-living-wage-employer/), raising pay for 96 employees.\n\nCoffey said provincial and federal money is needed to build affordable housing and protect older market rentals. Living Wage BC's Navdeep Singh Chhina called for provincial investment in affordable housing, public transit and child care.\n\nMore: [housing](/issues/housing/) and [jobs and economy](/issues/jobs-and-economy/).",
+   "visual": {
+    "type": "big",
+    "big": "$29.05",
+    "small": "Squamish living wage per hour"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-living-wage-hits-2905-an-hour-second-highest-in-bc-13137827"
+   ],
+   "review_scores": [
+    6.8,
+    7.4,
+    7.9,
+    7
+   ],
+   "researched": true,
+   "social": "Up 15.6% since 2023. That is how much more Squamish workers now need to earn just to cover rent, groceries and other basics.\n\nThe local living wage is $29.05 an hour, $10.80 above minimum wage and second only to Whistler among 22 B.C. communities. Only six local employers are certified as paying it. How it compares and who feels it most:",
+   "share": 4,
+   "auto": true,
+   "poll": {
+    "q": "What would do most to ease living costs for Squamish workers?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Build more affordable housing",
+      "means": "Public money would go first to new homes priced for local incomes."
+     },
+     {
+      "key": "b",
+      "label": "Protect older rental buildings",
+      "means": "Efforts would focus on keeping existing cheaper rentals from being lost."
+     },
+     {
+      "key": "c",
+      "label": "More affordable child care",
+      "means": "Families could work without child care taking most of their pay."
+     },
+     {
+      "key": "d",
+      "label": "Better public transit",
+      "means": "Workers could rely less on a car."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-living-wage-2905-an-hour.jpg",
+    "alt": "Cleveland Avenue in downtown Squamish lined with shops and parked cars, with snow-capped mountains under a clear blue sky",
+    "caption": "Downtown Squamish on Cleveland Avenue.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-living-wage-2905-an-hour-2.jpg",
+     "alt": "A stone sign reading Squamish Town Centre beside a road, with the granite cliffs of the Stawamus Chief behind",
+     "caption": "The entrance to Squamish town centre, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    },
+    {
+     "file": "/news/photos/squamish-living-wage-2905-an-hour-3.jpg",
+     "alt": "The granite face of the Stawamus Chief under cloudy skies with low mist",
+     "caption": "The Stawamus Chief in Squamish.",
+     "credit": "James Abbott, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:The_Chief,_Stawamus_Chief_Provincial_Park.jpg"
+    }
+   ],
+   "og": "squamish-living-wage-2905-an-hour.png"
+  },
+  {
    "slug": "squamish-rcmp-body-cameras-january",
    "s": "safety",
    "tier": "card",
