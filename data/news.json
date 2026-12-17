@@ -66,6 +66,70 @@
  ],
  "stories": [
   {
+   "slug": "squamish-walmart-weapons-call-false-alarm",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-17",
+   "head": "Weapons call at Squamish Walmart was a butane lighter, RCMP say",
+   "dek": "Officers took a man into custody Wednesday afternoon, Dec. 16, then released him at the scene, RCMP say.",
+   "gist": [
+    "Police went to the Walmart in Squamish on Wednesday afternoon, Dec. 16, after a weapons complaint from someone in the area.",
+    "Officers found a man who matched the description and took him into custody.",
+    "The item was later found to be a butane lighter, and police let the man go at the scene.",
+    "Police have not shared any more details about what happened."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "When",
+     "v": "Wednesday afternoon, Dec. 16"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Walmart in Squamish"
+    },
+    {
+     "level": "mid",
+     "k": "Reported weapon",
+     "v": "A butane lighter"
+    },
+    {
+     "level": "mid",
+     "k": "Outcome",
+     "v": "Man released at the scene"
+    }
+   ],
+   "take": "RCMP say the reported weapon at Walmart was a butane lighter and the man they took into custody was released at the scene.",
+   "body": "[[glance]]\n\n## What happened\n\nSquamish RCMP officers went to the local Walmart on the afternoon of Wednesday, Dec. 16. Police say they were responding to an alleged weapons complaint from someone in the area. The Squamish Chief described the call as a false alarm.\n\nPosts on local social media said officers had their weapons drawn at the store.\n\n## What police found\n\nRCMP Staff Sgt. Sascha Banks said officers found a man matching the description and took him into custody.\n\nThe reported weapon was later determined to be a butane lighter, and the man was released at the scene, Banks said.\n\nPolice did not release any other information about the incident. The Squamish Chief [reported the story](https://www.squamishchief.com/local-news/what-happened-with-the-rcmp-at-squamish-walmart-on-wednesday-13144628) on Dec. 17.\n\nFor more local police news, see our [policing and safety](/issues/policing-and-safety/) page.",
+   "visual": {
+    "type": "big",
+    "big": "Butane lighter",
+    "small": "What the reported weapon turned out to be"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/what-happened-with-the-rcmp-at-squamish-walmart-on-wednesday-13144628"
+   ],
+   "review_scores": [
+    5.3,
+    7.3,
+    7.3,
+    7.7
+   ],
+   "social": "Saw the posts about police at Walmart on Wednesday?\n\nRCMP say the reported weapon was a butane lighter, and the man they took into custody was released at the scene. Here's what police have said.",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/squamish-walmart-weapons-call-false-alarm.jpg",
+    "alt": "Main street in Squamish with snowy peaks behind",
+    "caption": "Downtown Squamish.",
+    "credit": "Damieng (English Wikipedia), CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "og": "squamish-walmart-weapons-call-false-alarm.png"
+  },
+  {
    "slug": "south-britannia-surf-park-permit",
    "s": "housing",
    "tier": "card",
