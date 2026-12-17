@@ -66,6 +66,144 @@
  ],
  "stories": [
   {
+   "slug": "garibaldi-highlands-bears-bins-petition",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-17",
+   "head": "Bears in bins and garages: Highlands petition asks council for 4 changes",
+   "dek": "Bears breaking bins, opening car doors and walking into garages pushed a Garibaldi Highlands resident to bring a petition signed by about 35 people to council on December 15. Sol Diaz Jirash asked for sturdier organics bins, more organics pickups, stronger enforcement and a trial of shared bins. Mayor Sean Easton said her points would be taken into future consideration.",
+   "gist": [
+    "A Garibaldi Highlands resident brought a petition to council on December 15, saying conflicts with bears in her neighbourhood have grown sharply in two years.",
+    "She said the garbage bins from the District's contractor, GFL Environmental, do not keep bears out well enough and draw them in.",
+    "She asked for stronger organics bins, weekly organics pickup while bears are active, tougher enforcement and a trial of big shared bins.",
+    "Council made no decision that night, and residents can call GFL at 604-892-5604 to fix a bin damaged by wildlife."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Petition",
+     "v": "About 35 signers, Dec 15"
+    },
+    {
+     "level": "mid",
+     "k": "Bears killed in town",
+     "v": "2 reported (Stong's, Bailey St)"
+    },
+    {
+     "level": "mid",
+     "k": "Weekly organics",
+     "v": "End of April to end of October"
+    },
+    {
+     "level": "mid",
+     "k": "Fall and winter",
+     "v": "Organics every other week"
+    },
+    {
+     "level": "mid",
+     "k": "Bylaw tickets",
+     "v": "90 issued (CBC, Sept 2026)"
+    }
+   ],
+   "bars": {
+    "tickets": {
+     "title": "Wildlife attractant bylaw ticket fines, in dollars",
+     "rows": [
+      {
+       "label": "Lowest ticket",
+       "v": 230,
+       "say": "$230",
+       "hl": true
+      },
+      {
+       "label": "Highest ticket",
+       "v": 500,
+       "say": "$500",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Reporter, Jan 22, 2021."
+    },
+    "court": {
+     "title": "Wildlife attractant bylaw fines if convicted in court, in dollars",
+     "rows": [
+      {
+       "label": "Lowest court fine",
+       "v": 5000,
+       "say": "$5,000"
+      },
+      {
+       "label": "Highest court fine",
+       "v": 50000,
+       "say": "$50,000"
+      }
+     ],
+     "note": "District of Squamish news release."
+    }
+   },
+   "take": "If wildlife damages your garbage or organics bin, call GFL at 604-892-5604 for a free repair or replacement.",
+   "body": "[[glance]]\n\n## The four changes she asked for\n\nSol Diaz Jirash, who lives in Holborn Garibaldi Highlands, told council at its [December 15 regular meeting](/meetings/2026-12-15-regular/) that residents have reached a tipping point with local bears. She spoke for the roughly 35 people who signed her petition. She asked for:\n\n- Organics bins that do a better job of keeping bears out\n- Weekly organics pickup for as long as bears are active\n- Stronger enforcement of existing garbage rules\n- A trial of large, heavy duty shared bins that bears cannot open, in neighbourhoods with repeated conflicts\n\nBear in your bin? See \"What you can do now\" below.\n\nWhen her family moved in five years ago, she said, there were few homes and \"we saw bears where they belong, in the forest.\" In the past two years, conflicts have risen sharply. She said the garbage bins supplied through GFL are \"not sufficiently bear-resistant\" and are \"effectively an invitation.\" Her request itself was for better organics bins. She described bears breaking bins, opening car doors, entering garages and walking streets in daylight while children play. Some residents carry bear spray and bear bangers, she said, and some have faced bylaw concerns for using bangers.\n\n## What you can do now\n\n- Keep both locks on your organics bin locked except on the morning of pickup ([District curbside page](https://squamish.ca/home-and-property/recycling-and-waste-management/residential-garbage-and-waste-collection/)).\n- Bin damaged by wildlife: call GFL at 604-892-5604 for a free repair or replacement ([District FAQ](https://squamish.ca/home-and-property/recycling-and-waste-management/frequently-asked-questions/)).\n- Garbage rule breaking: call the District Bylaw Office at 604-815-5067.\n- Wildlife conflicts that threaten public safety: call the RAPP line at 1-877-952-7277 ([Squamish Chief](https://www.squamishchief.com/local-news/new-organization-aims-to-reduce-human-bear-conflicts-in-squamish-13125551)).\n\n## How bins, pickup and rules work now\n\n- Organics are picked up weekly from the end of April to the end of October, and every other week in fall and winter ([District FAQ](https://squamish.ca/home-and-property/garbage-and-waste/frequently-asked-questions)).\n- Organics bins have a wildlife resistant locking system ([District curbside page](https://squamish.ca/home-and-property/recycling-and-waste-management/residential-garbage-and-waste-collection/)).\n- Council awarded GFL a collection contract worth $1.35 million a year, plus GST, for five years. It allowed for possible trial testing of better bins. Garbage bins were capped at 35 and 65 gallons because wildlife broke open 95 gallon bins ([Squamish Chief, about 2020](https://www.squamishchief.com/news/local-news/council-cut-gfl-nabs-multi-million-squamish-garbage-collection-contract-1.24114012)). We could not find whether that contract was renewed, extended or retendered.\n- In 2021 the District said staff and GFL had tested several brands of bear resistant bins and the current ones were the best they found. It said other bins would add costs passed on to residents through solid waste utility fees. It also said it had budget set aside for a review of the collection system in 2023, and that new multifamily buildings use a centralized, wildlife resistant enclosure ([Squamish Chief, 2021](https://www.squamishchief.com/local-news/how-can-we-better-coexist-with-squamish-bears-so-they-arent-getting-killed-4776731)). We did not find what that review concluded.\n\nThe rules are in Wildlife Attractant Bylaw No. 2781, 2020. Ticket fines were raised to $230 to $500 ([Squamish Reporter](https://www.squamishreporter.com/2021/01/22/district-raises-fines-for-bylaw-infractions/)).\n\n[[bars tickets]]\nIf convicted in court, the fine can be $5,000 to $50,000 ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/district-of-squamish-wildlife-attractant-bylaw-update-aims-to-eliminate-wildlife-attractants-through-stricter-guidelines-and-simplified-language/)).\n\n[[bars court]]\nIn Squamish, 90 tickets have been issued under the bylaw ([CBC News](https://www.cbc.ca/news/canada/british-columbia/zombie-scaring-bears-from-squamish-garbage-bin-9.7358769)). The District says it runs a range of education, outreach, operational and compliance initiatives, takes an education first approach, and usually saves formal enforcement for repeat or serious violations. On September 25, 2010, Squamish became the second community in B.C. to receive Bear Smart accreditation ([District of Squamish](https://squamish.ca/home-and-property/wildlife)).\n\n## Elsewhere in Squamish this year\n\n- September 17: a black bear entered Stong's Market downtown and was killed by officers ([CBC](https://www.cbc.ca/news/canada/british-columbia/zombie-scaring-bears-from-squamish-garbage-bin-9.7358769)).\n- October 13: conservation officers warned of bears breaking into garages and trying to get into homes and vehicles ([Squamish Chief](https://www.squamishchief.com/local-news/conservation-officers-warn-of-increased-bear-activity-in-squamish-12888672)).\n- October 29: officers killed a bear near Bailey Street after seeing it getting into garbage ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-bear-with-extensive-conflict-history-destroyed-12958680)).\n\n## What council heard and what comes next\n\n\"Destroying bears because our waste management system is failing is not an acceptable long-term solution,\" she said. \"We recently elected our mayor and council. You now have an opportunity to demonstrate that development and environmental protection do not have to be at war with each other.\"\n\nAs usual with [presentations to council](/how-council-works/), council made no decision. [Mayor Sean Easton](/council/sean-easton/) said her points would be taken into future consideration: \"Please keep up the work and stay connected.\"\n\nWhat we don't know: whether staff will report back, when the petition returns to council, what the four changes would cost, and what the bylaw says about bear bangers.\n\nThe new Squamish Bear Alliance plans to launch in earnest in January, with door to door outreach in hot spots and fruit gleaning ([Squamish Chief, Dec 12](https://www.squamishchief.com/local-news/new-organization-aims-to-reduce-human-bear-conflicts-in-squamish-13125551); [squamishbears.ca](https://squamishbears.ca)). Watch the presentation from the 11:19 mark through the [Squamish Chief story](https://www.squamishchief.com/local-news/squamish-resident-appeals-to-council-to-act-on-human-bear-conflicts-13141119). More: [climate and environment](/issues/climate-and-environment/), [growth and development](/issues/growth-and-development/), [have your say](/have-your-say/).",
+   "visual": {
+    "type": "big",
+    "big": "35",
+    "small": "About 35 people signed the petition"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-resident-appeals-to-council-to-act-on-human-bear-conflicts-13141119"
+   ],
+   "review_scores": [
+    6.5,
+    6.7,
+    6.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "A Garibaldi Highlands resident told council Tuesday that bears are breaking bins, opening car doors and walking into garages.\n\nAbout 35 neighbours signed her petition. Here are the four changes they want, how bins and pickup work now, and what the District said in 2021 about who pays:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "garibaldi-highlands"
+   ],
+   "poll": {
+    "q": "What should Squamish do first about bears getting into garbage?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Stronger organics bins",
+      "means": "Homes would get sturdier organics bins; in 2021 the District said other bins would raise utility fees."
+     },
+     {
+      "key": "b",
+      "label": "Weekly organics pickup in bear season",
+      "means": "Organics would be collected weekly for more of the year, at a cost not yet known."
+     },
+     {
+      "key": "c",
+      "label": "Enforce the garbage rules more",
+      "means": "More tickets and follow up for unsecured garbage, at a cost not yet known."
+     },
+     {
+      "key": "d",
+      "label": "Shared heavy duty bins in hot spots",
+      "means": "Large shared bins would be tried in problem neighbourhoods, at a cost not yet known."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/garibaldi-highlands-bears-bins-petition.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "garibaldi-highlands-bears-bins-petition.png",
+   "checked_meetings": [
+    "2026-12-15-regular@2026-12-16T20:55:11.050Z"
+   ]
+  },
+  {
    "slug": "budget-town-hall-cuts",
    "s": "council",
    "tier": "card",
