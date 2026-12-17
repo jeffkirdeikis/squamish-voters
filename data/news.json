@@ -66,6 +66,76 @@
  ],
  "stories": [
   {
+   "slug": "missing-man-yuvraj-singh-squamish",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-17",
+   "head": "Missing: Yuvraj Singh, 20, last seen near Carson Place in Squamish",
+   "dek": "Squamish RCMP are asking for help finding Yuvraj Singh, 20. He was last seen walking near École Les Aiglons on Carson Place at 10:32 a.m. Wednesday, Dec. 16. Anyone with information can call 604-892-6100.",
+   "gist": [
+    "Police in Squamish are looking for a missing man named Yuvraj Singh, who is 20.",
+    "He was last seen walking near École Les Aiglons on Carson Place at 10:32 a.m. on Wednesday, Dec. 16.",
+    "He is a South Asian man with black hair and brown eyes, about 6 feet 3 inches tall, in blue jeans, a white shirt, a black hoodie, hat and backpack.",
+    "If you saw him or know where he is, call Squamish RCMP at 604-892-6100."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Who",
+     "v": "Yuvraj Singh, 20"
+    },
+    {
+     "level": "mid",
+     "k": "Last seen",
+     "v": "Wed. Dec. 16, 10:32 a.m., Carson Place"
+    },
+    {
+     "level": "mid",
+     "k": "Looks",
+     "v": "South Asian, black hair, brown eyes"
+    },
+    {
+     "level": "mid",
+     "k": "Height, weight",
+     "v": "6 ft 3 in (190 cm), 232 lbs (105 kg)"
+    },
+    {
+     "level": "mid",
+     "k": "Wearing",
+     "v": "Black hoodie, hat, backpack; blue jeans, white shirt"
+    }
+   ],
+   "take": "If you were near Carson Place at 10:32 a.m. on Dec. 16 or know where Yuvraj Singh is, call Squamish RCMP at 604-892-6100.",
+   "body": "[[glance]]\n\n**Note:** We will update this story and remove his name and description once police say he has been found.\n\n## How to help\n\n- If you were near Carson Place at 10:32 a.m. on Dec. 16, saw him, or know anything about where he might be, call Squamish RCMP at 604-892-6100\n- This appeal names only the Squamish RCMP number. Crime Stoppers also runs a general tip line at 1-800-222-8477, which [earlier Squamish appeals](https://www.nsnews.com/bc-news/police-seek-help-to-find-missing-indigenous-male-7044385) have listed\n\n## Who police are looking for\n\nSquamish RCMP (police) are looking for Yuvraj Singh, 20, according to a police appeal [reported by The Squamish Chief](https://www.squamishchief.com/local-news/squamish-police-search-for-missing-man-13145344) on Dec. 17. The [Indo-Canadian Voice](https://voiceonline.com/squamish-rcmp-seek-public-help-in-locating-yuvraj-singh/) shared the same details.\n\nHe was last seen walking near École Les Aiglons on Carson Place. Police gave the school only as a landmark for where he was last seen. [École Les Aiglons](https://aiglons.csf.bc.ca/) is the French language public school on Carson Place.\n\nPolice describe him this way:\n\n- South Asian man, 20 years old\n- 6 feet 3 inches tall ([about 190 cm](https://voiceonline.com/squamish-rcmp-seek-public-help-in-locating-yuvraj-singh/))\n- 232 pounds ([about 105 kg](https://voiceonline.com/squamish-rcmp-seek-public-help-in-locating-yuvraj-singh/))\n- Black hair and brown eyes\n\nWhen he was last seen, he had on:\n\n- Blue jeans\n- A white shirt\n- A black hoodie\n- A black hat\n- A black backpack\n\n## What police have not said\n\nThe appeal does not say where he lives, who reported him missing, or whether police have concerns for his health or safety. No police file number was given, and the appeal does not say whether search and rescue is involved.\n\n## Two earlier Squamish cases\n\nNeither case is connected to this one.\n\n- A man reported missing Dec. 20, 2022, was [found safe by Dec. 22](https://www.nsnews.com/local-news/have-you-seen-this-missing-squamish-man-6278241).\n- A man reported missing in February 2026 was [located April 30, 2026](https://www.piquenewsmagazine.com/local-news/update-rcmp-no-longer-looking-for-man-reported-missing-12212966).\n\nMore local police news is on our [policing and safety page](/issues/policing-and-safety/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec. 16",
+    "small": "Last seen, 10:32 a.m."
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-police-search-for-missing-man-13145344"
+   ],
+   "review_scores": [
+    7.2,
+    7.6,
+    7.7,
+    7.8
+   ],
+   "researched": true,
+   "social": "Were you near Carson Place in Squamish on Wednesday morning? Police are hoping someone saw a missing young man walking there.\n\nSquamish RCMP are searching for Yuvraj Singh, 20, last seen at 10:32 a.m. Dec. 16 near École Les Aiglons. He was wearing a black hoodie, black hat, black backpack, blue jeans and a white shirt. If you saw him, call Squamish RCMP at 604-892-6100. His full description:",
+   "share": 4,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/missing-man-yuvraj-singh-squamish.jpg",
+    "alt": "Main street in Squamish with snowy peaks behind",
+    "caption": "Downtown Squamish.",
+    "credit": "Damieng (English Wikipedia), CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "og": "missing-man-yuvraj-singh-squamish.png"
+  },
+  {
    "slug": "squamish-walmart-weapons-call-false-alarm",
    "s": "safety",
    "tier": "card",
