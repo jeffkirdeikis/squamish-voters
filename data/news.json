@@ -66,6 +66,70 @@
  ],
  "stories": [
   {
+   "slug": "library-bear-story-kit-dec-20",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-17",
+   "head": "Busy bears and visiting grandparents inspire library story kit, out Dec 20",
+   "dek": "Children's Programming Specialist Erika and her mom, Sally, wrote this year's take-home story kit for the Squamish Public Library. Kits can be picked up at the library starting December 20, while supplies last.",
+   "gist": [
+    "Erika, the library's Children's Programming Specialist, and her mom, Sally, wrote this year's take-home story kit.",
+    "The story was inspired by Squamish's busy bears and grandparents visiting from out of town.",
+    "The library has not said what a kit contains or how many there are.",
+    "Kits can be picked up at the Squamish Public Library starting December 20, while supplies last."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Pick up from",
+     "v": "Sunday, December 20"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Squamish Public Library"
+    },
+    {
+     "level": "mid",
+     "k": "Written by",
+     "v": "Erika and her mom, Sally"
+    },
+    {
+     "level": "mid",
+     "k": "Supply",
+     "v": "While supplies last"
+    }
+   ],
+   "take": "Story kits are available for pick up at the Squamish Public Library starting Sunday, December 20, while supplies last.",
+   "body": "[[glance]]\n\n## What it is\n\nThis year's take-home story kit from the Squamish Public Library was written by Erika, the library's Children's Programming Specialist, and her mom, Sally.\n\nThe library says the story was inspired by Squamish's busy bears and grandparents visiting from out of town.\n\n## What we don't know yet\n\nThe library has not described what a kit contains. It also has not said:\n\n- what ages the kits suit\n- whether there is a cost\n- how many kits there are\n\nIf you want to know more before you go, contact the library through its website.\n\n## Picking one up\n\n- **Starts:** Sunday, December 20\n- **Where:** Squamish Public Library\n- **Supply:** while supplies last, so kits may run out\n\nCheck the library's hours at [squamishlibrary.ca](https://www.squamishlibrary.ca/) before you go.\n\nBears have been in the news in Squamish this month, from a Garibaldi Highlands petition to council to a new group of residents working to keep bears from being killed. This story kit brings the same local animals to families at home.",
+   "visual": {
+    "type": "big",
+    "big": "Dec 20",
+    "small": "Pick up starts"
+   },
+   "src": [
+    "Squamish Public Library",
+    "https://www.squamishlibrary.ca/"
+   ],
+   "review_scores": [
+    5.3,
+    6.8,
+    6.2,
+    6
+   ],
+   "social": "Got grandparents coming to town, or kids who love Squamish's busy bears?\n\nThe library's new take-home story kit, written by Children's Programming Specialist Erika and her mom, Sally, is inspired by both. Pick up starts Sunday, Dec 20, while supplies last.",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/library-bear-story-kit-dec-20.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "library-bear-story-kit-dec-20.png"
+  },
+  {
    "slug": "missing-man-yuvraj-singh-squamish",
    "s": "safety",
    "tier": "card",
