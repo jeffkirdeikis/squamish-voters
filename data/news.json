@@ -66,6 +66,173 @@
  ],
  "stories": [
   {
+   "slug": "south-britannia-surf-park-permit",
+   "s": "housing",
+   "tier": "card",
+   "date": "2026-12-17",
+   "head": "South Britannia surf park wins approval. Here's what gets built first",
+   "dek": "A year round surf lagoon at South Britannia, south of Squamish, won regional district permit approval on December 16. Conditions must be met before the permit is issued. Work is expected from 2027 to 2029.",
+   "gist": [
+    "The regional district board approved a building permit on December 16 for the first part of South Britannia, a surf lagoon with shops and a cafe.",
+    "The full plan could bring up to 1,050 homes and an estimated 2,500 to 3,000 people, so board members asked about schools, hospitals, the highway and water.",
+    "The developer must meet conditions, like applying separately for 20 worker homes, before the permit is handed over.",
+    "Work is expected to start in 2027 and finish around 2029, and the park cannot open until water and sewer lines reach North Britannia."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Approved",
+     "v": "Dec 16, 2026, not yet issued"
+    },
+    {
+     "level": "mid",
+     "k": "Site",
+     "v": "53 hectares at Minaty Bay"
+    },
+    {
+     "level": "mid",
+     "k": "Full plan",
+     "v": "Up to 1,050 homes, est. 2,500 to 3,000 people"
+    },
+    {
+     "level": "mid",
+     "k": "Timeline",
+     "v": "Start moved 2026 to 2027; 2029 finish holds"
+    },
+    {
+     "level": "mid",
+     "k": "Landscaping deposit",
+     "v": "$583,624 (recommended)"
+    }
+   ],
+   "bars": {
+    "buildings": {
+     "title": "Phase 1 surf park spaces, in square metres",
+     "rows": [
+      {
+       "label": "Retail, food and meeting building",
+       "v": 1377,
+       "say": "1,377 sq m"
+      },
+      {
+       "label": "Viewing deck and bar",
+       "v": 1124,
+       "say": "1,124 sq m"
+      },
+      {
+       "label": "Surf academy",
+       "v": 827,
+       "say": "827 sq m"
+      },
+      {
+       "label": "Ground floor cafe",
+       "v": 168,
+       "say": "168 sq m"
+      }
+     ],
+     "note": "Source: The Squamish Chief, from the Phase 1 permit application. In square feet: 14,822 (retail), 12,100 (deck), 8,902 (academy), 1,808 (cafe)."
+    },
+    "homes": {
+     "title": "Homes planned for all of South Britannia, number of units",
+     "rows": [
+      {
+       "label": "Market homes",
+       "v": 900,
+       "say": "900"
+      },
+      {
+       "label": "Rental and affordable apartments",
+       "v": 150,
+       "say": "150",
+       "hl": true
+      },
+      {
+       "label": "Workforce units",
+       "v": 20,
+       "say": "20"
+      }
+     ],
+     "note": "Source: Connect CRE (market and rental split); The Squamish Chief (20 workforce units, which need their own permit application). The Chief says at least 150 units will be affordable."
+    },
+    "land": {
+     "title": "South Britannia land, in hectares",
+     "rows": [
+      {
+       "label": "Whole site",
+       "v": 53,
+       "say": "53 ha"
+      },
+      {
+       "label": "Regional park",
+       "v": 5,
+       "say": "5 ha"
+      },
+      {
+       "label": "Surf lagoon",
+       "v": 2,
+       "say": "about 2 ha",
+       "hl": true
+      }
+     ],
+     "note": "Source: The Squamish Chief. Other reports give the lagoon as 5.7 or 7 acres."
+    }
+   },
+   "take": "The surf park's Phase 1 permit is approved but will only be issued once Tiger Bay meets its conditions, and the park cannot open until water and sewer lines connect to North Britannia.",
+   "body": "[[glance]]\n\n## What gets built first\n\nOn December 16 the Squamish-Lillooet Regional District board approved a development permit for Phase 1 of South Britannia, the surf park, as [The Squamish Chief reported](https://www.squamishchief.com/local-news/canadas-first-purpose-built-surf-park-moves-forward-with-new-permit-13141273). Phase 1 includes:\n\n- A heart shaped surf lagoon, open all year\n- A surf academy with coaching space and change rooms\n- A building for shops, food and drink, meeting rooms and staff\n- A small cafe with a large viewing deck and bar above\n- Two parking lots with 318 spaces, plus bike racks, outdoor seating and small utility structures\n\n[[bars buildings]]\nBuildings will use black or charcoal metal panels and siding, honey or natural wood, and glass. Gardens will be mostly native plants, with rain gardens for runoff and low level lighting that meets dark sky rules.\n\n## Why it matters\n\nPlanning consultant Eric Vance estimated 2,500 to 3,000 people, but said \"we don't know for sure.\" Area A director John Courchesne asked what that means for schools, hospitals and the highway. The whole community would rely on one aquifer under the site, with \"no Plan B,\" but Vance said years of studies found there will be enough water.\n\nThe 53 hectare (132 acre) site is a former gravel pit beside Minaty Bay, about [14 kilometres south of Squamish](https://www.connectcre.ca/stories/tigerbay-files-plans-for-britannia-beach-surf-park/) in [Electoral Area D](https://www.slrd.bc.ca/planning-building/planning-services/current-projects-applications), not the District of Squamish. The full plan includes up to 1,050 homes, with at least 150 affordable, plus 20 workforce units, shops, tourist rooms, an elementary school site, a community centre, a sports field, a five hectare regional park, a transit hub, and bike and walking routes. Connect CRE reports the homes as [900 market homes and 150 rental and affordable apartments](https://www.connectcre.ca/stories/tigerbay-files-plans-for-britannia-beach-surf-park/).\n\n[[bars homes]]\n## Questions at the table\n\n\"Do you have a number of the anticipated increase in population from this area, and what the impacts might be on facilities like schools and hospitals, and the Sea to Sky Highway to boot?\" Courchesne asked. Vance said no one knows whether the school gets built until they see the actual demand. The projections went to the school district, Vancouver Coastal Health and the transportation ministry for traffic models. Claire Dewar, general manager of planning and development services, said the developer must build the transit hub in Phase 2, while transit service is part of a wider regional discussion. See [transit and Highway 99](/issues/transit-and-highway-99/).\n\nArea D director Paula de Jong asked about water. A [2023 staff report](https://www.slrd.bc.ca/sites/default/files/pdfs/planning/staff-reports/20230726%20Tiger%20Bay%202nd%20reading.pdf) warned the aquifer could be drawn down far enough for ocean water to enter, but Vance said studies found enough water in the long run. A [Chief street survey](https://www.squamishchief.com/local-news/watch-what-sea-to-sky-locals-say-about-the-britannia-beach-surf-park-12666623) found mostly positive views, with worries about highway traffic.\n\n## Conditions before the permit is issued\n\nTiger Bay Development Corp. must apply separately for the 20 workforce units. It must also ask BC Hydro for power for electric vehicle chargers within three months of the next substation upgrade, because the North Britannia substation has [power for the surf park but none to spare](https://www.squamishreporter.com/2026/12/14/south-britannia-surf-park-development-permit/) for chargers or Phase 2. Staff also recommended, [the Reporter says](https://www.squamishreporter.com/2026/12/14/south-britannia-surf-park-development-permit/):\n\n- $583,624 in landscaping security, money held to make sure the landscaping gets done\n- A covenant on the land title so the regional district is not held liable for flooding\n\nThe park [cannot open until water and sewer lines connect](https://www.squamishreporter.com/2026/12/14/south-britannia-surf-park-development-permit/) to North Britannia. Surf cabins and wellness space [need a further permit](https://www.connectcre.ca/stories/tigerbay-files-plans-for-britannia-beach-surf-park/).\n\nThe lagoon is two hectares in the Chief, [5.7 acres](https://www.squamishreporter.com/2026/12/14/south-britannia-surf-park-development-permit/) in the Reporter and [seven acres](https://www.connectcre.ca/stories/tigerbay-files-plans-for-britannia-beach-surf-park/) in Connect CRE. The Chief calls it Canada's first; [2025 coverage](https://www.squamishchief.com/local-news/slrd-greenlights-south-britannia-surf-park-and-master-planned-community-after-years-long-review-10868846) said first in B.C. The developer estimates surfing at [$80 to $120 an hour](https://www.theregional.com/development-permit-submitted-for-south-britannia-surf-park).\n\n[[bars land]]\n## Timeline and how to follow\n\n- Dec 2021: rezoning [first reading](https://www.piquenewsmagazine.com/local-news/slrd-delays-proposed-south-britannia-surf-park-7232493)\n- Dec 2023: [third reading](https://www.squamishchief.com/local-news/slrd-greenlights-south-britannia-surf-park-and-master-planned-community-after-years-long-review-10868846)\n- May 28, 2025: [master plan final approval](https://www.squamishchief.com/local-news/slrd-greenlights-south-britannia-surf-park-and-master-planned-community-after-years-long-review-10868846)\n- July 24, 2026: [permit application](https://www.theregional.com/development-permit-submitted-for-south-britannia-surf-park)\n- Dec 16, 2026: permit approved\n- 2027: work starts, [a year later than planned](https://www.squamishchief.com/local-news/slrd-greenlights-south-britannia-surf-park-and-master-planned-community-after-years-long-review-10868846); 2029 finish unchanged\n- [From 2030](https://www.theregional.com/development-permit-submitted-for-south-britannia-surf-park): Phase 2, needing a [housing agreement bylaw](https://www.piquenewsmagazine.com/local-news/slrd-delays-proposed-south-britannia-surf-park-7232493)\n\nFollow the file on the [regional district's current projects page](https://www.slrd.bc.ca/planning-building/planning-services/current-projects-applications). We could not find a public comment period or the Squamish Nation's position on the project.",
+   "visual": {
+    "type": "big",
+    "big": "2027",
+    "small": "Construction expected to start"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/canadas-first-purpose-built-surf-park-moves-forward-with-new-permit-13141273"
+   ],
+   "review_scores": [
+    6.6,
+    6.8,
+    6.9,
+    6.8
+   ],
+   "researched": true,
+   "social": "A year round surf lagoon about 14 kilometres south of Squamish, at South Britannia, won regional district approval on December 16. The developer estimates surfing will cost $80 to $120 an hour.\n\nThe full plan could bring up to 1,050 homes, all on one aquifer with \"no Plan B,\" but studies found enough water, the planner said. What gets built first and what still has to happen:",
+   "share": 4,
+   "auto": true,
+   "poll": {
+    "q": "How do you feel about the South Britannia surf park and community?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Good for the area as planned",
+      "means": "The project goes ahead in phases as approved."
+     },
+     {
+      "key": "b",
+      "label": "Fine, but services must come first",
+      "means": "Schools, transit and highway capacity would need to keep pace with each phase."
+     },
+     {
+      "key": "c",
+      "label": "Too big for the corridor",
+      "means": "A smaller community would put less demand on roads, water and services."
+     },
+     {
+      "key": "d",
+      "label": "Want the homes, not the surf park",
+      "means": "Housing would be the priority over tourist attractions."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/south-britannia-surf-park-permit.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "south-britannia-surf-park-permit.png"
+  },
+  {
    "slug": "garibaldi-highlands-bears-bins-petition",
    "s": "council",
    "tier": "card",
