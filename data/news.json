@@ -66,6 +66,336 @@
  ],
  "stories": [
   {
+   "slug": "business-licence-renewals-due-dec-31",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-18",
+   "head": "Business owners: renew your 2027 licence before Dec. 31. Here's how to pay",
+   "dek": "Holiday closures leave seven weekdays to renew at the counter, and the last is Wednesday, Dec. 30. Municipal Hall is closed Dec. 25 and 28. All 2027 business licence renewal notices have been mailed, and every licence must be renewed before December 31, 2026, whether you pay online or in person.",
+   "gist": [
+    "All 2027 business licence renewals in Squamish are due before December 31, 2026, online or in person.",
+    "If your notice is missing the account number or access code, email businesslicence@squamish.ca and allow 24 to 48 hours for a reply.",
+    "You can pay in person on weekdays at Municipal Hall or the Building Department, and the last weekday is December 30.",
+    "Municipal Hall is closed December 25 and 28, and the District no longer takes credit card payments over the phone."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Deadline",
+     "v": "Before Dec. 31, online or in person"
+    },
+    {
+     "level": "mid",
+     "k": "Last day in person",
+     "v": "Wednesday, Dec. 30"
+    },
+    {
+     "level": "mid",
+     "k": "Days left in person",
+     "v": "7, including today (our count)"
+    },
+    {
+     "level": "mid",
+     "k": "Need a code?",
+     "v": "Email by Mon. Dec. 28 (our arithmetic)"
+    },
+    {
+     "level": "mid",
+     "k": "Hall closed",
+     "v": "Dec. 25 and Dec. 28"
+    }
+   ],
+   "bars": {
+    "days": {
+     "title": "Weekdays left to pay in person before Dec. 31",
+     "rows": [
+      {
+       "label": "Today, Fri. Dec. 18",
+       "v": 1,
+       "say": "1 day"
+      },
+      {
+       "label": "Dec. 21 to 24",
+       "v": 4,
+       "say": "4 days"
+      },
+      {
+       "label": "Dec. 29 and 30",
+       "v": 2,
+       "say": "2 days",
+       "hl": true
+      }
+     ],
+     "note": "District of Squamish E-News, Dec. 18, 2026. Counts regular weekday hours and the Municipal Hall closures; the notice does not say whether the Building Department keeps the same days (our arithmetic)."
+    }
+   },
+   "take": "Business owners have until Wednesday, Dec. 30 to renew online or at the counter, and anyone still waiting on an access code should email by Monday, Dec. 28, since a 48 hour wait after that can run past Dec. 30 (our arithmetic).",
+   "body": "[[glance]]\n\n## What you need to do\n\nThe District of Squamish has mailed all 2027 business licence renewal notices. Every licence must be renewed before December 31, 2026. That deadline applies to online payment too, so the last day to pay online is also Wednesday, December 30. Do not plan to pay online on December 31.\n\n**Missing your account number or access code?** Email [businesslicence@squamish.ca](mailto:businesslicence@squamish.ca). The District says to allow 24 to 48 hours to receive your code. If you email after Monday, Dec. 28, a 48 hour wait can run past Wednesday, Dec. 30 (our arithmetic).\n\n## Fewer days to pay in person\n\nMunicipal Hall will be closed on Friday, December 25 and Monday, December 28. Based on regular Monday to Friday hours and those closures, that leaves 7 days to pay in person before December 31, including today (our count):\n\n- Today, Friday, December 18\n- Monday, December 21, to Thursday, December 24\n- Tuesday, December 29, and Wednesday, December 30\n\n[[bars days]]\nThe notice gives closure dates for Municipal Hall only. It does not say whether the Building Department keeps the same days.\n\n## How to pay\n\n**Online:** Go to [squamish.ca/payonline](https://squamish.ca/payonline). You will need the account number and access code printed on your renewal notice.\n\n**In person:**\n\n- Municipal Hall, 37955 Second Avenue, or the Building Department\n- The notice does not give a separate address for the Building Department\n- 8:30 a.m. to 4:30 p.m., Monday to Friday\n- Visa, Mastercard, debit or cheque\n\n**Not by phone:** The District no longer accepts credit card payments over the phone.\n\n## What the notice does not say\n\nThe notice does not say what happens to late renewals.\n\nThe notice comes from the District's December 18 [E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/). For more on local business, see our [jobs and economy page](/issues/jobs-and-economy/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 30",
+    "small": "Last weekday to pay in person"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    7,
+    7.8,
+    7.8,
+    7.2
+   ],
+   "social": "Run a business in Squamish? Your 2027 licence has to be renewed before Dec. 31, and the holidays cut the days you can pay at the counter. The last weekday to pay in person is Wednesday, Dec. 30.\n\nMunicipal Hall is closed Dec. 25 and 28, and the District no longer takes credit cards by phone. Here is what you need to pay online or in person.",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/business-licence-renewals-due-dec-31.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "business-licence-renewals-due-dec-31.png"
+  },
+  {
+   "slug": "coco-bearded-collie-squamish-dog-pound",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-18",
+   "head": "Coco, a young black bearded collie, is up for adoption in Squamish",
+   "dek": "Coco, a young black bearded collie, is looking for her forever home. She is the newest arrival at the District of Squamish Dog Pound and is about 1 to 2 years old.",
+   "gist": [
+    "Coco is the newest arrival at the District of Squamish Dog Pound.",
+    "She is a black bearded collie, about 1 to 2 years old.",
+    "She is a young, food motivated, energetic puppy who needs a forever home.",
+    "Questions go to District bylaw at 604.815.5067 or bylaw@squamish.ca."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Who",
+     "v": "Coco, black bearded collie"
+    },
+    {
+     "level": "mid",
+     "k": "Age",
+     "v": "About 1 to 2 years"
+    },
+    {
+     "level": "mid",
+     "k": "Personality",
+     "v": "Food motivated, energetic"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "District of Squamish Dog Pound"
+    },
+    {
+     "level": "mid",
+     "k": "Contact",
+     "v": "604.815.5067, bylaw@squamish.ca"
+    }
+   ],
+   "take": "Questions about adopting Coco go to District bylaw at 604.815.5067 or bylaw@squamish.ca.",
+   "body": "[[glance]]\n\n## Meet Coco\n\nCoco is the newest dog at the District of Squamish Dog Pound. She is looking for her forever home.\n\n- Breed: black bearded collie\n- Age: about 1 to 2 years old\n- Personality: a young, food motivated, energetic puppy\n\nShe is the only dog named in the District's notice, which describes her as the pound's newest resident.\n\n## How to ask about adopting her\n\nQuestions about Coco go to District bylaw:\n\n- Phone: 604.815.5067\n- Email: bylaw@squamish.ca\n\nThe District of Squamish shared Coco's story in its December 18 [E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/).",
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.2,
+    7,
+    6.7,
+    7.8
+   ],
+   "social": "Food motivated, full of energy and about 1 to 2 years old: Coco is looking for her forever home.\n\nThe black bearded collie is the newest arrival at the District of Squamish Dog Pound. Questions: District bylaw, 604.815.5067 or bylaw@squamish.ca.",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/coco-bearded-collie-squamish-dog-pound.jpg",
+    "alt": "A long-haired fawn and white bearded collie standing on a paved path beside grass",
+    "caption": "A bearded collie, the breed of Coco (not Coco herself).",
+    "credit": "marbla123, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Bearded_Collie.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/coco-bearded-collie-squamish-dog-pound-2.jpg",
+     "alt": "Close-up of a shaggy light-coloured bearded collie's face with its tongue out against a green lawn",
+     "caption": "Close-up of a bearded collie's shaggy coat (not Coco).",
+     "credit": "John Haslam, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Bearded_Collie_portrait.jpg"
+    }
+   ],
+   "og": "coco-bearded-collie-squamish-dog-pound.png"
+  },
+  {
+   "slug": "holiday-curbside-pickup-dec-26-jan-2",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-18",
+   "head": "Holiday bin pickup moves to Saturdays: Dec. 26 and Jan. 2",
+   "dek": "Recycling and organics move from Christmas Day to Dec. 26; garbage moves from New Year's Day to Jan. 2. From the District's Dec. 18 E-News.",
+   "gist": [
+    "Christmas Day and New Year's Day both fall on Fridays, a regular pickup day.",
+    "If your recycling and organics are normally picked up on Christmas Day, they will be picked up Saturday, Dec. 26 instead.",
+    "If your garbage is normally picked up on New Year's Day, it will be picked up Saturday, Jan. 2 instead.",
+    "You can sign up for the pickup schedule and electronic reminders on the District of Squamish website."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Sat., Dec. 26",
+     "v": "Recycling and organics (Christmas Day pickup)"
+    },
+    {
+     "level": "mid",
+     "k": "Sat., Jan. 2",
+     "v": "Garbage (New Year's Day pickup)"
+    },
+    {
+     "level": "mid",
+     "k": "Reminders",
+     "v": "squamish.ca/curbside-collection"
+    }
+   ],
+   "take": "If your regular pickup falls on Dec. 25 or Jan. 1, put your bins out on the Saturday after instead: Dec. 26 for recycling and organics, Jan. 2 for garbage.",
+   "body": "[[glance]]\n\n## What changes\n\nChristmas Day recycling and organics pickup and New Year's Day garbage pickup each move to the Saturday after.\n\n- **Christmas Day, Friday, Dec. 25, 2026:** recycling and organics pickup moves to **Saturday, Dec. 26, 2026**.\n- **New Year's Day, Friday, Jan. 1, 2027:** garbage pickup moves to **Saturday, Jan. 2, 2027**.\n\nIf your regular pickup day is Friday, check which bins are due Dec. 25 or Jan. 1; those go out Saturday instead.\n\n## How to get reminders\n\nThe District of Squamish offers the collection schedule and electronic reminders online. Sign up at [squamish.ca/curbside-collection](https://squamish.ca/curbside-collection) to see your pickup days and get a notice before each one.\n\nThe change was shared in the District of Squamish E-News on Dec. 18. Read it in the [E-News archives](https://squamish.ca/government-and-administration/district-information/enews-archives/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec. 26 / Jan. 2",
+    "small": "Holiday pickup moves to Saturday"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.3,
+    7.7,
+    7.3,
+    7.3
+   ],
+   "social": "Is your bin day a Friday? Christmas and New Year's Day both land on one.\n\nChristmas Day recycling and organics pickup moves to Sat., Dec. 26. New Year's Day garbage pickup moves to Sat., Jan. 2. The new dates and how to get reminders:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/holiday-curbside-pickup-dec-26-jan-2.jpg",
+    "alt": "Downtown Squamish street with the Stawamus Chief behind",
+    "caption": "Downtown Squamish, with the Stawamus Chief behind.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "og": "holiday-curbside-pickup-dec-26-jan-2.png"
+  },
+  {
+   "slug": "budget-2027-input-open-over-holidays",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-18",
+   "head": "Missed Monday's budget conversation? Weigh in on 2027 over the holidays",
+   "dek": "Input on Squamish's 2027 budget is open over the holidays, online and at two in-person spots. The District of Squamish is still collecting views after Monday's budget conversation on Dec. 14. What people share will be included in the presentation to council in the new year.",
+   "gist": [
+    "The District of Squamish is still collecting people's views on its 2027 budget.",
+    "This follows the budget conversation the District held on Monday, Dec. 14.",
+    "Everything people share will be included in a presentation to council in the new year.",
+    "You can give your views online at LetsTalkSquamish.ca/budget-2027 or in person at Brennan Park Recreation Centre or the 55 Activity Centre."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "How",
+     "v": "Online or in person"
+    },
+    {
+     "level": "mid",
+     "k": "Online",
+     "v": "LetsTalkSquamish.ca/budget-2027"
+    },
+    {
+     "level": "mid",
+     "k": "In person",
+     "v": "Brennan Park, 55 Activity Centre"
+    },
+    {
+     "level": "mid",
+     "k": "Closing date",
+     "v": "Not given in notice"
+    },
+    {
+     "level": "mid",
+     "k": "Goes to council",
+     "v": "In the new year"
+    }
+   ],
+   "take": "Give your input on the 2027 budget at LetsTalkSquamish.ca/budget-2027 or in person at Brennan Park Recreation Centre or the 55 Activity Centre.",
+   "body": "[[glance]]\n\n## What is happening\n\nYou can still share your views on Squamish's 2027 budget. Go online to [LetsTalkSquamish.ca/budget-2027](https://letstalksquamish.ca/budget-2027), or go in person to Brennan Park Recreation Centre or the 55 Activity Centre.\n\nThe District of Squamish says public input will keep being collected over the holidays. It thanked everyone who joined the budget conversation on Monday, Dec. 14. What people share will be included in the presentation to council in the new year.\n\nThe District's notice does not give a closing date for input. Check the Let's Talk Squamish page for the latest details.\n\nYou can follow budget and tax news on our [property taxes](/issues/property-taxes/) page.\n\n## How to take part\n\n- Online: [LetsTalkSquamish.ca/budget-2027](https://letstalksquamish.ca/budget-2027)\n- In person: Brennan Park Recreation Centre\n- In person: the 55 Activity Centre\n\nThe notice does not say what input options are offered at each in-person location, or when. Check online or call ahead before you go.\n\n## About our reader poll\n\nThe poll at the bottom of this page is a Squamish Voters reader poll. It is separate from the District's official budget input and is not sent to the District. To make sure your views are part of the official input, use [Let's Talk Squamish](https://letstalksquamish.ca/budget-2027) or visit one of the two in-person spots.\n\n## Learn more\n\nTo learn how council makes decisions, read our [plain guide to council](/how-council-works/). You can also meet Mayor [Sean Easton](/council/sean-easton/) and the councillors, and vote on questions before council on [Have your say](/have-your-say/).\n\nSource: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/)",
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.8,
+    6.2,
+    6,
+    6.7
+   ],
+   "social": "Missed the Dec. 14 budget conversation? You can still have your say on how Squamish spends its money in 2027.\n\nThe District is collecting input over the holidays for a presentation to council in the new year. Online at LetsTalkSquamish.ca/budget-2027, or in person at Brennan Park Recreation Centre and the 55 Activity Centre. The details:",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "Reader poll: what should matter most in Squamish's 2027 budget?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Cut spending to keep taxes low",
+      "means": "Some services or projects would be reduced or delayed to limit tax increases."
+     },
+     {
+      "key": "b",
+      "label": "Keep services as they are",
+      "means": "Current services stay, even if costs rise to pay for them."
+     },
+     {
+      "key": "c",
+      "label": "Spend more on new amenities",
+      "means": "New facilities or programs would be added, which would cost more."
+     },
+     {
+      "key": "d",
+      "label": "A mix of cuts and new spending",
+      "means": "Some areas would be trimmed while others get more money."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/budget-2027-input-open-over-holidays.jpg",
+    "alt": "Cleveland Avenue in downtown Squamish with shops and parked cars, snow-capped mountains under a clear blue sky",
+    "caption": "Cleveland Avenue in downtown Squamish.",
+    "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/budget-2027-input-open-over-holidays-2.jpg",
+     "alt": "Squamish Town Centre stone sign in a flower-planted median with the Stawamus Chief rising behind",
+     "caption": "Entrance to Squamish town centre, with the Stawamus Chief behind.",
+     "credit": "Straitgate, CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+    },
+    {
+     "file": "/news/photos/budget-2027-input-open-over-holidays-3.jpg",
+     "alt": "Aerial view of Squamish neighbourhoods, forest and highway in the valley below snow-capped peaks",
+     "caption": "Squamish, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    }
+   ],
+   "og": "budget-2027-input-open-over-holidays.png"
+  },
+  {
    "slug": "noon-years-eve-squamish-canyon-2",
    "s": "community",
    "tier": "card",
