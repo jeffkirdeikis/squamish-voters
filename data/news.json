@@ -66,6 +66,171 @@
  ],
  "stories": [
   {
+   "slug": "squamish-petition-paid-pet-leave",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-19",
+   "head": "Paid days off when your pet is sick? A Squamish business owner asks B.C.",
+   "dek": "Alan Wood, who runs Squamish dog treat maker Fraps Institute, has started a petition asking the B.C. Legislature to give workers up to three paid, job protected days a year to care for a sick pet or after a pet dies.",
+   "gist": [
+    "Alan Wood, who runs a Squamish dog treat company, wants B.C. workers to get paid days off to care for a sick pet.",
+    "His petition asks for up to three paid days a year for pet care or after a pet dies, on top of sick leave.",
+    "His petition says B.C.'s work law gives no leave for pets, and we found no Canadian province or American state that guarantees it.",
+    "Only a member of the legislature can present a petition, and Wood has contacted Squamish's member, Jeremy Valeriote."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "The ask",
+     "v": "Up to 3 paid pet leave days a year"
+    },
+    {
+     "level": "mid",
+     "k": "Covers",
+     "v": "Pet illness, injury or death"
+    },
+    {
+     "level": "mid",
+     "k": "Who started it",
+     "v": "Alan Wood, Fraps Institute"
+    },
+    {
+     "level": "mid",
+     "k": "Where to sign",
+     "v": "Fraps website; unclear if it counts"
+    },
+    {
+     "level": "mid",
+     "k": "Who can present it",
+     "v": "Only a member of the legislature"
+    }
+   ],
+   "bars": {
+    "paid": {
+     "title": "Paid days off a year in B.C., by reason, now and proposed",
+     "rows": [
+      {
+       "label": "Own illness",
+       "v": 5,
+       "say": "5 paid days"
+      },
+      {
+       "label": "Family member's care",
+       "v": 0,
+       "say": "0 paid days"
+      },
+      {
+       "label": "Family member's death",
+       "v": 0,
+       "say": "0 paid days"
+      },
+      {
+       "label": "Pet (proposed)",
+       "v": 3,
+       "say": "Up to 3 paid",
+       "hl": true
+      }
+     ],
+     "note": "Sources: The Squamish Chief; B.C. Employment Standards Act. Family care and family death leave exist but are unpaid. Pet leave is proposed, not law."
+    },
+    "pets": {
+     "title": "Paid days off a year for pet care or a pet's death",
+     "rows": [
+      {
+       "label": "B.C. law now",
+       "v": 0,
+       "say": "0 days"
+      },
+      {
+       "label": "Petition ask",
+       "v": 3,
+       "say": "Up to 3 days",
+       "hl": true
+      },
+      {
+       "label": "Fraps staff: pet care",
+       "v": 3,
+       "say": "3 days"
+      },
+      {
+       "label": "Fraps staff: bereavement",
+       "v": 2,
+       "say": "2 days"
+      },
+      {
+       "label": "Fraps staff: total",
+       "v": 5,
+       "say": "5 days"
+      }
+     ],
+     "note": "Sources: The Squamish Chief; B.C. Employment Standards Act. Fraps total is our arithmetic (3 care days plus 2 bereavement days)."
+    }
+   },
+   "take": "Wood's petition is on the Fraps Institute website, but it is not confirmed that signatures there will count, so check with Jeremy Valeriote's office or the Clerk of the Legislative Assembly before signing.",
+   "body": "[[glance]]\n\n## What he is asking for\n\nWhen Alan Wood's rescue dog Alma needed emergency surgery, he gave his employer a different reason to get time off. \"People would just sort of fib if their dog is sick,\" he told The Squamish Chief.\n\nWood now runs Fraps Institute, a Squamish company that [makes trail snack bars for active dogs](https://bcbusiness.ca/business/retail/squamish-fraps-adventure-dogs-energy-bars/). His petition asks the B.C. Legislature to change the Employment Standards Act to give workers:\n\n- Up to three paid days off a year to care for a sick or injured pet, or after a pet dies\n- Job protection for those days\n- Those days on top of existing sick leave\n\nThe petition says workers \"must choose between their job and their animal.\" The petition is on the Fraps Institute website ([fraps.ca](https://www.fraps.ca/)). It is not confirmed that signatures there will count. Wood is also asking workers to pledge.\n\nWood's own staff get five pet days a year: three for care and two for bereavement.\n\n[[bars pets]]\n## What the law says now\n\nB.C. became the first province with [five paid sick days a year](https://news.gov.bc.ca/releases/2022lbr0005-000432), starting January 1, 2022. After 90 days on the job, workers can take [five paid and three unpaid sick days](https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/forms-resources/igm/esa-part-6-section-49-1) a year. Other leave in the [Employment Standards Act](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_96113_01) is unpaid: up to five days for family care and three after a family death. [Family leave rules](https://achkarlaw.com/insights/bc/esa-leave-of-absence/) do not mention animals.\n\nThe petition asks for paid days for a pet. [The law gives only unpaid days](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_96113_01) when a person's family member dies or needs care.\n\n[[bars paid]]\n## Has anywhere done this?\n\nNo U.S. state guarantees leave for pet care or loss, [a U.S. news report says](https://www.yahoo.com/news/politics/articles/one-state-weighing-law-allow-174809871.html). We found no Canadian province that does either. The New York, Illinois and Missouri bills have not passed. U.S. bills proposed or tried:\n\n- [New York](https://www.yahoo.com/news/politics/articles/one-state-weighing-law-allow-174809871.html): use existing sick leave for a pet's medical needs\n- [Illinois](https://natlawreview.com/article/pet-leave-horizon-what-employers-should-know-us): unpaid time off after a pet dies\n- [Missouri](https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/6309H.01I.pdf): at least three days of bereavement leave, at least one paid, for employers with 10 or more staff\n- [Maryland](https://natlawreview.com/article/pet-leave-horizon-what-employers-should-know-us): a 2020 bill would have allowed paid bereavement leave after a pet's death; it did not advance out of committee\n\nIn 2017, an academic in Italy won two days off to care for her sick pet under \"serious or family personal reasons,\" The Guardian reported. Italy has no protected pet leave, but the case set a precedent for life threatening pet emergencies.\n\n## What comes next\n\n[Only a member of the legislature can present a petition](https://www.leg.bc.ca/parliamentary-business/parliamentary-procedure/petitions). Each signer must live in B.C. and print their name and address and sign under the petition text. Check with the Clerk of the Legislative Assembly or your MLA's office on whether online signatures count.\n\nWood has contacted Squamish's MLA (member of the legislature), Jeremy Valeriote, a BC Green member [re-elected in October](https://www.squamishreporter.com/2026/09/25/jeremy-valeriote-seeks-re-election-west-vancouver-sea-to-sky/) ([profile](https://en.wikipedia.org/wiki/Jeremy_Valeriote)). Valeriote did not reply to the Chief. Wood told the Chief he would welcome support from a member of another party and is looking for someone to co-sponsor it with Valeriote. \"It's not really a left or right thing,\" he said.\n\nA petition is only a request; the Act would need to change. Source: [The Squamish Chief](https://www.squamishchief.com/local-news/squamish-entrepreneur-petitions-bc-for-paid-pet-leave-13152317). More: [jobs and economy](/issues/jobs-and-economy/).",
+   "visual": {
+    "type": "big",
+    "big": "3 days",
+    "small": "Paid pet leave asked for each year"
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/squamish-entrepreneur-petitions-bc-for-paid-pet-leave-13152317"
+   ],
+   "review_scores": [
+    6.5,
+    7.2,
+    7.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "Has your dog or cat ever needed the vet on a workday, and you had to make up a reason to leave?\n\nA Squamish dog treat maker wants B.C. to give workers up to three paid days off a year for a sick pet or a pet's death. What it asks for, and why it isn't law yet:",
+   "share": 4,
+   "auto": true,
+   "poll": {
+    "q": "Should B.C. law give workers paid days off to care for a sick pet?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, up to three paid days",
+      "means": "The province would change the law as the petition asks."
+     },
+     {
+      "key": "b",
+      "label": "Yes, but unpaid days only",
+      "means": "Jobs would be protected but employers would not pay for the time."
+     },
+     {
+      "key": "c",
+      "label": "Let workers use existing sick days",
+      "means": "Pets would be added to current leave, like New York's bill, with no new days."
+     },
+     {
+      "key": "d",
+      "label": "No, leave it to each employer",
+      "means": "Pet leave would stay a choice for businesses, as at Fraps Institute."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-petition-paid-pet-leave.jpg",
+    "alt": "A veterinarian in blue scrubs listens to a white Maltese dog's chest with a stethoscope on an exam table.",
+    "caption": "A veterinarian examines a dog. (Stock photo)",
+    "credit": "Nenad Stojkovic, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._(51687314898).jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-petition-paid-pet-leave-2.jpg",
+     "alt": "A white fluffy dog with its tongue out sits in front of a veterinarian holding up a stethoscope.",
+     "caption": "A dog at a veterinary visit. (Stock photo)",
+     "credit": "Nenad Stojkovic, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Dog_portrait_with_a_veterinarian_in_blue_uniform_holding_a_stethoscope_-_51647083727.jpg"
+    }
+   ],
+   "og": "squamish-petition-paid-pet-leave.png"
+  },
+  {
    "slug": "missing-squamish-man-found-safe",
    "s": "safety",
    "tier": "brief",
