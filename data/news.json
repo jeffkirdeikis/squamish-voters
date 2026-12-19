@@ -66,6 +66,86 @@
  ],
  "stories": [
   {
+   "slug": "missing-squamish-man-found-safe",
+   "s": "safety",
+   "tier": "brief",
+   "date": "2026-12-18",
+   "head": "Man, 20, in Squamish RCMP missing person appeal found safe",
+   "dek": "Police say the man at the centre of their December 16 appeal has been located. The release gave no other details.",
+   "gist": [
+    "Squamish RCMP say the young man they asked the public to help find has been located.",
+    "Police say he is safe and sound.",
+    "Police shared no other details in their update.",
+    "If you shared the December 16 appeal, you can now update or remove your post."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Status",
+     "v": "Found safe"
+    },
+    {
+     "level": "mid",
+     "k": "Age",
+     "v": "20"
+    },
+    {
+     "level": "mid",
+     "k": "Appeal issued",
+     "v": "Dec 16, 2026"
+    },
+    {
+     "level": "mid",
+     "k": "Where/how found",
+     "v": "Not released"
+    }
+   ],
+   "take": "The missing person appeal is over, so anyone who shared it can update or remove their post.",
+   "body": "[[glance]]\n\n## What happened\n\nSquamish RCMP say the 20 year old man who was the subject of a missing person appeal on December 16, 2026, has been located and is safe and sound.\n\nPolice shared the news this week in a short release. It did not include any other details about the man or the search.\n\n## What police said\n\nIn the release, Squamish RCMP thanked their policing and community partners, the media and the public for their assistance.\n\nMany people in Squamish shared the original appeal on social media. If you did, you can now update your post to say he has been found, or remove it.\n\n## More information\n\nRead the full release from [Squamish RCMP](https://rcmp.ca/en/bc/squamish/news/2026/12/4359879).\n\nContact listed in the release: Staff Sergeant Kris Clark, Senior Media Relations Officer, BC RCMP Communication Services.\n\nFor more local police news, see our [policing and safety](/issues/policing-and-safety/) page.",
+   "visual": {
+    "type": "big",
+    "big": "Found safe",
+    "small": "RCMP update on Dec 16 appeal"
+   },
+   "src": [
+    "Squamish RCMP",
+    "https://rcmp.ca/en/bc/squamish/news/2026/12/4359879"
+   ],
+   "review_scores": [
+    6.8,
+    7.3,
+    7,
+    7.2
+   ],
+   "social": "Did you share the Squamish RCMP appeal for a missing man, 20, this week?\n\nPolice say he has been located and is safe. You can update your post. RCMP update:",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/missing-squamish-man-found-safe.jpg",
+    "alt": "Granite town centre sign on a landscaped median with the Stawamus Chief rising behind",
+    "caption": "The Squamish town centre entrance, with the Stawamus Chief in the background.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/missing-squamish-man-found-safe-2.jpg",
+     "alt": "Cleveland Avenue storefronts and parked cars with a snow-capped mountain at the end of the street",
+     "caption": "Downtown Squamish, looking along Cleveland Avenue.",
+     "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+    },
+    {
+     "file": "/news/photos/missing-squamish-man-found-safe-3.jpg",
+     "alt": "Aerial view of Squamish neighbourhoods and forested valley beneath snowy peaks",
+     "caption": "Squamish and the valley to the north, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    }
+   ],
+   "og": "missing-squamish-man-found-safe.png"
+  },
+  {
    "slug": "winter-programs-registration-brennan-park",
    "s": "community",
    "tier": "card",
