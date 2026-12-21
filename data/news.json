@@ -66,6 +66,75 @@
  ],
  "stories": [
   {
+   "slug": "squamish-nation-fireworks-ban-reminder",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-21",
+   "head": "Fireworks still banned on Squamish Nation reserve land, fines to $1,000",
+   "dek": "The Nation's 2024 bylaw bans using, selling, promoting or possessing fireworks on its reserve land. Here's the one exception and how to report.",
+   "gist": [
+    "The Squamish Nation is reminding everybody that fireworks are banned on all of its reserve land under a bylaw passed in 2024.",
+    "Using, selling, promoting or possessing fireworks there breaks the bylaw, and fines can reach $1,000.",
+    "The reminder comes before New Year's Eve on Thursday, December 31, when fireworks injuries peak.",
+    "The notice does not list which lands are reserve land, so call the Nation's Community Support Line at 604-982-9938 to ask or to report a violation."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Bylaw passed",
+     "v": "2024"
+    },
+    {
+     "level": "mid",
+     "k": "Banned",
+     "v": "Use, sale, promotion, possession"
+    },
+    {
+     "level": "mid",
+     "k": "Max fine",
+     "v": "$1,000"
+    },
+    {
+     "level": "mid",
+     "k": "Exemption",
+     "v": "Nation department events only (4 requirements)"
+    },
+    {
+     "level": "mid",
+     "k": "Report or ask",
+     "v": "604-982-9938"
+    }
+   ],
+   "take": "Not sure if you're on reserve land? Call 604-982-9938 before you buy or light anything.",
+   "body": "[[glance]]\n\n## What the ban covers\n\nThe notice does not list which lands are reserve land. If you are not sure, you can call the Nation's Community Support Line to ask.\n\nThe ban covers all Sḵwx̱wú7mesh Úxwumixw (Squamish Nation) reserve land, and the reminder is aimed at everybody. The Nation passed its Fireworks Ban Bylaw in 2024. Under the bylaw, these are not allowed:\n\n- using fireworks\n- promoting fireworks (the bylaw's own word)\n- selling fireworks\n- possessing (having) fireworks on reserve land, even if you do not set them off\n\nFines for breaking any part of the ban can go up to $1,000.\n\n## Why the reminder now\n\nThe Nation says injuries from fireworks peak in the days around New Year's Eve, and some need a trip to an emergency department. It adds that fireworks can damage property and leave a mess. The Nation says following the ban protects its land, people and pets from damage and fires.\n\nThe timeline:\n\n- 2024: the Nation passes its Fireworks Ban Bylaw\n- December 21, 2026: the Nation posts this reminder\n- Thursday, December 31: New Year's Eve\n\n## The one exception\n\nThe only exemption is for events hosted by a Squamish Nation department. The exemption is not available to individuals. A department event needs all 4 of these:\n\n- approval from the Nation's Public Safety Department\n- an approved event safety plan\n- a FireSmart BC assessment (the notice does not explain what this involves)\n- the Nation's Community Safety Team on site\n\n## How to report or ask questions\n\n- Call the Nation's Community Support Line: 604-982-9938\n- Read the full notice on the [Squamish Nation website](https://www.squamish.net/a-reminder-of-fireworks-ban-on-all-s%e1%b8%b5wx%cc%b1wu7mesh-reserve-land/)\n\nMore local safety news is on our [policing and safety](/issues/policing-and-safety/) page.",
+   "visual": {
+    "type": "big",
+    "big": "$1,000",
+    "small": "Maximum fine"
+   },
+   "src": [
+    "Sḵwx̱wú7mesh Úxwumixw (Squamish Nation)",
+    "https://www.squamish.net/a-reminder-of-fireworks-ban-on-all-s%e1%b8%b5wx%cc%b1wu7mesh-reserve-land/"
+   ],
+   "review_scores": [
+    6.5,
+    6.7,
+    6.7,
+    7
+   ],
+   "social": "Fireworks remain banned on all Squamish Nation reserve land, and even having them there can mean a fine of up to $1,000.\n\nInjuries like burns to hands and eyes peak around New Year's Eve. What's covered, the one exception and how to report:",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/squamish-nation-fireworks-ban-reminder.jpg",
+    "alt": "The Stawamus Chief seen from the Chief Overlook trail",
+    "caption": "The Stawamus Chief (Siyám Smánit), seen from the Chief Overlook trail.",
+    "credit": "Daniel Lu (User:dllu), CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stawamus_Chief_from_Chief_Overlook_Panorama_Trail_Sea_to_Sky_Gondola_Squamish_dllu.jpg"
+   },
+   "og": "squamish-nation-fireworks-ban-reminder.png"
+  },
+  {
    "slug": "squamish-petition-paid-pet-leave",
    "s": "money",
    "tier": "card",
