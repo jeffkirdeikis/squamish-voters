@@ -352,5 +352,61 @@
       "input_tokens": 549781,
       "output_tokens": 26402
     }
+  },
+  {
+    "date": "2026-12-21",
+    "model": "claude-opus-5-5",
+    "asked": 23,
+    "answered": 23,
+    "searched": 23,
+    "cited": 3,
+    "named": 1,
+    "found": 3,
+    "top_cited": [
+      {
+        "site": "squamishchief.com",
+        "n": 20
+      },
+      {
+        "site": "squamish.ca",
+        "n": 14
+      },
+      {
+        "site": "squamishreporter.com",
+        "n": 13
+      },
+      {
+        "site": "cbc.ca",
+        "n": 10
+      },
+      {
+        "site": "squamish.civicweb.net",
+        "n": 6
+      },
+      {
+        "site": "ca.news.yahoo.com",
+        "n": 4
+      },
+      {
+        "site": "vote4tomorrow.ca",
+        "n": 3
+      },
+      {
+        "site": "piquenewsmagazine.com",
+        "n": 3
+      },
+      {
+        "site": "slrd.bc.ca",
+        "n": 2
+      },
+      {
+        "site": "nsnews.com",
+        "n": 2
+      }
+    ],
+    "tokens": {
+      "input_tokens": 616569,
+      "output_tokens": 27173
+    }
   }
 ]
