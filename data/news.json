@@ -66,6 +66,138 @@
  ],
  "stories": [
   {
+   "slug": "squamish-nation-christmas-dinner-hampers",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-21",
+   "head": "1,200 Christmas hampers in a day for Squamish Nation families. Here's how",
+   "dek": "Every Squamish Nation home on reserve got a Christmas dinner hamper this year, and off reserve families could pick one up or were sent a gift card. More than 75 volunteers packed 1,200 hampers on Friday, Dec. 18, on the North Shore and in the Squamish Valley. Another 439 off reserve families got grocery gift cards.",
+   "gist": [
+    "Volunteers packed Christmas dinner bags of potatoes, carrots, stuffing, cranberries and gravy, and loaded them onto trucks with turkeys.",
+    "Nine hundred went to homes on reserve, 300 were kept for off reserve pickup, and 439 more families got grocery gift cards.",
+    "That is 1,639 families in all if no family got both, which the post does not say.",
+    "The Nation packed 1,500 hampers last year and has not said why there were fewer this year."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Hampers packed",
+     "v": "1,200 on Friday, Dec. 18"
+    },
+    {
+     "level": "mid",
+     "k": "On reserve",
+     "v": "900 for delivery to every home"
+    },
+    {
+     "level": "mid",
+     "k": "Off reserve",
+     "v": "300 for pickup, 439 gift cards"
+    },
+    {
+     "level": "mid",
+     "k": "Volunteers",
+     "v": "More than 75, up from 60 in 2025"
+    },
+    {
+     "level": "mid",
+     "k": "Last year",
+     "v": "1,500 hampers in 2025"
+    }
+   ],
+   "bars": {
+    "households": {
+     "title": "Where the 1,200 hampers and 439 gift cards went",
+     "rows": [
+      {
+       "label": "Delivered on reserve",
+       "v": 900,
+       "say": "900 hampers",
+       "hl": true
+      },
+      {
+       "label": "Pickup off reserve",
+       "v": 300,
+       "say": "300 hampers"
+      },
+      {
+       "label": "Gift cards",
+       "v": 439,
+       "say": "439 families"
+      }
+     ],
+     "note": "Source: Squamish Nation, Dec. 21, 2026. Gift cards are counted by families."
+    },
+    "years": {
+     "title": "Squamish Nation Christmas hampers packed, by year (2024 reports differ: 1,000 to 1,250)",
+     "rows": [
+      {
+       "label": "2023",
+       "v": 900,
+       "say": "About 900"
+      },
+      {
+       "label": "2025",
+       "v": 1500,
+       "say": "1,500"
+      },
+      {
+       "label": "2026",
+       "v": 1200,
+       "say": "1,200",
+       "hl": true
+      }
+     ],
+     "note": "Sources: CTV News, Dec. 2024 (2023); Squamish Chief and North Shore News, Dec. 2025 (2025); Squamish Nation (2026). 2024 left out because reports differ, from more than 1,000 to 1,250. Gift cards are not counted."
+    }
+   },
+   "take": "Every Squamish Nation home on reserve had a hamper delivered, while off reserve families could pick one up or were sent a grocery gift card.",
+   "body": "[[glance]]\n\n## How the hampers reached families\n\nOn Friday, December 18, Sḵwx̱wú7mesh Úxwumixw (Squamish Nation) staff, community members and partners packed hampers on the North Shore and in the Squamish Valley. Each bright red bag held potatoes, carrots, stuffing, cranberries and gravy. Another group loaded the bags onto waiting trucks alongside the turkeys. The post does not name where the 2026 pickup sites were.\n\n- 900 hampers were loaded for delivery to every home on reserve\n- 300 hampers were set aside for families off reserve to pick up\n- 439 grocery gift cards were sent to families off reserve who could not pick up a hamper\n\nThat is 1,200 hampers and 439 gift cards, or 1,639 families in all if no family got both, which the post does not say.\n\n[[bars households]]\nFor scale, [Wikipedia](https://en.wikipedia.org/wiki/Squamish_Nation), a secondary source, lists 2,187 members living on reserve and 2,265 off reserve in 2024. So the 900 hampers went one per household, not one per person. Off reserve, 739 households were served with a hamper or gift card (300 plus 439, our arithmetic).\n\n## Who helped\n\nMore than 20 of the volunteers came from partners Sysco, MOTIV architects and Whole Foods. Sysco provided 1,200 turkeys and a freezer truck. Two Nation departments ran the effort: Ayás Mén̓men (Child and Family Services) and Ts’its’ixwnítway (Member Services). The post says the volunteers were soon ahead of schedule.\n\nIn 2025, 60 volunteers packed 1,500 hampers, [the North Shore News reported](https://www.nsnews.com/local-news/squamish-nation-delivers-1500-holiday-hampers-bringing-festive-meals-to-the-community-11638599).\n\n## How this year compares\n\nThe Nation packed 1,500 hampers in 2025 because demand had gone up. That year, 250 extra hampers went to Squamish Valley residents, and pickup was at Totem Hall in Squamish or the Chief Joe Mathias Centre in West Vancouver, [the Squamish Chief reported](https://www.squamishchief.com/local-business/squamish-nations-holiday-hampers-increased-for-residents-11637623). The 2025 reports do not mention gift cards, so the two years may not be like for like.\n\nSquamish Nation Coun. Wilson Williams told [CTV News](https://bc.ctvnews.ca/the-squamish-nation-brings-festive-joy-to-families-with-annual-brimming-hampers-1.7151971) that about 900 hampers went out in 2023. CTV News reported more than 1,000 hampers for 2024; a later [Squamish Chief story](https://www.squamishchief.com/local-business/squamish-nations-holiday-hampers-increased-for-residents-11637623) said 1,250.\n\n[[bars years]]\nIn 2025 the hampers also held breakfast items such as pancake mix, syrup, coffee, tea and mandarin oranges, [the North Shore News reported](https://www.nsnews.com/local-news/squamish-nation-delivers-1500-holiday-hampers-bringing-festive-meals-to-the-community-11638599). This year's post lists only dinner items.\n\nThe [North Shore News](https://www.nsnews.com/local-news/squamish-nation-delivers-1500-holiday-hampers-bringing-festive-meals-to-the-community-11638599) says hampers have been a yearly tradition since the 1970s. A Nation spokesperson told [the Squamish Chief](https://www.squamishchief.com/local-business/squamish-nations-holiday-hampers-increased-for-residents-11637623) that since around the COVID pandemic, departments have made boxes for every household on reserve.\n\n## What the Nation hasn't said\n\n- Why there were fewer hampers than in 2025\n- How many went to the Squamish Valley versus the North Shore\n- How many families registered, and whether each got a hamper or gift card\n- The value of the gift cards, the value of Sysco's donation and the total cost\n- Who is quoted in the post\n\nThe Nation's [2025/26 annual report](https://www.squamish.net/wp-content/uploads/2026/11/Squamish-Nation-202526-Annual-Report_WEB-compressed.pdf) says program spending was about $2 million over budget, reflecting investments in community services. The report does not tie that overspend to the hampers or break out their cost.\n\n## Why the Nation does it\n\nThe Nation says the day reflects Chén̓chenstway, the responsibility to uphold, support and care for one another. The post quotes an unnamed speaker: \"Gathering was always centred around food and sharing meals and sharing what we have with others.\" The hampers are part of the Ayás Mén̓men Food Program, whose mission is a \"Community where hunger does not exist.\"\n\n## Other food help\n\n- Members who need food urgently can use [S7ílhen, the Nation's emergency food pantry](https://www.squamish.net/divisions/people-services/child-family-services/food-pantry/), based on an assessment of need. The Nation's food program is moving from monthly food sharing to Community Soup Nights twice a year.\n- [Squamish Community Christmas Care](https://www.squamishreporter.com/2026/09/28/squamish-christmas-care-46th-hamper-season/), run entirely by volunteers, is in its 46th season. It delivered a record of more than 490 hampers last year, helping over a thousand people. This season's deadline to sign up was Nov. 13 and deliveries were Dec. 15.\n\nRead the Nation's full post at [squamish.net](https://www.squamish.net/2026-christmas-dinner-hampers/).",
+   "visual": {
+    "type": "big",
+    "big": "1,200",
+    "small": "Christmas dinner hampers"
+   },
+   "src": [
+    "Sḵwx̱wú7mesh Úxwumixw (Squamish Nation)",
+    "https://www.squamish.net/2026-christmas-dinner-hampers/"
+   ],
+   "review_scores": [
+    6,
+    6.8,
+    7,
+    6.8
+   ],
+   "researched": true,
+   "social": "1,200 Christmas dinner hampers and 439 grocery gift cards went out to Squamish Nation families this year. Last year the Nation packed 1,500 hampers.\n\nMore than 75 volunteers packed the bright red bags in one day, and Sysco gave 1,200 turkeys. How every home on reserve got one, and how this year compares:",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/squamish-nation-christmas-dinner-hampers.jpg",
+    "alt": "The braided Squamish River winding through a forested valley beneath snow-capped peaks under a clear blue sky",
+    "caption": "The Squamish River winding through the Squamish Valley.",
+    "credit": "Tim Gage, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_River_Valley_101.jpg"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/squamish-nation-christmas-dinner-hampers-2.jpg",
+     "alt": "View over evergreen trees down the Squamish Valley, with the river below and a snow-capped mountain in the distance",
+     "caption": "The Squamish Valley, seen from a forested hillside.",
+     "credit": "McKay Savage, CC BY 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_valley.jpg"
+    },
+    {
+     "file": "/news/photos/squamish-nation-christmas-dinner-hampers-3.jpg",
+     "alt": "The wide Squamish River flowing between forested banks and steep mountainsides",
+     "caption": "The Squamish River in the Squamish Valley.",
+     "credit": "James Abbott, CC BY-SA 2.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Squamish_River_Valley_003.jpg"
+    }
+   ],
+   "og": "squamish-nation-christmas-dinner-hampers.png"
+  },
+  {
    "slug": "sogi-123-premier-law-sea-to-sky-schools",
    "s": "community",
    "tier": "card",
