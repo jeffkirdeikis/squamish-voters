@@ -66,6 +66,76 @@
  ],
  "stories": [
   {
+   "slug": "new-council-first-seven-weeks-recap",
+   "s": "council",
+   "tier": "feature",
+   "date": "2026-12-22",
+   "head": "Seven weeks in: what Squamish's new council has done, in under 2 minutes",
+   "dek": "A short video recap of the new council's first seven weeks, from the property tax debate to the pool. We counted 44 votes, and 35 had nobody against.",
+   "gist": [
+    "Squamish's new mayor and council were sworn in on November 3, seven weeks ago today.",
+    "The 2027 budget is not final. The draft adds about $382 for an average home, and council said no twice when the mayor asked to wait or cut back.",
+    "Utility rates are final: in 2027 water goes up 1.8%, garbage 8.3% and sewer 8.8%.",
+    "Council debates opening the pool every day again on January 5, and plans to pass the budget by February 2."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Votes we counted",
+     "v": "44, and 35 had nobody against"
+    },
+    {
+     "level": "mid",
+     "k": "Draft 2027 property tax",
+     "v": "About $382 more, average home"
+    },
+    {
+     "level": "mid",
+     "k": "2027 utility rates",
+     "v": "Final: all three go up"
+    },
+    {
+     "level": "mid",
+     "k": "Pool debate",
+     "v": "January 5"
+    },
+    {
+     "level": "mid",
+     "k": "Budget deadline",
+     "v": "February 2"
+    }
+   ],
+   "take": "Council debates the pool motion on January 5 and plans to pass the 2027 budget by February 2. You can still comment on the budget at LetsTalkSquamish.ca/budget-2027.",
+   "body": "[[video]]\n\n[[glance]]\n\n## The budget is still open\n\nThe biggest debate so far is property tax. The draft 2027 budget would add about $382 for an average home. On December 1, [Mayor Sean Easton](/council/sean-easton/) asked council to wait until March and hear from residents first. That lost 5 to 2. Later that day he asked to keep the increase to 6.6% instead of 11.6%. That lost 4 to 3.\n\nThe four who voted no on the 6.6% cap said it was too late to change course without delaying projects. Read [who voted how, and why](/news/council-moves-2027-budget-11-6-tax-rise/).\n\n## What council has finished\n\n- **Utility rates.** In 2027 water goes up 1.8%, garbage 8.3% and sewer 8.8%. [More on the rates](/news/squamish-2027-water-sewer-garbage-rates/).\n- **Co-living homes.** Homes where people rent a bedroom and share the kitchen now need a business licence, so the District can inspect them. [How the licence works](/news/co-living-rules-final-six-month-report/).\n- **Steep slopes.** Building on most slopes of 30% or steeper now needs a special permit.\n- **Child care.** A rezoning in Valleycliffe lets a house be used entirely as a child care centre.\n- **Flood money.** Council signed a joint call for steady flood protection funding from the provincial and federal governments.\n\n## What comes next\n\n- **The pool, January 5.** It has been closed Sundays and Mondays since September because there are not enough lifeguard supervisors. The mayor wants it open every day, with swim lessons back. [About the pool motion](/news/pool-motion-flood-funding-landfill-road/).\n- **The landfill.** Council took a first step toward expanding it by moving to close a road beside it. A final vote is still to come.\n- **The budget, by February 2.** You can comment at [LetsTalkSquamish.ca/budget-2027](https://letstalksquamish.ca/budget-2027).\n\n## How we counted the votes\n\nWe counted recorded council decisions from November 3 to December 15: 44 votes, and 35 with nobody against. Many were routine items, such as approving past minutes. Some members stepped out of some votes because of a conflict of interest. Votes from the latest meetings come from the meeting video until the official minutes are out. See [every meeting](/meetings/) and [how each member voted](/council/).",
+   "visual": {
+    "type": "big",
+    "big": "35 of 44",
+    "small": "council votes had nobody against"
+   },
+   "video": {
+    "src": "/news/video/council-first-seven-weeks.mp4",
+    "poster": "/news/video/council-first-seven-weeks.jpg",
+    "title": "Watch the recap (1 minute 50 seconds)",
+    "note": "Animated, and narrated by an AI voice, from District of Squamish meeting minutes and videos, November 3 to December 15, 2026. The $382 is for an average residential taxpayer in the draft 2027 budget, which is not final."
+   },
+   "photo": {
+    "file": "/news/photos/new-squamish-council-sworn-in.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "src": [
+    "District of Squamish council meetings, November 3 to December 15, 2026",
+    "https://squamish.civicweb.net/Portal/MeetingSchedule.aspx"
+   ],
+   "more": [
+    "All council meetings",
+    "/meetings/"
+   ]
+  },
+  {
    "slug": "squamish-nation-christmas-dinner-hampers",
    "s": "community",
    "tier": "card",
