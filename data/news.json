@@ -66,6 +66,263 @@
  ],
  "stories": [
   {
+   "slug": "regional-district-2027-budget-drafts",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-22",
+   "head": "Squamish-Lillooet Regional District shows draft budgets Jan. 13, 14, 28",
+   "dek": "You can follow the Squamish-Lillooet Regional District's 2027 budget and read the drafts as they are presented starting Jan. 13. A new project page lets people track the work and send feedback. This is the regional district, not the District of Squamish.",
+   "gist": [
+    "The Squamish-Lillooet Regional District has started building its money plan for 2027 to 2031.",
+    "The first draft budgets will be shown at meetings on January 13, 14 and 28, 2027.",
+    "The regional district's board also meets on January 27, 2027.",
+    "People can follow the work and send feedback on a new project page."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Plan covers",
+     "v": "2027 to 2031"
+    },
+    {
+     "level": "mid",
+     "k": "Draft dates",
+     "v": "Jan. 13, 14 and 28, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Board meets",
+     "v": "Jan. 27, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Feedback",
+     "v": "Online project page"
+    }
+   ],
+   "take": "Residents can follow the regional district's budget on its 2027 to 2031 Financial Plan project page and read the drafts as they are presented starting January 13, 2027.",
+   "body": "[[glance]]\n\n## What is happening\n\nThe Squamish-Lillooet Regional District has started work on its 2027 to 2031 Financial Plan. This is the regional district, not the District of Squamish.\n\nThe 2027 draft budgets are the first year of this five year plan.\n\nThe regional district has launched a project page for the plan. People can use it to follow the budget as it is built, read the draft budgets as they are presented and send in feedback.\n\n## The January dates\n\nThe first draft budgets will be presented at these meetings:\n\n- **Jan. 13, 2027:** Electoral Area Directors Committee\n- **Jan. 14, 2027:** Pemberton Valley Utilities and Services Committee\n- **Jan. 27, 2027:** Regional district board meeting\n- **Jan. 28, 2027:** Committee of the Whole, for the regional service budgets\n\nThe release does not explain what each committee does. It also does not say whether budgets are on the Jan. 27 board agenda.\n\n## How to take part\n\n- Find the 2027 to 2031 Financial Plan project page on the Squamish-Lillooet Regional District website. The release gave no direct link to the page.\n- Follow the budget there, read the drafts as they are presented and send your feedback through the page.\n- The release gives no meeting times, locations or details on how the public can attend or watch.\n- Read the [email news release](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/26a7111f87fac37cbad6b2b05de610ee/6cd9fbfbbbbeeabe00dc6e15657d2f75) (Squamish-Lillooet Regional District, Dec. 22, 2026).\n\n## What comes next\n\nWe will report on the draft numbers when they are presented.",
+   "visual": {
+    "type": "big",
+    "big": "Jan. 13",
+    "small": "First draft budgets"
+   },
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/26a7111f87fac37cbad6b2b05de610ee/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    5,
+    5.5,
+    5.8,
+    5.8
+   ],
+   "social": "Want a say in the Squamish-Lillooet Regional District's 2027 budget? First drafts go to meetings starting Jan. 13.\n\nThe regional district has opened a project page where you can follow the budget and send feedback, with more drafts on Jan. 14 and Jan. 28. Dates and how to give feedback:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/regional-district-2027-budget-drafts.jpg",
+    "alt": "The Squamish River winding through a forested valley",
+    "caption": "The Squamish River valley, part of Area D.",
+    "credit": "Tim Gage, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_River_Valley_101.jpg"
+   },
+   "og": "regional-district-2027-budget-drafts.png"
+  },
+  {
+   "slug": "woodfibre-independent-air-testing-letter",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-22",
+   "head": "A year of air readings before Woodfibre starts? Regional board backs it",
+   "dek": "Residents want a full year of independent air readings before Woodfibre LNG starts up, and the Squamish-Lillooet Regional District board voted Dec. 17 to back them in a letter to the BC Energy Regulator. The letter covers FortisBC operations in Howe Sound as well as Woodfibre.",
+   "gist": [
+    "The regional board will write to the provincial energy regulator backing independent air testing around the Woodfibre gas export plant and FortisBC equipment in Howe Sound.",
+    "Residents want a full year of air readings taken before the plant starts, by a tester not run by Woodfibre or FortisBC.",
+    "Woodfibre based its air modelling on the existing Squamish air station and other B.C. data, and does not plan to publish its modelling files during consultation.",
+    "The regulator decides what must be monitored, and the board has invited it and the Squamish Nation to speak at future meetings, with no dates set."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Board vote",
+     "v": "Dec. 17, regional district board"
+    },
+    {
+     "level": "mid",
+     "k": "Residents ask for",
+     "v": "1 year of independent readings first"
+    },
+    {
+     "level": "mid",
+     "k": "Comment window",
+     "v": "30 days from Oct. 30"
+    },
+    {
+     "level": "mid",
+     "k": "FortisBC emission sources",
+     "v": "5: turbines, boilers, a generator"
+    },
+    {
+     "level": "mid",
+     "k": "Plant start",
+     "v": "Late 2027, Natural Resources Canada says"
+    }
+   ],
+   "bars": {
+    "capacity": {
+     "title": "Woodfibre LNG yearly capacity, million tonnes",
+     "rows": [
+      {
+       "label": "Before expansion",
+       "v": 2.1,
+       "say": "2.1"
+      },
+      {
+       "label": "Target by 2030",
+       "v": 2.6,
+       "say": "2.6 (24% more)",
+       "hl": true
+      }
+     ],
+     "note": "Source: Coast Reporter, Nov. 13, 2026. Percentage is our arithmetic."
+    }
+   },
+   "take": "The board has invited the BC Energy Regulator and the Squamish Nation to present on air testing at future meetings; no dates are set.",
+   "body": "[[glance]]\n\n## What the board decided\n\nThe Squamish-Lillooet Regional District board agreed at its [Dec. 17 meeting](https://www.piquenewsmagazine.com/must-reads/slrd-votes-to-send-letter-in-support-of-an-independent-air-quality-monitor-for-woodfibre-lng-13148057) to send a letter to the BC Energy Regulator about air quality tied to Woodfibre LNG (liquefied natural gas, a gas export plant) and FortisBC operations in Átl’ḵa7tsem/Howe Sound. The letter speaks up for Howe Sound residents' interest in independent baseline air quality testing and monitoring.\n\nTwo terms matter here:\n\n- Baseline means air readings taken before the plant starts up, so later changes can be compared.\n- Independent means testing not run by Woodfibre or FortisBC.\n\nWhat happens next: the board has invited the regulator and the Squamish Nation to present on air testing at future board meetings. No dates are set.\n\nThe regional district's release says the request came from My Sea to Sky. Pique reported that it came from Britannia Beach's Sound Moms group, in a letter dated Nov. 27. Area D Director Paula de Jong said she has received many letters calling for monitoring. See our [Woodfibre LNG issue page](/issues/woodfibre-lng/) for more background.\n\n## Who is closest\n\nBritannia Beach residents have been among those asking. A Britannia Beach resident [asked Woodfibre's owner](https://www.squamishreporter.com/2026/12/01/a-request-from-woodfibre-lngs-closest-community-before-the-first-flare/) whether it would fund a full year of independent air monitoring in Britannia Beach before the first flare, including flaring during testing or commissioning.\n\n## What residents are asking for\n\nWoodfibre's own air modelling set its baseline using the [existing provincial monitoring station in Squamish](https://woodfibrelng.ca/future-operations/flaring/flaring-monitoring/) and data from other representative B.C. locations. The company told My Sea to Sky it [does not plan to publish its modelling files](https://thenarwhal.ca/bc-woodfibre-lng-squamish-air-quality-data/) as part of the public consultation.\n\nAccording to [reporting on the meeting](https://www.pentictonherald.ca/spare_news/article_d69d5370-e451-564e-8d30-ddabde1a4e4b.html), residents want:\n\n- An independent monitor that builds a full year of baseline data for the region before the plant starts.\n- Continuous monitoring and public reporting while it runs, made an enforceable permit condition.\n\nRegional district planning manager Claire Dewar said staff are not air quality experts and could not say which systems would work best.\n\n## Where the permits stand\n\nWoodfibre [applied on Oct. 29](http://woodfibrelng.ca/news/2026/10/29/woodfibre-lng-submits-air-emissions-permit-application-to-bc-energy-regulator/) for its air emissions permit, one of the last permits it needs before starting up. The permit [was still pending as of November reporting](https://thenarwhal.ca/bc-woodfibre-lng-squamish-air-quality-data/).\n\n- The 30 day public comment period [opened Oct. 30 and ended around Nov. 29](http://woodfibrelng.ca/news/2026/10/29/woodfibre-lng-submits-air-emissions-permit-application-to-bc-energy-regulator/) (the close date is approximate).\n- Comments went to the company, with a copy to the [regulator's Environmental Stewardship Group](https://www.bc-er.ca/news/environmental-protection-notice-woodfibre-lng-general-partner-inc).\n- FortisBC has a separate application. On [Sept. 3 it applied](https://squamish.ca/projects-plans-and-initiatives/projects-in-our-community/woodfibre-liquefied-natural-gas-and-fortisbceagle-mountain-pipeline/fortisbc-eagle-mountain-woodfibre-gas-pipeline-project/) to allow air emissions from its compressor station at the Woodfibre site. They would come from two turbines, two boilers and one backup generator.\n\n## Who decides\n\n- The regulator sets emissions and monitoring rules through Woodfibre's permit, formally a Waste Discharge Authorization. The company says what it monitors [will follow that permit and its monitoring plan](https://woodfibrelng.ca/future-operations/flaring/flaring-monitoring/).\n- [The Squamish Nation is also a regulator](https://www.piquenewsmagazine.com/must-reads/slrd-votes-to-send-letter-in-support-of-an-independent-air-quality-monitor-for-woodfibre-lng-13148057) for the project. It issued Woodfibre an [Environmental Certificate](https://woodfibrelng.ca/woodfibre-lng-environmental-assessment-certificate-eac-amendment-application-approved/) with conditions on Oct. 14, 2015. The province issued its certificate on Oct. 26, 2015.\n\n## What is still unknown\n\n- No response from the regulator or the Squamish Nation to the board has been reported.\n- None of the reporting we found says who would pay for independent monitoring or what it would cost.\n- No decision date for either air permit has been published.\n- No first flaring date has been published, so it is unclear whether a full year of baseline testing is still possible before commissioning.\n\n## Others who weighed in\n\n- School District 48 trustees [voted Nov. 18](https://www.piquenewsmagazine.com/must-reads/sd48-trustees-call-for-stricter-air-emission-regulations-for-woodfibre-lng-13045150) to send a letter to Woodfibre LNG and the regulator during the permit consultation.\n- The Canadian Association of Physicians for the Environment, My Sea to Sky, Grand Chief Stewart Phillip and Squamish Nation elder Jackie Williams [asked the regulator](https://bcgreencaucus.ca/bc-greens-woodfibre-air-quality-calls-novermber-2026/) to reject the permit unless it includes full monitoring.\n\n## The bigger picture\n\nOttawa is putting [$200 million](https://www.coastreporter.net/bc-news/federal-government-invests-200-million-in-woodfibre-lng-expansion-13016317) over three years into raising the plant's capacity from 2.1 to 2.6 million tonnes a year by 2030.\n\n[[bars capacity]]\nNatural Resources Canada says [operations begin in late 2027](https://www.canada.ca/en/natural-resources-canada/news/2026/11/canada-invests-to-diversify-trade-create-jobs-and-lower-global-emissions-by-expanding-low-carbon-lng-exports.html). My Sea to Sky, the Sunshine Coast Conservation Association and retired Kanaka Bar chief Patrick Michell have [launched a Charter challenge](https://ctvnews.ca/vancouver/article/group-launches-legal-challenge-of-200m-subsidy-for-bc-lng-project) against the subsidy.\n\n## Timeline\n\n- Oct. 14, 2015: Squamish Nation certificate issued\n- Oct. 26, 2015: provincial certificate issued\n- Sept. 3, 2026: FortisBC applies for compressor station emissions\n- Oct. 29, 2026: Woodfibre applies for its air permit\n- Oct. 30, 2026: 30 day comment window opens\n- Nov. 13, 2026: Ottawa announces $200 million for expansion\n- Nov. 18, 2026: School District 48 trustees vote to send a letter\n- Nov. 27, 2026: request letter to the regional district (the release names My Sea to Sky; Pique names Britannia Beach's Sound Moms)\n- About Nov. 29, 2026: comment window ends (approximate)\n- Dec. 15, 2026: Charter challenge to the subsidy reported\n- Dec. 17, 2026: regional district board votes to write to the regulator\n- Late 2027: operations begin, Natural Resources Canada says\n\nMore: our [Woodfibre LNG issue page](/issues/woodfibre-lng/) and [climate and environment](/issues/climate-and-environment/). Source: [news release](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/64cbbeecd6fa7c25b726b2b05de57d19/6cd9fbfbbbbeeabe00dc6e15657d2f75)",
+   "visual": {
+    "type": "big",
+    "big": "1 year",
+    "small": "of independent air readings residents want before start up"
+   },
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/64cbbeecd6fa7c25b726b2b05de57d19/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    5.7,
+    6.2,
+    6.8,
+    6.8
+   ],
+   "researched": true,
+   "social": "Should someone measure Howe Sound's air for a full year before the Woodfibre gas export plant starts up? That is what residents are asking for.\n\nThe regional board voted Dec. 17 to back independent testing tied to Woodfibre LNG and FortisBC, while Woodfibre's air permit was pending in November. Still unknown: who would pay, and whether a full year is still possible before start up. What residents want and who decides:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "Who should test the air around Woodfibre LNG and FortisBC operations?",
+    "options": [
+     {
+      "key": "a",
+      "label": "An independent tester",
+      "means": "Testing would be done by a group not run by Woodfibre or FortisBC."
+     },
+     {
+      "key": "b",
+      "label": "The BC Energy Regulator",
+      "means": "The provincial regulator would run the testing itself."
+     },
+     {
+      "key": "c",
+      "label": "The companies, with public results",
+      "means": "The companies would test and publish what they find."
+     },
+     {
+      "key": "d",
+      "label": "Squamish Nation, as a project regulator",
+      "means": "The Nation would play a lead role in testing."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/woodfibre-independent-air-testing-letter.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "woodfibre-independent-air-testing-letter.png"
+  },
+  {
+   "slug": "area-d-squamish-library-funding",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-22",
+   "head": "Regional district moves toward funding Squamish library for part of Area D",
+   "dek": "Electors in a portion of Electoral Area D may get a say on whether the Squamish-Lillooet Regional District can give money to the Squamish Public Library. The board gave the bylaw three readings, and it now goes to the Province of B.C. for approval. If approved, it moves to an alternative approval process, with notices in the Squamish Chief and on the regional district website.",
+   "gist": [
+    "The regional district board gave three readings to a bylaw that would let it give money to the Squamish Public Library.",
+    "The money would be given for a portion of Electoral Area D.",
+    "The Province of B.C. must approve the bylaw before anything else happens.",
+    "If it does, notices in the Squamish Chief and on the regional district website will tell electors how they can respond."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Step 1: done",
+     "v": "Board gives bylaw three readings"
+    },
+    {
+     "level": "mid",
+     "k": "Step 2: next",
+     "v": "Province of B.C. reviews the bylaw"
+    },
+    {
+     "level": "mid",
+     "k": "Step 3",
+     "v": "Alternative approval process, if approved"
+    },
+    {
+     "level": "mid",
+     "k": "Where to watch",
+     "v": "Squamish Chief, regional district website"
+    }
+   ],
+   "take": "Electors in the affected part of Electoral Area D can watch the Squamish Chief and the regional district website for notices, which come only if the Province approves the bylaw.",
+   "body": "[[glance]]\n\n## What happened\n\nIn a release on Dec. 22, the Squamish-Lillooet Regional District said its board gave three readings to a bylaw that creates a new service. Readings are formal stages a bylaw goes through. The bylaw is not yet adopted.\n\nThe service would let the regional district make a financial contribution to the Squamish Public Library for a portion of Electoral Area D.\n\nThe release does not say how much money the contribution would be, exactly which part of Electoral Area D is included, or when the next steps will happen.\n\n## What comes next and who it affects\n\n- The bylaw goes to the Province of B.C. for approval.\n- If the Province approves it, the bylaw moves to the alternative approval process (AAP). This is a way for electors in the area covered by the service to respond.\n- Notices about the alternative approval process will be published in the Squamish Chief and on the Squamish-Lillooet Regional District website.\n\nThe release does not explain how electors respond. The notices will set out the details, so electors in the affected part of Electoral Area D can watch for them in those two places.\n\nRead the [source release](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/3ac428f0835ecc6c5e26b2b05de52e11/6cd9fbfbbbbeeabe00dc6e15657d2f75).",
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/3ac428f0835ecc6c5e26b2b05de52e11/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    5.7,
+    5.8,
+    5.5,
+    6.5
+   ],
+   "social": "Live in Electoral Area D? You may get a chance to weigh in on money for the Squamish Public Library.\n\nThe regional district board has given three readings to a bylaw that would let it contribute to the library for a portion of Area D. No amount has been released yet. If the Province approves it, notices will appear in the Squamish Chief and on the regional district website, so watch both. What happens at each step:",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "Should the regional district help fund the Squamish library for part of Area D?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, contribute to the library",
+      "means": "The regional district would make a financial contribution to the library for part of Area D."
+     },
+     {
+      "key": "b",
+      "label": "Maybe, once the cost is known",
+      "means": "Electors would wait for the amount and area before deciding."
+     },
+     {
+      "key": "c",
+      "label": "No, do not create the new service",
+      "means": "The new service would not go ahead and no contribution would be made."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/area-d-squamish-library-funding.jpg",
+    "alt": "The Squamish River winding through a forested valley",
+    "caption": "The Squamish River valley, part of Area D.",
+    "credit": "Tim Gage, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_River_Valley_101.jpg"
+   },
+   "og": "area-d-squamish-library-funding.png"
+  },
+  {
    "slug": "new-council-first-seven-weeks-recap",
    "s": "council",
    "tier": "feature",
