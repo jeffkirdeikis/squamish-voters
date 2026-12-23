@@ -66,6 +66,123 @@
  ],
  "stories": [
   {
+   "slug": "king-tide-flooding-dec-24-29",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-23",
+   "head": "Squamish king tide may flood low spots Dec. 24 to 29. Here's what to do",
+   "dek": "Water in Howe Sound could rise high enough for some local flooding in Squamish over the holidays. The District of Squamish expects a king tide, a run of very high tides, from Dec. 24 to 29, with a storm surge starting Christmas Eve at 7:43 a.m. Sandbags are behind Brennan Park, and Loggers Lane at Vancouver Street may close briefly.",
+   "gist": [
+    "A king tide, a run of very high tides, plus a storm surge could flood some low spots in Squamish from Dec. 24 to 29.",
+    "The District's release, as reported, does not say when or how high the water will peak.",
+    "In November a weather forecaster said December's tides would sit 2 to 3 cm above 2022, when downtown flooded and storm surge added about 70 cm.",
+    "The District has opened its emergency centre at Level 1, may briefly close Loggers Lane at Vancouver Street, and has sandbags behind Brennan Park."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "King tide",
+     "v": "Dec. 24 to 29, surge from 7:43 a.m."
+    },
+    {
+     "level": "mid",
+     "k": "Possible closure",
+     "v": "Loggers Lane at Vancouver Street"
+    },
+    {
+     "level": "mid",
+     "k": "Sandbags",
+     "v": "Behind Brennan Park Recreation Centre"
+    },
+    {
+     "level": "mid",
+     "k": "Snow",
+     "v": "20 to 40 cm, today into Thursday"
+    },
+    {
+     "level": "mid",
+     "k": "Dikes",
+     "v": "About 20 to 21 km, incomplete"
+    }
+   ],
+   "bars": {
+    "surge": {
+     "title": "How much higher the water rose or was forecast to rise, in centimetres",
+     "rows": [
+      {
+       "label": "Dec. 2022, surge on king tide",
+       "v": 70,
+       "say": "about 70 cm"
+      },
+      {
+       "label": "Nov. 2026 forecast, above highest tides",
+       "v": 50,
+       "say": "20 to 50 cm",
+       "hl": true
+      }
+     ],
+     "note": "Dec. 2022: storm surge on top of the king tide, Squamish Chief. Nov. 2026: Environment Canada forecast water 20 to 50 cm higher than the highest astronomical tides, shown as one bar at the top of that range. The two use different baselines, so they are not a direct match. The size of this week's surge has not been given."
+    }
+   },
+   "take": "If your business had sandbags out in November, put them back now; free sandbags are behind Brennan Park Recreation Centre.",
+   "body": "[[glance]]\n\n## What the District expects\n\nThe District of Squamish is preparing for another king tide, a run of very high tides, in Howe Sound between Dec. 24 and 29, the [Squamish Chief reported](https://www.squamishchief.com/local-news/heavy-snow-and-king-tide-alert-issued-for-squamish-13164338). A storm surge, which pushes water higher than the tide alone, is expected starting Dec. 24 at 7:43 a.m. The District says the predicted tide plus the surge could rise to a level where localized flooding may occur. The District's release, as reported, does not say when or how high the water will peak.\n\nThe District's Emergency Operations Centre has been activated at Level 1, a routine or lower level of operation. If needed, it will bring back the flood control measures it used during the last king tide. Reports do not say whether a state of local emergency is in effect this time.\n\nDistrict staff and outreach workers are checking in with people living in the downtown encampment. In November, [Mayor Sean Easton](/council/sean-easton/) said the District was also [helping unhoused residents](https://www.cbc.ca/lite/story/9.7434984) living in an encampment along the waterways.\n\n## What you can do\n\n- Businesses that had sandbags out during the November king tides should put them back as a precaution.\n- A sandbag station is behind Brennan Park Recreation Centre. In November it was at the north end of the park and [open at all times](https://www.squamishchief.com/local-news/flood-update-squamish-crews-are-staying-vigilant-but-the-worst-of-the-high-tide-threat-has-passed-13065736), and the District said [shovels were provided](https://squamish.ca/government-and-administration/district-information/news/coast/).\n- Loggers Lane at Vancouver Street may close for a short time during the highest tide. If it does, keep a safe distance.\n- Watch for rising water, flooded trails or roads, and debris washed in by the tide.\n- In November, the District told people [not to drive across flooded roads, bridges or river crossings](https://squamish.ca/government-and-administration/district-information/news/coast/).\n- Sign up for free emergency messages by phone and email at [squamish.ca/squamishalert](https://squamish.ca/squamishalert).\n\n## Snow today into Thursday\n\nEnvironment Canada has a yellow snowfall warning for the Sea to Sky area from Squamish to Whistler. Yellow is the most common and lowest level of warning. About 20 to 40 centimetres of snow is expected along the corridor, easing Thursday morning. Visibility will likely be reduced at times and road closures are possible. Allow extra time and check [DriveBC](https://www.drivebc.ca) before you go. Our [today page](/today/) shows Highway 99, river and air conditions.\n\n## What happened in November\n\nThe District [declared a state of local emergency on Nov. 24](https://www.pentictonherald.ca/spare_news/article_7df8c6cc-eab7-5b45-8924-fe90f681a169.html) to speed up flood work, using [legal authority from the province](https://www.squamishchief.com/local-news/update-road-closures-and-sandbag-stations-in-place-ahead-of-peak-squamish-flood-risk-13053913). Crews built sandbag walls and berms along Loggers Lane, which closed between Main and Vancouver streets. Environment Canada said the surge would raise water 20 to 50 cm higher than the highest astronomical tides.\n\n[[bars surge]]\nAfterward, the District [told residents to keep their sandbags](https://www.squamishchief.com/local-news/flood-update-squamish-crews-are-staying-vigilant-but-the-worst-of-the-high-tide-threat-has-passed-13065736) for a late December king tide. A meteorologist said December's predicted tides would sit [about 2 to 3 cm above the December 2022 level](https://www.squamishchief.com/local-news/environment-canada-warns-of-flood-risk-in-squamish-similar-to-2022-event-13053913). In 2022, storm surge added [about 70 cm](https://www.squamishchief.com/local-news/update-road-closures-and-sandbag-stations-in-place-ahead-of-peak-squamish-flood-risk-13053913) on top of the king tide.\n\n## Floods and dikes: a timeline\n\n- 2017: the District adopted a [flood hazard plan](https://squamish.ca/sustainability-and-green-living/climate-action/climate-action/local-action/adaptation/) with long-term plans to upgrade the dikes.\n- Dec. 27, 2022: high tides [flooded downtown](https://www.squamishchief.com/local-news/high-tides-flood-downtown-core-6300605) from Victoria Street south to Cattermole Slough, between Loggers Lane and Third Avenue.\n- Nov. 24, 2026: state of local emergency declared.\n- November 2026: water [peaked between 8:30 and 8:39 a.m.](https://www.pentictonherald.ca/spare_news/article_7df8c6cc-eab7-5b45-8924-fe90f681a169.html) and downtown avoided major damage. Some trails and the Highway 99 underpass stayed closed because of high water and debris.\n- Dec. 24 to 29, 2026: the next king tide.\n\nSquamish's dike system, about [20 km long](https://www.pentictonherald.ca/spare_news/article_7df8c6cc-eab7-5b45-8924-fe90f681a169.html) (the [District says 21 km](https://squamish.ca/sustainability-and-green-living/climate-action/climate-action/local-action/adaptation/)), is incomplete. Some sections were built decades ago to outdated height and earthquake standards.\n\nThe District received a [$4 million grant](https://squamish.ca/yourgovernment/news/district-of-squamish-receives-4-million-grant-for-downtown-flood-protection-improvements) for a 200 m sea dike at X̱wún̓eḵw Park on the Mamquam Blind Channel, designed for one metre of sea level rise by 2100. Completion was expected by 2021; a later District page said construction was planned for 2023. We could not confirm whether it has been built.\n\nMore on [flood protection](/issues/flood-protection/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 24",
+    "small": "Storm surge expected from 7:43 a.m."
+   },
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/heavy-snow-and-king-tide-alert-issued-for-squamish-13164338"
+   ],
+   "review_scores": [
+    6.2,
+    6.9,
+    7.7,
+    7
+   ],
+   "researched": true,
+   "social": "Live or run a business in a low spot in Squamish? Water in Howe Sound could rise high enough for some local flooding starting Christmas Eve morning.\n\nThe District expects a king tide from Dec. 24 to 29, plus a storm surge that pushes water higher than the tide alone. Sandbags are behind Brennan Park. It is the second king tide run in about a month. Which road may close and what to watch for:",
+   "share": 4,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "poll": {
+    "q": "How high a priority should finishing Squamish's dikes be in the budget?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Top priority, even if taxes rise",
+      "means": "Dike upgrades would move ahead of other projects, with more tax money if needed."
+     },
+     {
+      "key": "b",
+      "label": "Important, but phase it in",
+      "means": "Dike work would continue on a longer schedule alongside other projects."
+     },
+     {
+      "key": "c",
+      "label": "Only with provincial or federal money",
+      "means": "The District would build more dikes mainly when grants cover the cost."
+     },
+     {
+      "key": "d",
+      "label": "Sandbags and emergency work are enough",
+      "means": "The District would keep relying on temporary measures during high tides."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/king-tide-flooding-dec-24-29.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "king-tide-flooding-dec-24-29.png"
+  },
+  {
    "slug": "capital-projects-2027-tiers",
    "s": "money",
    "tier": "card",
