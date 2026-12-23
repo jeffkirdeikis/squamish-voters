@@ -66,6 +66,70 @@
  ],
  "stories": [
   {
+   "slug": "holiday-fire-safety-tips-squamish",
+   "s": "safety",
+   "tier": "card",
+   "date": "2026-12-23",
+   "head": "E-bike for Christmas? Squamish fire chief says avoid charging it overnight",
+   "dek": "Squamish Fire Rescue Chief Aaron Foote says e-bike and e-scooter batteries need careful charging this Christmas, on top of the main holiday fire risks he lists: unattended stoves, overloaded outlets, candles and dry trees. He also says to test smoke and carbon monoxide alarms.",
+   "gist": [
+    "Squamish's fire chief says the busy holidays make it easy to forget about fire risks at home.",
+    "He says to stay in the kitchen while cooking, water a live tree every day and not overload outlets.",
+    "With more e-bikes and e-scooters given as gifts, he says battery charging needs care too.",
+    "He says to test your smoke and carbon monoxide alarms and keep a working fire extinguisher nearby."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "E-bike batteries",
+     "v": "Approved charger; not inside, overnight, nobody home"
+    },
+    {
+     "level": "mid",
+     "k": "Christmas tree",
+     "v": "Water daily; lights off at bedtime or when out"
+    },
+    {
+     "level": "mid",
+     "k": "Alarms",
+     "v": "Test smoke and carbon monoxide alarms"
+    },
+    {
+     "level": "mid",
+     "k": "Candles",
+     "v": "Sturdy holders or flameless LEDs"
+    },
+    {
+     "level": "mid",
+     "k": "Extinguisher",
+     "v": "At least one working, close by"
+    }
+   ],
+   "take": "Test your smoke and carbon monoxide alarms, and charge e-bike and e-scooter batteries only with the manufacturer-approved charger, avoiding charging inside, overnight or when nobody is home.",
+   "body": "[[glance]]\n\nSquamish Fire Rescue Chief Aaron Foote says to avoid charging e-bike and e-scooter batteries inside, overnight or when nobody is home. He shared his holiday safety advice with [The Squamish Chief](https://www.squamishchief.com/local-news/heres-how-not-to-burn-down-your-house-this-christmas-squamish-13164187), saying the holidays are a busy time and it is easy to get distracted and forget about seasonal fire risks.\n\n## The main holiday risks\n\nThe main holiday fire risks he lists are stoves left alone while cooking, overloaded electrical outlets, candles in the wrong spot and dry Christmas trees.\n\n## Batteries are a growing concern\n\nE-bikes and e-scooters are becoming more popular as presents, so Foote says it is important to think about battery safety. \"Always use the manufacturer-approved charger, avoid charging batteries inside, overnight, or when nobody is home, and never charge them near exits or anything flammable,\" he said.\n\n## Quick checklist to save\n\n- Test smoke and carbon monoxide alarms to make sure they work.\n- Keep at least one working fire extinguisher close by.\n- Water a live tree daily, keep it away from heat sources, and turn off decorative lights at bedtime or when you leave home.\n- Stay in the kitchen while cooking, keep kids clear of the stove and have a lid handy for grease flare ups.\n- Don't overload outlets or run power cords under rugs or furniture.\n- Keep candles in sturdy holders, away from curtains and other things that burn, or use flameless LEDs.\n- Charge batteries with the manufacturer-approved charger, not inside, overnight or when nobody is home, and never near exits or anything flammable.\n\nFoote said following these few simple steps can go a long way toward keeping families and homes safe this season. More local safety news is on our [policing and safety page](/issues/policing-and-safety/).",
+   "src": [
+    "The Squamish Chief",
+    "https://www.squamishchief.com/local-news/heres-how-not-to-burn-down-your-house-this-christmas-squamish-13164187"
+   ],
+   "review_scores": [
+    6.7,
+    6.3,
+    7,
+    7.7
+   ],
+   "social": "Is a new e-bike or e-scooter waiting under your tree this year?\n\nSquamish's fire chief says avoid charging its battery inside, overnight or when nobody's home. Plus his quick checklist for the stove, tree, candles and alarms.",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/holiday-fire-safety-tips-squamish.jpg",
+    "alt": "A man reaches up to press the test button on a ceiling-height smoke alarm in a home kitchen hallway.",
+    "caption": "Testing a smoke alarm at home, one of the fire-safety steps recommended for the holidays.",
+    "credit": "U.S. Consumer Product Safety Commission, Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Fire_Safety_-_Person_with_a_prosthetic_leg_testing_their_smoke_alarm.jpg"
+   },
+   "og": "holiday-fire-safety-tips-squamish.png"
+  },
+  {
    "slug": "king-tide-flooding-dec-24-29",
    "s": "safety",
    "tier": "card",
