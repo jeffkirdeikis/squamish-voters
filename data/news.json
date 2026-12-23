@@ -66,6 +66,186 @@
  ],
  "stories": [
   {
+   "slug": "capital-projects-2027-tiers",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-22",
+   "head": "Squamish ranks 62 proposed projects. Here's what makes the top 14",
+   "dek": "Fourteen of 62 proposed building and repair projects sit in the District of Squamish's top two priority tiers, after council kept an 11.6% target for 2027 property tax revenue. The news release estimates about $2.94 million is available for 2027 but does not say what that covers.",
+   "gist": [
+    "Council looked at a first list of 62 building and repair projects the District of Squamish could take on in the coming years.",
+    "The top 14 are projects required by law, permits or WorkSafeBC, plus projects for water supply, fire protection, keeping services running and grants that expire.",
+    "The news release does not say which projects are on the list, what each costs, or what the estimated $2.94 million for 2027 covers.",
+    "Final budget approval is set for early February, and you can email your views to budgetfeedback@squamish.ca."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Projects proposed",
+     "v": "62, in four tiers"
+    },
+    {
+     "level": "mid",
+     "k": "Top two tiers",
+     "v": "4 required; 10 for water, fire, services, grants"
+    },
+    {
+     "level": "mid",
+     "k": "Release estimate",
+     "v": "About $2.94M available for 2027"
+    },
+    {
+     "level": "mid",
+     "k": "2027 capital plan",
+     "v": "About $25M"
+    },
+    {
+     "level": "mid",
+     "k": "Unfunded transportation",
+     "v": "$58.7M: 8 projects"
+    }
+   ],
+   "bars": {
+    "tiers": {
+     "title": "Proposed capital projects by tier (number of projects)",
+     "rows": [
+      {
+       "label": "Tier 1: required",
+       "v": 4,
+       "say": "4 projects",
+       "hl": true
+      },
+      {
+       "label": "Tier 2: water, fire, grants",
+       "v": 10,
+       "say": "10 projects",
+       "hl": true
+      },
+      {
+       "label": "Tiers 3 and 4: lower",
+       "v": 48,
+       "say": "48 projects"
+      }
+     ],
+     "note": "Source: District of Squamish news release, Dec. 22, 2026. Tiers 3 and 4 combined is our arithmetic (62 minus 14)."
+    },
+    "taxes": {
+     "title": "2027 property tax revenue (per cent)",
+     "rows": [
+      {
+       "label": "Revenue target kept",
+       "v": 11.6,
+       "say": "11.6%",
+       "hl": true
+      },
+      {
+       "label": "Share for committed costs",
+       "v": 6.6,
+       "say": "6.6%"
+      }
+     ],
+     "note": "Source: Squamish Chief, Dec. 2026. 11.6% is the revenue target council kept; 6.6% is the share covering costs already committed."
+    },
+    "plans": {
+     "title": "Squamish 10 year capital plans and funding (millions of dollars)",
+     "rows": [
+      {
+       "label": "2026 to 2035 plan, plus $100M Cheekeye Barrier",
+       "v": 347,
+       "say": "$347M"
+      },
+      {
+       "label": "2027 to 2036 plan",
+       "v": 357,
+       "say": "$357M",
+       "hl": true
+      },
+      {
+       "label": "2027 to 2036: from reserves",
+       "v": 249,
+       "say": "$249M"
+      },
+      {
+       "label": "2027 to 2036: other sources",
+       "v": 108,
+       "say": "$108M"
+      }
+     ],
+     "note": "Sources: Squamish Chief, Jan. 2026 ($347 million, plus $100 million for the Cheekeye Barrier not shown); Squamish Chief, Oct. 2026 ($357 million, $249 million from reserves). Other sources is our arithmetic ($357 million minus $249 million)."
+    }
+   },
+   "take": "Residents can email views on the 2027 budget to budgetfeedback@squamish.ca before final adoption, which is set for early February.",
+   "body": "[[glance]]\n\n## What makes the top 14\n\nCouncil received a staff report on 62 proposed capital projects for the District's financial plan. Capital projects are things a town builds, buys or replaces. The list comes after council kept an [11.6% target for 2027 property tax revenue](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953). The projects are grouped into four tiers:\n\n- **Tier 1:** four projects required by legislation, permits or WorkSafeBC.\n- **Tier 2:** ten projects on water supply, fire protection, keeping services running, and grant money only available for a limited time.\n- **Tiers 3 and 4:** the other 48 (our arithmetic), which are lower priority.\n\n[[bars tiers]]\nThe release estimates about $2.94 million is available for 2027, while the Squamish Chief reported the [2027 capital plan at about $25 million](https://www.squamishchief.com/local-news/squamish-municipal-budget-2027-heres-what-is-in-the-capital-plan-12894020); the release does not explain how the two figures relate. All figures are preliminary.\n\n## What the release does not say\n\n- Which projects are in each tier, or what each one costs.\n- Where the $2.94 million comes from.\n- Which grant deadlines put Tier 2 projects under time pressure.\n- Whether Tier 3 and 4 projects would be delayed or cut, or when council will vote on the tiers.\n\nThe release calls this the 2027 to 2031 Financial Plan. The District's budget page describes a [10 year plan for 2027 to 2036](https://letstalksquamish.ca/budget-2027).\n\n## The bigger budget picture\n\nThe new council voted to keep the previous council's 2027 budget. Of the 11.6% revenue target, 6.6% is the share covering costs already committed, and the District needs about $6.3 million more in tax revenue for 2027. Staff warned that changing course this late would delay dozens of projects ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)). [Mayor Sean Easton](/council/sean-easton/) had proposed holding 2027 property tax revenue at 2026 levels ([Squamish Reporter](https://www.squamishreporter.com/2026/11/16/squamish-mayor-property-tax-revenue-2027/)).\n\n[[bars taxes]]\nThe 10 year plan totals $357 million, with about $249 million planned to come from District reserves. Staff have said reserves and debt capacity are limits ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-municipal-budget-2027-heres-what-is-in-the-capital-plan-12894020)). The first plan, for 2026 to 2035, had $347 million plus $100 million for the Cheekeye Barrier ([Squamish Chief](https://www.squamishchief.com/local-news/update-tough-budget-squamish-council-adopts-first-decade-long-financial-plan-11710524)).\n\n[[bars plans]]\nSeparately, eight transportation projects worth $58,657,000, including a second downtown entrance, have no confirmed funding and stay out of the budget bylaw until a source is approved. Possible sources include development cost charges, grants, reserves and borrowing. The District created this unfunded list in 2025 ([Squamish Reporter](https://www.squamishreporter.com/2026/11/03/squamish-transportation-projects-58-million-unfunded/)).\n\n## How to take part\n\n- Email budgetfeedback@squamish.ca. We could not find when feedback closes.\n- Council scheduled an extra two day budget review after engagement ends, and final adoption is set for [early February](https://www.squamishchief.com/local-news/squamish-council-adds-town-hall-to-dec-14-budget-meeting-13114228).\n- Watch council meetings on CivicWeb. The District will publish a What We Heard Report ([Let's Talk Squamish](https://letstalksquamish.ca/budget-2027)).\n- Follow the debate on our [property taxes](/issues/property-taxes/) page, or read [how council works](/how-council-works/).\n\nSource: [District of Squamish news release](https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/7e81ced5e64a21c53166b2b05de593b6/6cd9fbfbbbbeeabe00dc6e15657d2f75)",
+   "visual": {
+    "type": "big",
+    "big": "62",
+    "small": "Proposed capital projects"
+   },
+   "src": [
+    "News release",
+    "https://e1.envoke.com/ext/click/go/72b42360f6f117b691464136292515ef/7e81ced5e64a21c53166b2b05de593b6/6cd9fbfbbbbeeabe00dc6e15657d2f75"
+   ],
+   "review_scores": [
+    5.8,
+    6,
+    7,
+    6
+   ],
+   "researched": true,
+   "social": "Of 62 projects the District of Squamish could build or fix in the coming years, 14 sit at the top: 4 required by law, permits or WorkSafeBC, and 10 for water supply, fire protection, keeping services running and grants that expire.\n\nThe news release estimates about $2.94 million is available for 2027 but does not say what that covers or which projects made the list. What we know about the ranking and the bigger budget:",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "After the required projects, what should Squamish fund first?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Water supply and fire protection",
+      "means": "Money would go first to safety and basic services."
+     },
+     {
+      "key": "b",
+      "label": "Projects with grants that expire",
+      "means": "The District would use outside money before it runs out."
+     },
+     {
+      "key": "c",
+      "label": "Transportation projects off the list",
+      "means": "The District would seek money for unfunded transportation projects, like a second downtown entrance, which sit outside the 62."
+     },
+     {
+      "key": "d",
+      "label": "Fewer projects to ease taxes",
+      "means": "Lower tier projects would wait so less tax money is needed."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/capital-projects-2027-tiers.jpg",
+    "alt": "Stone sign reading Squamish Town Centre in a planted median, with the granite face of the Stawamus Chief behind",
+    "caption": "The entrance to downtown Squamish, below the Stawamus Chief.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "photos": [
+    {
+     "file": "/news/photos/capital-projects-2027-tiers-2.jpg",
+     "alt": "Aerial view of Squamish neighbourhoods, highway and forested valley with snowy peaks beyond",
+     "caption": "Squamish and the valley to the north, seen from above.",
+     "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+    },
+    {
+     "file": "/news/photos/capital-projects-2027-tiers-3.jpg",
+     "alt": "Cleveland Avenue in downtown Squamish with shops, parked cars and a snow-capped mountain in the distance",
+     "caption": "Cleveland Avenue in downtown Squamish.",
+     "credit": "The original uploader was Damieng at English Wikipedia., CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:SquamishMain.jpg"
+    }
+   ],
+   "og": "capital-projects-2027-tiers.png"
+  },
+  {
    "slug": "regional-district-2027-budget-drafts",
    "s": "money",
    "tier": "card",
