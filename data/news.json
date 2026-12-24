@@ -1066,6 +1066,154 @@
    "og": "squamish-nation-fireworks-ban-reminder.png"
   },
   {
+   "slug": "woodfibre-2025-update-1276-worker-beds",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-19",
+   "head": "Woodfibre LNG says ships hold 1,276 beds; post skips Dec. 7 inspection",
+   "dek": "Woodfibre LNG says its two floating worker ships at the plant site now hold 1,276 beds. The claim is in its 2025 Sustainability Update, posted Dec. 19. The post does not mention two provincial inspection notices dated Dec. 7, 2026.",
+   "gist": [
+    "Woodfibre LNG posted its own yearly report on how building its gas export plant near Squamish went in 2025.",
+    "The company says two worker ships at the site hold 1,276 beds, which it says eases pressure on local housing and health care.",
+    "Its Dec. 19 post does not mention a Dec. 7 provincial inspection record with two notices of non-compliance, about equipment maintenance and how waste and hydrocarbons were handled.",
+    "We found no comment period for the report, but anyone can read it online and check the province's project page for new inspection records."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Worker beds",
+     "v": "1,276 on two ships, Woodfibre says"
+    },
+    {
+     "level": "mid",
+     "k": "Greenhouse gases",
+     "v": "17,952 tonnes in 2025, Woodfibre says"
+    },
+    {
+     "level": "mid",
+     "k": "Waste removed",
+     "v": "181,000+ tonnes, Woodfibre says"
+    },
+    {
+     "level": "mid",
+     "k": "Nation contracts",
+     "v": "$216 million in 2025, Woodfibre says"
+    },
+    {
+     "level": "mid",
+     "k": "Reported cost",
+     "v": "US$8.8 billion, Global Energy Monitor"
+    }
+   ],
+   "bars": {
+    "beds": {
+     "title": "Beds on the Woodfibre worker ships",
+     "rows": [
+      {
+       "label": "MV Saga X (second ship)",
+       "v": 640,
+       "say": "about 640+"
+      },
+      {
+       "label": "Both ships",
+       "v": 1276,
+       "say": "1,276",
+       "hl": true
+      }
+     ],
+     "note": "Sources: CBC News (Saga X, about 640 or more beds); Woodfibre LNG (1,276 on both ships)."
+    },
+    "votes": {
+     "title": "Squamish council votes on a floating worker camp permit (votes on the winning side)",
+     "rows": [
+      {
+       "label": "Apr. 30, 2024: against",
+       "v": 4,
+       "say": "4 to 3 against"
+      },
+      {
+       "label": "About a year later: for",
+       "v": 5,
+       "say": "5 to 2 for",
+       "hl": true
+      }
+     ],
+     "note": "Sources: CBC News, May 2024; Business in Vancouver, Aug. 2025. The second vote date is approximate."
+    },
+    "progress": {
+     "title": "Woodfibre plant construction reported done (%)",
+     "rows": [
+      {
+       "label": "July 2026",
+       "v": 70,
+       "say": "70%"
+      },
+      {
+       "label": "About Oct. 2026",
+       "v": 75,
+       "say": "75%",
+       "hl": true
+      }
+     ],
+     "note": "Sources: Business Examiner, July 2026; Pulp and Paper Canada, Oct. 2026."
+    }
+   },
+   "take": "There is no comment period for Woodfibre's 2025 report, but provincial inspection records for the plant are posted on the Environmental Assessment Office project page.",
+   "body": "[[glance]]\n\n## What Woodfibre says\n\nWoodfibre LNG, the company building a gas export plant near Squamish, says a second floating worker ship raised the number of beds at the site to 1,276. It says this helps reduce pressure on local housing, health care and community services. In July 2026, about 1,300 workers were reported living on the two ships ([Business Examiner](https://businessexaminer.ca/bc-news/item/woodfibre-lng-s-us-8-8-billion-terminal-hits-70-per/)).\n\nThe Dec. 19 post says nothing about flaring, noise, light or marine traffic, or how many workers live in town. It also does not mention two provincial inspection notices dated Dec. 7, 2026 (more below). Anyone can follow new inspection records on the [province's project page](https://www.projects.eao.gov.bc.ca/p/588511e1aaecd9001b8272e7). We found no comment period or open house tied to the report.\n\nThe report is called Building Towards Responsible Operations. It is the company's third yearly update and covers Jan. 1 to Dec. 31, 2025. The [full report](https://woodfibrelng.ca/wp-content/uploads/2026/11/WLNG-Sustainability-Report-2025-v4.pdf) sits in a November 2026 upload folder, so it appears to have been online before the post. All figures are the company's own. Background is on our [Woodfibre LNG page](/issues/woodfibre-lng/).\n\n## The company's numbers for 2025\n\n- 17,952 tonnes of greenhouse gases, counted as carbon dioxide equivalent, from construction. Woodfibre calls these Scope 1 and 2 emissions, meaning gases from its own work and from the energy it buys. It says it bought voluntary carbon credits to offset them. The post gives no figure from earlier years to compare.\n- More than 181,000 tonnes of old contaminated soil, asphalt and other waste removed from the former industrial site.\n- $216 million in contracts with vendors linked to the Squamish Nation.\n- More than four million work hours without an injury that caused lost work time.\n\nWoodfibre says it will be \"the world's first net zero LNG facility\" ([Woodfibre LNG](https://woodfibrelng.ca/sustainability/)). The post works with the Squamish Nation as an environmental regulator of the project. The Nation issued its own environmental certificate on Oct. 14, 2015 ([provincial document](https://projects.eao.gov.bc.ca/api/document/5966a0e53acbf9001de7ea44/fetch)).\n\nThe Dec. 19 post does not say where the waste went, who sold the carbon credits or what they cost, or what the $216 million covers.\n\n## How the floating camps got here\n\nThe beds are on the MV Isabelle X and the MV Saga X. The company says both will stay until the plant is finished in 2027 ([CBC News](https://www.cbc.ca/news/canada/british-columbia/woodfibre-lng-2nd-floatel-squamish-9.6995651)).\n\n[[bars beds]]\n- October 2019: Woodfibre first asked to allow a floating camp ([Woodfibre LNG](https://woodfibrelng.ca/news/2019/10/29/woodfibre-lng-project-to-seek-expanded-worker-housing-options/)).\n- About November 2023: the provincial Environmental Assessment Office (EAO) approved the first ship, with conditions including a gender and cultural safety plan ([Coast Reporter](https://www.coastreporter.net/bc-news/wlng-workforce-floatel-set-for-squamish-receives-eao-approval-7836685)).\n- April 30, 2024: council voted 4 to 3 against a permit for one year ([CBC News](https://www.cbc.ca/news/canada/british-columbia/squamish-floatel-permit-rejected-1.7190738)).\n- About a year later: council voted 5 to 2 for a temporary use permit for two years. Bylaw staff said they had no formal complaints about the first ship in its first year ([Business in Vancouver](https://www.biv.com/biv-rss-newsletter/squamish-council-approves-two-year-permit-for-woodfibre-lng-floatels-11010557)).\n- June 11, 2025: Woodfibre applied for the second ship ([EAO filing](https://www.projects.eao.gov.bc.ca/api/document/685ae5482d454f00225bfdee/fetch/WLNG%20floatel%202%20amendment%2020250611.pdf)).\n- November 2025: the EAO, the federal impact agency and the Squamish Nation approved it; the company said it adds 642 rooms ([Baird Maritime](https://www.bairdmaritime.com/offshore/vessels-rigs/offshore-accommodation/canadas-woodfibre-lng-secures-regulatory-approval-for-second-accommodation-vessel)). It arrived late that month.\n\n[[bars votes]]\n## Inspection findings not in the company's post\n\n- Dec. 7, 2026 record: two notices of non-compliance, about equipment maintenance and how waste and hydrocarbons were handled ([Squamish Chief](https://www.squamishchief.com/local-news/woodfibre-lng-issued-two-notices-of-non-compliance-by-environmental-assessment-office-13135555)). This is after the 2025 report period.\n- July 9, 2025: an EAO warning that Woodfibre was not complying with Condition 29.1 ([EAO record](https://projects.eao.gov.bc.ca/demi-search/documents/688cf5b1f05bd00022d278ee/download?inline=1)).\n- Inspection begun Aug. 27, 2025: found Woodfibre not complying with Condition 8 ([inspection record](https://projects.eao.gov.bc.ca/api/document/6952b02cf9fc670015aedea1/fetch/WOOLNG_20250054_IR001_V2.pdf)).\n\nThe two 2025 findings fall inside the report's period and are not in the Dec. 19 post. We did not check whether the full report mentions them.\n\n## Cost and what comes next\n\nThe plant is reported to cost US$8.8 billion, up from an earlier estimate of US$5.1 billion ([Global Energy Monitor](https://www.gem.wiki/Woodfibre_LNG_Terminal)). It is designed to make 2.1 million tonnes of LNG a year ([Coast Reporter](https://www.coastreporter.net/local-news/icymi-woodfibre-lng-project-hits-halfway-mark-with-arrival-of-new-modules-11157163)).\n\nConstruction was reported 70% done in July 2026 and 75% done by about October, with finishing expected by the middle of 2027 ([Pulp and Paper Canada](https://www.pulpandpapercanada.com/lng-facility-replacing-woodfibre-pulp-mill-to-generate-billions-report/)) or the end of 2027 ([Canadian Press](https://ca.news.yahoo.com/woodfibre-lng-reaches-milestone-spotlight-130011614.html)).\n\n[[bars progress]]\nFortisBC finished digging the pipeline tunnel, nine kilometres long, between Squamish and the site in September 2026 ([Woodfibre LNG](https://woodfibrelng.ca/news/2026/09/23/)), as listed on Woodfibre's news page. The company also lists a $900,000 gift toward a Squamish CT scanner in October 2026. Woodfibre says its next priorities are monitoring, work with the Squamish Nation, emissions and community engagement.",
+   "visual": {
+    "type": "big",
+    "big": "1,276",
+    "small": "Worker beds on two ships at the Woodfibre site"
+   },
+   "src": [
+    "Woodfibre LNG",
+    "https://woodfibrelng.ca/news/2026/12/19/woodfibre-lng-releases-2025-sustainability-update-highlighting-progress-in-responsible-development/"
+   ],
+   "review_scores": [
+    6.2,
+    6.2,
+    6.7,
+    6.2
+   ],
+   "researched": true,
+   "social": "About 1,276 construction workers can now sleep on two ships at the Woodfibre site, which the company says eases pressure on Squamish housing and health care.\n\nWoodfibre LNG's Dec. 19 post on its 2025 report does not mention a Dec. 7 provincial inspection record with two notices of non-compliance, about equipment maintenance and how waste and hydrocarbons were handled.",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "How do you feel about Woodfibre housing its workers on ships at the plant site?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Better than housing them in town",
+      "means": "Workers stay at the site instead of renting homes in Squamish."
+     },
+     {
+      "key": "b",
+      "label": "Fine until 2027, then they should go",
+      "means": "The ships leave once construction ends, as the company says."
+     },
+     {
+      "key": "c",
+      "label": "Should not have been allowed",
+      "means": "Workers would have been housed in town or elsewhere instead."
+     },
+     {
+      "key": "d",
+      "label": "Need more facts before deciding",
+      "means": "More public data on effects would come first."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/woodfibre-2025-update-1276-worker-beds.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "woodfibre-2025-update-1276-worker-beds.png"
+  },
+  {
    "slug": "squamish-petition-paid-pet-leave",
    "s": "money",
    "tier": "card",
