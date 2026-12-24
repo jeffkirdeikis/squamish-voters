@@ -66,6 +66,360 @@
  ],
  "stories": [
   {
+   "slug": "business-licence-renewal-dec-31",
+   "s": "money",
+   "tier": "brief",
+   "date": "2026-12-24",
+   "head": "Squamish business licences due before Dec. 31; no credit cards by phone",
+   "dek": "If your Squamish business holds a District licence, your 2027 renewal must be paid before December 31, 2026. Notices are in the mail, and you can pay online or at Municipal Hall, but no longer by credit card over the phone.",
+   "gist": [
+    "The District of Squamish has mailed renewal notices for 2027 business licences.",
+    "Businesses must renew before December 31, 2026, so Wednesday, December 30 is the last weekday to pay in person.",
+    "You can pay online with the codes on your notice, or at Municipal Hall with a card or cheque.",
+    "If your notice or codes are missing, email the District today, since a reply can take 24 to 48 hours."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Deadline",
+     "v": "Before Dec. 31, 2026"
+    },
+    {
+     "level": "mid",
+     "k": "In person ends",
+     "v": "Wed. Dec. 30, 4:30 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Pay online",
+     "v": "squamish.ca/payonline"
+    },
+    {
+     "level": "mid",
+     "k": "Pay in person",
+     "v": "Municipal Hall, 37955 Second Avenue"
+    },
+    {
+     "level": "mid",
+     "k": "Missing notice",
+     "v": "Email, allow 24 to 48 hours"
+    }
+   ],
+   "bars": {
+    "days": {
+     "title": "Days from today (Thursday, Dec. 24) to each step",
+     "rows": [
+      {
+       "label": "Today",
+       "v": 0,
+       "say": "Thu. Dec. 24"
+      },
+      {
+       "label": "Email reply by",
+       "v": 2,
+       "say": "Sat. Dec. 26"
+      },
+      {
+       "label": "In person ends",
+       "v": 6,
+       "say": "Wed. Dec. 30, 4:30"
+      },
+      {
+       "label": "Deadline",
+       "v": 7,
+       "say": "Before Dec. 31",
+       "hl": true
+      }
+     ],
+     "note": "Dates from District of Squamish E-News; day counts are our arithmetic."
+    }
+   },
+   "take": "Pay your 2027 business licence renewal online any time before December 31, or at Municipal Hall by 4:30 p.m. Wednesday, December 30.",
+   "body": "[[glance]]\n\n## Time is short\n\nThe District of Squamish has mailed all 2027 business licence renewal notices, and licences must be renewed before December 31, 2026. More local business news is on our [jobs and economy](/issues/jobs-and-economy/) page.\n\n- **Online:** any time before Dec. 31.\n- **In person:** by 4:30 p.m. Wednesday, Dec. 30.\n\nThe notice lists regular hours only (Monday to Friday, 8:30 a.m. to 4:30 p.m.) and does not mention holiday closures, so paying online is the safest option.\n\n[[bars days]]\n## How to pay\n\n- **Online:** go to [squamish.ca/payonline](https://squamish.ca/payonline) and use the Account Number and Access Code printed on your renewal notice.\n- **In person:** at Municipal Hall, 37955 Second Avenue, from 8:30 a.m. to 4:30 p.m., Monday to Friday. The District takes Visa, Mastercard, Debit or cheque.\n\nThe District no longer accepts credit card payments over the phone.\n\n## If your notice is missing\n\nIf your notice or its Account Number and Access Code are missing, email [businesslicence@squamish.ca](mailto:businesslicence@squamish.ca). Allow 24 to 48 hours for a reply. Email today and a reply could take until Saturday, Dec. 26.\n\nSource: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec. 31",
+    "small": "Renew before this date"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.5,
+    6.8,
+    6.7,
+    6.7
+   ],
+   "social": "Your 2027 Squamish business licence renewal is due before December 31, and the District no longer takes credit card payments over the phone.\n\nPay online at squamish.ca/payonline or at Municipal Hall. Missing your notice or codes? Email businesslicence@squamish.ca and allow 24 to 48 hours for a reply. Full details:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/business-licence-renewal-dec-31.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "business-licence-renewal-dec-31.png"
+  },
+  {
+   "slug": "advisory-design-panel-seats-open",
+   "s": "council",
+   "tier": "brief",
+   "date": "2026-12-24",
+   "head": "Squamish seeks two members for its Advisory Design Panel; apply by Jan. 11",
+   "dek": "The District of Squamish has two member-at-large vacancies on its Advisory Design Panel, which reviews and gives advice on development permit applications. The deadline to apply is 5 p.m. on January 11, 2027.",
+   "gist": [
+    "The District of Squamish has two open member-at-large seats on its Advisory Design Panel.",
+    "The panel gives advice on development permit applications and other matters referred by Council.",
+    "The panel advises only, and the notice does not say who can apply.",
+    "The deadline is 5 p.m. on January 11, 2027, and you can apply by email or mail."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Open seats",
+     "v": "2"
+    },
+    {
+     "level": "mid",
+     "k": "Seat type",
+     "v": "Member at large"
+    },
+    {
+     "level": "mid",
+     "k": "Deadline",
+     "v": "Jan 11, 2027, 5 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "How to apply",
+     "v": "By email or by mail"
+    }
+   ],
+   "take": "The deadline is 5 p.m. on January 11, 2027; the notice does not say who is eligible, so email corporateofficer@squamish.ca with questions.",
+   "body": "[[glance]]\n\n## What is open\n\nThe District of Squamish is taking applications for two member-at-large vacancies on its Advisory Design Panel.\n\nThe panel reviews and provides advice on development permit applications and other matters referred by Council. Its role is advisory: it gives advice rather than making the final decision.\n\n## How to apply\n\nThere are two ways to send an application:\n\n- By email to corporateofficer@squamish.ca\n- By mail to Corporate Officer, District of Squamish, 37955 Second Avenue, P.O. Box 310, Squamish, BC V8B 0A3\n\nThe deadline is 5 p.m. on January 11, 2027.\n\n## Timeline\n\n- December 24, 2026: notice posted in District E-News\n- January 11, 2027, 5 p.m.: deadline to apply\n- 18 days from notice to deadline (our arithmetic)\n\nSource: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/), December 24, 2026.\n\n## What the notice does not say\n\nThe notice does not explain what a member-at-large is, who is eligible to apply, or what an application should include. Questions can go to the Corporate Officer at corporateofficer@squamish.ca.\n\n## Learn more\n\nOur [plain guide to council](/how-council-works/) explains how Squamish council works. For more on building and growth in town, see our [growth and development page](/issues/growth-and-development/).",
+   "visual": {
+    "type": "big",
+    "big": "Jan 11",
+    "small": "Application deadline"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.5,
+    7.2,
+    5.8,
+    6.8
+   ],
+   "social": "Want to help advise on development permit applications in Squamish? The District has two open seats on its Advisory Design Panel.\n\nThe two vacancies are member-at-large seats, and the deadline is 5 p.m. on January 11, 2027. What the panel does and where to send your application:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/advisory-design-panel-seats-open.jpg",
+    "alt": "Downtown Squamish street with the Stawamus Chief behind",
+    "caption": "Downtown Squamish, with the Stawamus Chief behind.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "og": "advisory-design-panel-seats-open.png"
+  },
+  {
+   "slug": "squamish-2027-budget-feedback-jan-5",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-24",
+   "head": "Have a say on Squamish's draft 2027 budget before Jan. 5. Here's how",
+   "dek": "Comment online or at Brennan Park and The 55 Activity Centre. The District says feedback goes into its Jan. 5 budget presentation to council.",
+   "gist": [
+    "The District of Squamish has a draft plan, called the 2027 Budget Book, that shows how it wants to spend money next year.",
+    "Residents can read it and share their thoughts on town spending online or at two displays in town.",
+    "The District says comments will be part of the January 5 budget presentation to council.",
+    "You can comment on the Let's Talk Squamish budget page or stop by a display at Brennan Park Recreation Centre or The 55 Activity Centre."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Presentation",
+     "v": "Jan. 5, to council"
+    },
+    {
+     "level": "mid",
+     "k": "Comment online",
+     "v": "Let's Talk Squamish budget page"
+    },
+    {
+     "level": "mid",
+     "k": "In person",
+     "v": "Brennan Park, The 55 Activity Centre"
+    },
+    {
+     "level": "mid",
+     "k": "Cutoff",
+     "v": "Not in notice; check Let's Talk page"
+    }
+   ],
+   "take": "Comment at letstalksquamish.ca/budget-2027 or at the displays at Brennan Park Recreation Centre and The 55 Activity Centre so your feedback can be part of the Jan. 5 presentation to council.",
+   "body": "[[glance]]\n\n## What is happening\n\nThe District of Squamish says there is still time to comment on its proposed 2027 budget. The plan is set out in the 2027 Budget Book. That is the District's draft budget, the document that shows how it proposes to spend money next year.\n\nThe District is asking residents to review the Budget Book and share thoughts on municipal spending. It says comments and feedback will be included in the January 5 budget presentation to council.\n\nThe District's notice itself gives no dollar figures and no property tax change. Those details are in the Budget Book, so read it before you comment. You can find it on the [Let's Talk budget page](https://letstalksquamish.ca/budget-2027).\n\nFor background on property taxes in Squamish, see our [property taxes](/issues/property-taxes/) page.\n\n## How to take part\n\n- Online: read the proposed 2027 Budget Book and comment at [letstalksquamish.ca/budget-2027](https://letstalksquamish.ca/budget-2027)\n- In person: visit the budget display at Brennan Park Recreation Centre\n- In person: visit the budget display at The 55 Activity Centre\n- Display hours: the notice does not list them, and holiday hours may differ, so check the Let's Talk page or call the facility before you go\n- Cutoff: the notice does not give one, so check the Let's Talk page\n\n## Who hears the presentation\n\nThe presentation goes to Squamish council on January 5: [Mayor Sean Easton](/council/sean-easton/) and Councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/). Our guide to [how council works](/how-council-works/) explains how budget decisions are made.\n\nSource: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/)",
+   "visual": {
+    "type": "big",
+    "big": "Jan 5",
+    "small": "Budget presentation to council"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.5,
+    6,
+    6.5,
+    6.5
+   ],
+   "social": "How should Squamish spend its money next year? You can tell the District now, online or in person at Brennan Park Recreation Centre or The 55 Activity Centre.\n\nThe District's draft 2027 budget is open for comment, and the District says feedback will be included in its January 5 budget presentation to council. Read the plan and comment at letstalksquamish.ca/budget-2027",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "Will you comment on the proposed 2027 budget?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, online",
+      "means": "You would share your views on the Let's Talk Squamish budget page."
+     },
+     {
+      "key": "b",
+      "label": "Yes, at a display",
+      "means": "You would visit Brennan Park or The 55 Activity Centre to comment."
+     },
+     {
+      "key": "c",
+      "label": "No, I won't comment",
+      "means": "You would not send in feedback."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-2027-budget-feedback-jan-5.jpg",
+    "alt": "Aerial view of Squamish with mountains behind",
+    "caption": "Squamish from above.",
+    "credit": "Madhumanti Mandal, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Downtown_Squamish.jpg"
+   },
+   "og": "squamish-2027-budget-feedback-jan-5.png"
+  },
+  {
+   "slug": "squamish-state-of-local-emergency-king-tides",
+   "s": "safety",
+   "tier": "lead",
+   "date": "2026-12-24",
+   "head": "Squamish declares second flood emergency in a month as king tides return",
+   "dek": "Squamish is under a State of Local Emergency for the second time in about a month, with king tides forecast through December 29. A king tide storm surge was expected starting at 7:43 a.m. Thursday, Dec. 24, and roads near Loggers Lane at Vancouver Street may close briefly during the highest tide.",
+   "gist": [
+    "Very high water from a king tide and storm was expected starting at 7:43 a.m. Thursday, December 24.",
+    "The District of Squamish declared a State of Local Emergency so it has legal power from the province to do flood protection work.",
+    "King tides are forecast through December 29, and under provincial law the declaration ends after 14 days unless it is extended.",
+    "Anyone who needs sandbags can get them at Brennan Park, and you can sign up for free SquamishAlert messages."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Storm surge",
+     "v": "From 7:43 a.m. Thursday, Dec 24"
+    },
+    {
+     "level": "mid",
+     "k": "King tides",
+     "v": "Forecast through Dec 29"
+    },
+    {
+     "level": "mid",
+     "k": "Sandbags",
+     "v": "Brennan Park Recreation Centre"
+    },
+    {
+     "level": "mid",
+     "k": "Emergency length",
+     "v": "14 days unless extended"
+    },
+    {
+     "level": "mid",
+     "k": "Downtown dike",
+     "v": "$4M for 200 m, build status unconfirmed"
+    }
+   ],
+   "bars": {
+    "rules": {
+     "title": "How long a state of local emergency lasts before it must be extended (days)",
+     "rows": [
+      {
+       "label": "Old law",
+       "v": 7,
+       "say": "7 days"
+      },
+      {
+       "label": "Current law",
+       "v": 14,
+       "say": "14 days",
+       "hl": true
+      }
+     ],
+     "note": "Source: Union of B.C. Municipalities, 2023, and BC Laws, Emergency and Disaster Management Act s. 97"
+    },
+    "surge": {
+     "title": "November forecast: water above predicted tide (cm)",
+     "rows": [
+      {
+       "label": "Low end",
+       "v": 40,
+       "say": "40 cm"
+      },
+      {
+       "label": "High end",
+       "v": 70,
+       "say": "70 cm"
+      }
+     ],
+     "note": "Source: Environment Canada forecast, reported by the Squamish Chief, Nov 25, 2026. No December figure published."
+    }
+   },
+   "take": "If you travel on Loggers Lane near Vancouver Street, have another route ready in case roads close for a short time during the highest tide through December 29.",
+   "body": "[[glance]]\n\n## What it means for you\n\nThe District of Squamish has declared a State of Local Emergency as king tides, a run of very high tides, continue through December 29, according to its [Dec. 24 E-News update](https://squamish.ca/government-and-administration/district-information/enews-archives/). The declaration gives the District legal authority from the province, under B.C.'s Emergency and Disaster Management Act, to complete any flood protection work.\n\nA king tide storm surge, when a storm pushes sea water higher than the normal tide, was expected starting at 7:43 a.m. Thursday, Dec. 24, [the Coast Reporter reported](https://www.coastreporter.net/driving/update-squamish-declares-state-of-local-emergency-ahead-of-king-tide-and-storm-surge-13164338).\n\nWhat the District is asking:\n\n- Businesses that already have sandbags should keep them in place.\n- Anyone who needs new sandbags can get them at the sandbag station at Brennan Park Recreation Centre.\n- Roads near Loggers Lane at Vancouver Street may be closed for a short time during the highest tide, if needed. Have other travel plans ready and keep a safe distance.\n- Watch for rising water, flooded trails or roads, and debris brought in by high tides.\n- Sign up for SquamishAlert, the free emergency notification service, through the Voyent Alert! app or at [squamish.ca/squamishalert](https://squamish.ca/our-services/emergency-program/alert/).\n\nA snowfall warning for about 20 to 40 centimetres along the corridor Wednesday through Thursday is also in effect, [according to the Squamish Chief](https://www.squamishchief.com/local-news/heavy-snow-and-king-tide-alert-issued-for-squamish-13164338). Check river levels on our [today page](/today/).\n\n## The second emergency in about a month\n\n- **Nov 24:** Squamish declared its first State of Local Emergency for king tides and storm surge ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-declares-state-of-emergency-as-high-tides-threaten-flooding-13053913)).\n- **Nov 26:** Tides were highest. The tide monitor at Darrell Bay that staff relied on was engulfed by waves and went dark. The District asked the federal government to fix it, and Fisheries and Oceans Canada planned to raise the station ([Squamish Chief](https://www.squamishchief.com/local-news/tide-monitor-station-went-offline-during-squamish-king-tides-13095768)).\n- **Dec 22:** The District told businesses that had sandbags in November to put them back, and activated its Emergency Operations Centre, which coordinates the response ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/december-king-tide-event/)).\n- **By Dec 24:** Squamish declared a second State of Local Emergency ([District E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/), [Coast Reporter](https://www.coastreporter.net/driving/update-squamish-declares-state-of-local-emergency-ahead-of-king-tide-and-storm-surge-13164338)).\n- **Dec 29:** King tides forecast to last until this date ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/december-king-tide-event/)).\n\nIn November, Environment Canada forecast water levels 40 to 70 cm higher than the predicted tide alone ([Squamish Chief](https://www.squamishchief.com/local-news/update-environment-canada-upgrades-squamish-coastal-flooding-alert-to-orange-level-13053913)). No December figure has been published.\n\n[[bars surge]]\nCrews built a berm, a long mound of earth to hold back water, on Loggers Lane, and the stretch between Main and Vancouver Streets was closed ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/coast/)). Downtown avoided major flood damage after 60 hours of sandbagging and berm building ([Canadian Press](https://www.pentictonherald.ca/spare_news/article_7df8c6cc-eab7-5b45-8924-fe90f681a169.html)). Mayor [Sean Easton](/council/sean-easton/) said the District was especially helping unhoused residents living in an encampment along waterways ([CBC](https://www.cbc.ca/news/canada/british-columbia/king-tides-wind-rain-vancouver-island-metro-vancouver-9.7434984)). Afterward, residents were asked to limit indoor water use to help manage sewer flows ([CBC](https://www.cbc.ca/news/canada/british-columbia/flood-aftermath-british-columbia-storm-9.7438538)).\n\n## How the emergency rules work\n\nUnder provincial law, a state of local emergency ends 14 days after it is made unless it is extended. Each extension can be up to 14 more days ([BC Laws](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/23037)). Under the old law, a state of local emergency lasted seven days before it had to be extended. The provincial minister must now approve any extension, and local governments must file a report after the emergency ends ([Union of B.C. Municipalities](https://www.ubcm.ca/about-ubcm/latest-news/new-emergency-management-responsibilities-local-governments)).\n\n[[bars rules]]\n## The bigger picture\n\nThe December 2022 coastal flood is still the highest water level on record at Point Atkinson, the nearest official tide gauge, which is separate from the Darrell Bay monitor ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-declares-state-of-emergency-as-high-tides-threaten-flooding-13053913)). A forecaster told the paper in November that December's tides would be two or three centimetres higher than in 2022, counting tide alone ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-declares-state-of-emergency-as-high-tides-threaten-flooding-13053913)).\n\nSquamish adopted its Integrated Flood Hazard Management Plan on [October 17, 2017](https://squamish.ca/yourgovernment/projects-and-initiatives/completed-projects/2018-completed-projects/floodhazard/). The 2014 plan boards cite provincial guidance that expects sea levels to rise 1.0 metre by 2100 ([District of Squamish](https://squamish.ca/assets/IFHMP/2fba2b351a/Squamish-Boards-HI-QUALITY-PRINT-October-22-2014-web.pdf)). The District got a [$4 million grant](https://squamish.ca/yourgovernment/news/district-of-squamish-receives-4-million-grant-for-downtown-flood-protection-improvements) for 200 metres of new sea dike downtown. Completion was first expected by 2021, and a later [District page](https://squamish.ca/sustainability-and-green-living/climate-action/climate-action/local-action/adaptation/) said construction was planned for 2023. More is on our [flood protection page](/issues/flood-protection/).\n\n## What we don't know yet\n\n- When this declaration expires, and whether it covers all or part of Squamish.\n- The expected peak water level or storm surge for December 24 to 29.\n- Whether the Darrell Bay tide monitor was raised or fixed.\n- Whether the 200 metre downtown sea dike has been built.\n- What the November and December response cost, who pays, and whether the District will apply for provincial disaster financial assistance.\n- Whether unhoused residents living along waterways are getting help this time.\n- Whether the Squamish Nation has commented on this event.\n\n## What comes next\n\nDistrict crews will respond and update the community as needed. The Emergency Operations Centre will keep monitoring conditions and send public safety alerts and updates. Read the District's update in its [E-News archive](https://squamish.ca/government-and-administration/district-information/enews-archives/).",
+   "visual": {
+    "type": "big",
+    "big": "Dec 29",
+    "small": "King tides forecast through"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.6,
+    6.8,
+    7.3,
+    7.8
+   ],
+   "researched": true,
+   "social": "Do you drive Loggers Lane or keep sandbags at your door? Squamish is under a State of Local Emergency again, the second in about a month.\n\nA king tide storm surge was expected from 7:43 a.m. Thursday, Dec. 24, and king tides are forecast through December 29. Anyone can get sandbags at Brennan Park Recreation Centre, and roads near Loggers Lane at Vancouver Street may close briefly. Free SquamishAlert sign up and the full details:",
+   "share": 4,
+   "auto": true,
+   "areas": [
+    "downtown"
+   ],
+   "photo": {
+    "file": "/news/photos/squamish-state-of-local-emergency-king-tides.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "squamish-state-of-local-emergency-king-tides.png"
+  },
+  {
    "slug": "holiday-fire-safety-tips-squamish",
    "s": "safety",
    "tier": "card",
