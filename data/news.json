@@ -66,6 +66,183 @@
  ],
  "stories": [
   {
+   "slug": "brennan-park-winter-programs-2027",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-24",
+   "head": "Brennan Park winter signups open, and Bronze Cross already has a waitlist",
+   "dek": "Registration for 2027 winter programs at Brennan Park is open, with classes for kids, courses for teens and swimming lessons for all ages. The Bronze Cross course for ages 13 and up, January 13 to February 10, has a waitlist.",
+   "gist": [
+    "The District of Squamish has opened registration for its 2027 winter programs at Brennan Park.",
+    "Kids aged 5 to 12 can choose from dance, ballet, pickleball, a strength class for tweens and a course called Home Alone.",
+    "The Bronze Cross course for ages 13 and up runs January 13 to February 10 and has a waitlist.",
+    "Swimming lessons for all ages are open now, and the National Lifeguard course for ages 15 and up runs March 16 to 25."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Registration",
+     "v": "Open now"
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Brennan Park"
+    },
+    {
+     "level": "mid",
+     "k": "Bronze Cross (13+)",
+     "v": "Jan 13 to Feb 10, waitlist"
+    },
+    {
+     "level": "mid",
+     "k": "National Lifeguard (15+)",
+     "v": "March 16 to 25"
+    },
+    {
+     "level": "mid",
+     "k": "Most choices",
+     "v": "Age 10 (6 programs)"
+    }
+   ],
+   "bars": {
+    "ages": {
+     "title": "Winter programs open at each age, including swimming lessons",
+     "rows": [
+      {
+       "label": "Ages 5 to 8",
+       "v": 4,
+       "say": "4 programs"
+      },
+      {
+       "label": "Age 9",
+       "v": 5,
+       "say": "5 programs"
+      },
+      {
+       "label": "Age 10",
+       "v": 6,
+       "say": "6 programs",
+       "hl": true
+      },
+      {
+       "label": "Age 11",
+       "v": 5,
+       "say": "5 programs"
+      },
+      {
+       "label": "Age 12",
+       "v": 4,
+       "say": "4 programs"
+      },
+      {
+       "label": "Ages 15 and up",
+       "v": 3,
+       "say": "3 programs"
+      }
+     ],
+     "note": "Including swimming lessons for all ages. Source: District of Squamish E-News, Dec 24 2026; counts by age are our arithmetic"
+    }
+   },
+   "take": "Families can register now for 2027 winter programs at Brennan Park, but the Bronze Cross course (January 13 to February 10) already has a waitlist.",
+   "body": "[[glance]]\n\n## What is open\n\nThe District of Squamish says registration for its 2027 Winter Programs is now open. Kids' programs are at Brennan Park Recreation Centre, and the two lifesaving courses are at Brennan Park Activity Centre.\n\nThe Bronze Cross course, for ages 13 and up, runs January 13 to February 10 and has a waitlist. Swimming lessons for all ages are also open for registration; the notice does not say where they are held. The notice does not give a registration link, class times or prices, so check with the District of Squamish for those details.\n\n## By age\n\nPrograms at Brennan Park Recreation Centre are Dance Sampler (5 to 12), Ballet (5 to 12), Pickleball (5 to 10), Tween Strength Foundations (9 to 11) and Home Alone (10 to 12). Here is what each age can sign up for:\n\n- Ages 5 to 8: Dance Sampler, Ballet, Pickleball, swimming lessons\n- Age 9: Dance Sampler, Ballet, Pickleball, Tween Strength Foundations, swimming lessons\n- Age 10: Dance Sampler, Ballet, Pickleball, Tween Strength Foundations, Home Alone, swimming lessons\n- Age 11: Dance Sampler, Ballet, Tween Strength Foundations, Home Alone, swimming lessons\n- Age 12: Dance Sampler, Ballet, Home Alone, swimming lessons\n- Ages 13 and 14: Bronze Cross (waitlist), swimming lessons\n- Ages 15 and up: Bronze Cross (waitlist), National Lifeguard, swimming lessons\n\n[[bars ages]]\n## Lifesaving courses, 13+ and 15+\n\nBoth courses are at Brennan Park Activity Centre:\n\n- Bronze Cross, ages 13 and up, January 13 to February 10, with a waitlist\n- National Lifeguard, ages 15 and up, March 16 to 25\n\n## Where to find more\n\nThe notice came through the District of Squamish E-News, which you can find in the [E-News archive](https://squamish.ca/government-and-administration/district-information/enews-archives/). For more about the recreation centre, see our [Brennan Park and recreation](/issues/brennan-park-and-recreation/) page.",
+   "visual": {
+    "type": "big",
+    "big": "Open now",
+    "small": "Winter 2027 registration"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6,
+    6.3,
+    7,
+    6.7
+   ],
+   "social": "Looking for something to keep the kids busy this winter? The Bronze Cross course at Brennan Park already has a waitlist.\n\nAges 5 to 12: Dance Sampler, Ballet. Ages 5 to 10: Pickleball. Ages 9 to 11: Tween Strength Foundations. Ages 10 to 12: Home Alone. Ages 13 and up: Bronze Cross. Ages 15 and up: National Lifeguard. Swimming lessons for all ages. Dates and the full list by age:",
+   "share": 3,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/brennan-park-winter-programs-2027.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "brennan-park-winter-programs-2027.png"
+  },
+  {
+   "slug": "squamish-dog-licence-renewal-2027",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-24",
+   "head": "Own a dog in Squamish? Renew its licence before January 31 to pay less",
+   "dek": "Squamish dog owners pay a discounted fee if they renew their 2027 dog licence before January 31. You can renew online with the account number on your renewal notice, or in person at Municipal Hall or the RCMP Detachment front counter on weekdays.",
+   "gist": [
+    "Dog owners in Squamish can now renew their dog licences for 2027.",
+    "If you renew before January 31, you pay a discounted fee.",
+    "To renew online you need the account number on your renewal notice, and you can email Community Bylaw Services if it is missing.",
+    "You can also renew in person at Municipal Hall or the RCMP front counter on weekdays from 8:30 a.m. to 4:30 p.m."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Discount deadline",
+     "v": "Before January 31, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Days left from notice",
+     "v": "38"
+    },
+    {
+     "level": "mid",
+     "k": "Online",
+     "v": "Account # from notice"
+    },
+    {
+     "level": "mid",
+     "k": "In person",
+     "v": "Municipal Hall or RCMP front counter"
+    },
+    {
+     "level": "mid",
+     "k": "Counter hours",
+     "v": "8:30 a.m. to 4:30 p.m., Mon to Fri"
+    }
+   ],
+   "take": "Renew your dog licence before January 31, not on it, to get the discounted fee, using the account number on your renewal notice if you renew online.",
+   "body": "[[glance]]\n\n## What you need to know\n\nSquamish dog owners who renew their 2027 dog licence before January 31 pay a discounted fee. That date is set by bylaw. The notice was posted in the District's E-News on December 24, 2026, which leaves just over five weeks (38 days) to get the lower fee.\n\nThe notice says renew before January 31, so plan to renew by January 30 rather than on the 31st.\n\nThe District's notice does not list the fee or discount amounts. It also does not say what fee applies after January 31.\n\n## How to renew\n\nYou have three ways to renew:\n\n- **Online**, using the account number from your renewal notice\n- **In person at Municipal Hall**\n- **In person at the RCMP Detachment front counter, 1000 Finch Drive**\n\nYou can renew at either counter 8:30 a.m. to 4:30 p.m., Monday to Friday.\n\nThe District's notice does not give the web address for renewing online.\n\n## If your notice is missing\n\nYou need the account number from your renewal notice to renew online. If you do not have it, contact Community Bylaw Services at bylaw@squamish.ca.\n\n## Source\n\nRead the original notice in the [District of Squamish E-News archive](https://squamish.ca/government-and-administration/district-information/enews-archives/).",
+   "visual": {
+    "type": "big",
+    "big": "Jan 31",
+    "small": "Discount deadline"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.7,
+    6.5,
+    6.8,
+    7
+   ],
+   "social": "Squamish dog owners: renew your 2027 licence before January 31 and you pay a discounted fee.\n\nYou can renew online with the account number on your renewal notice, or in person at Municipal Hall or the RCMP front counter at 1000 Finch Drive, 8:30 a.m. to 4:30 p.m. on weekdays. What to do if you lost your notice:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/squamish-dog-licence-renewal-2027.jpg",
+    "alt": "Downtown Squamish street with the Stawamus Chief behind",
+    "caption": "Downtown Squamish, with the Stawamus Chief behind.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "og": "squamish-dog-licence-renewal-2027.png"
+  },
+  {
    "slug": "business-licence-renewal-dec-31",
    "s": "money",
    "tier": "brief",
