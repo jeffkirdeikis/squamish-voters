@@ -39,7 +39,7 @@ export function welcomeEmail(token) {
 <h1 style="font-family:Georgia,serif;font-size:26px;margin:0 0 14px">Welcome, you’re confirmed</h1>
 <p>Your first email arrives Friday morning: what Squamish council decided that week and what’s coming up, in plain words.</p>
 <div style="background:#fff;border:1px solid #d9d5c8;border-radius:14px;padding:18px;margin:24px 0">
-<a href="${FB_GROUP}"><img src="${ORIGIN}/img/facebook-group.jpg" width="520" alt="Squamish Facebook group" style="width:100%;height:auto;border-radius:10px;display:block"></a>
+<a href="${FB_GROUP}"><img src="${ORIGIN}/img/facebook-group.jpg?v=2" width="520" alt="Squamish Facebook group" style="width:100%;height:auto;border-radius:10px;display:block"></a>
 <h2 style="font-family:Georgia,serif;font-size:21px;margin:16px 0 6px">Join the conversation on Facebook</h2>
 <p style="margin:0 0 16px">Talk about council decisions with other people in Squamish in the <b>Squamish</b> group.</p>
 <a href="${FB_GROUP}" style="background:#1877f2;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px;display:inline-block">Join the Facebook group</a>
