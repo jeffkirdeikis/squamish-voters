@@ -2,9 +2,9 @@
 // Offers phone alerts, remembers the choice, hands the phone's push token to /api/push, and opens the story when an
 // alert is tapped. The website in a normal browser never loads this file.
 // The direct download copy of the Android app (its browser string ends "SVSide") shows a one line notice once the
-// Google Play version is live. Set PLAY_URL to the Play listing link on that day; empty means not yet.
+// Google Play version is live (public since Dec 28 2026). An empty PLAY_URL switches the notice off.
 (function () {
-  var PLAY_URL = '';
+  var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.squamishvoters.app';
   if (!PLAY_URL || !/SquamishVotersApp/.test(navigator.userAgent) || !/SVSide/.test(navigator.userAgent)) return;
   try { if (sessionStorage.getItem('sv_play_later')) return; } catch (e) {}
   var bar = document.createElement('div');

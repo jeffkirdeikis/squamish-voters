@@ -378,8 +378,9 @@ const IOS_APP_LIVE = true;
 const IOS_APP_ID = '6833308116';
 const IOS_APP_URL = `https://apps.apple.com/ca/app/squamish-voters/id${IOS_APP_ID}`;
 const appRow = (cls, href, sub, ext) => `<a class="menu-app ${cls}" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''}><img src="/icon-96.png" alt="" width="30" height="30"><span>Get the app<small>${sub}</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>`;
-// Android row removed Nov 15 2026 (Jeff): no menu link to the direct download; add a Play row once the app is on Google Play.
-const APP_MENU_ROWS = IOS_APP_LIVE ? appRow('menu-app-ios', IOS_APP_URL, 'Free for iPhone', true) : '';
+// Android: public on Google Play since Dec 28 2026 (Canada + US). The menu links to Play only, never to the direct download (Jeff, Nov 15 2026).
+const PLAY_APP_URL = 'https://play.google.com/store/apps/details?id=com.squamishvoters.app';
+const APP_MENU_ROWS = (IOS_APP_LIVE ? appRow('menu-app-ios', IOS_APP_URL, 'Free for iPhone', true) : '') + appRow('menu-app-android', PLAY_APP_URL, 'Free on Google Play', true);
 
 function page({ url, title, desc, body, hero = '', scripts = '', noindex = false, jsonld = null, image = null, imageAlt = null, updated = null, lastmod = null }) {
   // Review item 21: the pages search sends people to end with the weekly email sign up, unless they have one already.
@@ -2842,21 +2843,14 @@ for (const c of all.filter((x) => x.paper)) {
     <div class="btn-row"><a class="btn secondary" href="/council/${c.slug}/">← Back to ${f}’s profile</a></div>`,
   }));
 }
-// ---------- /app/: the phone app. Android: direct download (public/app/SquamishVoters.apk) until the Google Play listing is live;
+// ---------- /app/: the phone app. Android: on Google Play since Dec 28 2026 (PLAY_APP_URL); the old direct download file stays at public/app/, not linked;
 // iPhone: on the App Store since Nov 18 2026 (IOS_APP_URL). This page is not linked from the menu, and is kept out of search. ----------
 write('/app/', page({ url: '/app/', noindex: true, title: 'Get the Squamish Voters app', desc: 'Squamish Voters as a free app for iPhone and Android phones.',
   body: `<h1>Get the Squamish Voters app</h1>
   <p class="lead">Everything on this site, one tap from your home screen. Free, no account, no ads.</p>
   <section class="card"><h2>Android phones</h2>
-    <p>The app is waiting on Google Play. Until it is there, you can install it straight from this page.</p>
-    <p><a class="btn big block" href="/app/SquamishVoters.apk" download>Download the Android app</a></p>
-    <ol>
-      <li>Tap the button above. Your phone downloads a file called SquamishVoters.apk.</li>
-      <li>Open the file from the download notice or from your Files app.</li>
-      <li>Your phone asks if it can install apps from your browser. Tap Settings, switch on Allow from this source, then go back.</li>
-      <li>Tap Install, then Open.</li>
-    </ol>
-    <p class="small muted">That warning appears for every app that does not come from Google Play. When the Play version is ready, the app will tell you, and it will update over this one without losing anything.</p>
+    <p>The Android app is on Google Play. It is free.</p>
+    <p><a class="btn big block" href="${PLAY_APP_URL}" target="_blank" rel="noopener">Get the Android app</a></p>
   </section>
   <section class="card"><h2>iPhone</h2>
     <p>The iPhone app is on the App Store. It is free.</p>
