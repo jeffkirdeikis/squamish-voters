@@ -66,6 +66,149 @@
  ],
  "stories": [
   {
+   "slug": "woodfibre-says-plant-over-80-percent-built",
+   "s": "money",
+   "tier": "card",
+   "date": "2026-12-29",
+   "head": "Woodfibre startup flare could average up to 60 m, hit 90 m in emergencies",
+   "dek": "Woodfibre LNG's own flaring sheet says its startup flame could average up to 60 metres tall, and reach 90 metres for up to 15 minutes in rare emergencies. Startup at the gas export plant near Squamish is expected to begin in mid 2027. The company's December 29 year end post says the plant is over 80% built but does not mention flaring.",
+   "gist": [
+    "Woodfibre says its gas export plant near Squamish went from under half built to over 80% built this year.",
+    "Its flaring sheet says a glow may be visible in Squamish and Stá7mes during startup, with black smoke at some steps.",
+    "Ottawa is putting $200 million toward helping the plant make more gas, but no formal request to expand had been made as of April.",
+    "We found no open comment periods or open houses, though our search did not include the BC Energy Regulator or the District of Squamish."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Flare height",
+     "v": "Up to 60 m average; 90 m in rare emergencies"
+    },
+    {
+     "level": "mid",
+     "k": "Startup begins",
+     "v": "Mid 2027, for six to eight months"
+    },
+    {
+     "level": "mid",
+     "k": "Progress",
+     "v": "Over 80% built, company says"
+    },
+    {
+     "level": "mid",
+     "k": "Federal money",
+     "v": "$200 million over three years"
+    },
+    {
+     "level": "mid",
+     "k": "Expansion",
+     "v": "No formal request found"
+    }
+   ],
+   "bars": {
+    "flame": {
+     "title": "Woodfibre flare flame height during startup, metres",
+     "rows": [
+      {
+       "label": "Average during startup",
+       "v": 60,
+       "say": "Up to 60 m",
+       "hl": true
+      },
+      {
+       "label": "Rare emergency, up to 15 min",
+       "v": 90,
+       "say": "Up to 90 m"
+      }
+     ],
+     "note": "Source: Woodfibre LNG flaring technical sheet, October 2026."
+    },
+    "duration": {
+     "title": "How long startup flaring was expected to last, months",
+     "rows": [
+      {
+       "label": "2015 estimate",
+       "v": 1,
+       "say": "1 month"
+      },
+      {
+       "label": "August 2026 update",
+       "v": 36,
+       "say": "About 3 years",
+       "hl": true
+      }
+     ],
+     "note": "Source: My Sea to Sky, an advocacy group, September 2026. About three years shown as 36 months (our arithmetic)."
+    },
+    "capacity": {
+     "title": "Woodfibre LNG yearly output, million tonnes of LNG",
+     "rows": [
+      {
+       "label": "Designed output",
+       "v": 2.1,
+       "say": "2.1 million t"
+      },
+      {
+       "label": "Goal with federal money",
+       "v": 2.6,
+       "say": "Up to 2.6 million t",
+       "hl": true
+      }
+     ],
+     "note": "Source: The Narwhal, November 2026. The higher figure is what the federal money is meant to help reach; it is not approved."
+    }
+   },
+   "take": "My Sea to Sky says Woodfibre estimated in 2015 that startup flaring would last one month, while an August 2026 company update described more frequent flaring over about three years of startup and early operations.",
+   "body": "[[glance]]\n\n## What neighbours can expect\n\nWoodfibre LNG is building a gas export plant near Squamish. Its [December 29 post](https://woodfibrelng.ca/news/2026/12/29/the-stories-that-defined-woodfibre-lng-in-2026/) says the plant is slated to reach commissioning, the testing and startup stage, and completion in 2027. Its [commissioning page](https://woodfibrelng.ca/future-operations/commissioning-safe-startup/) says startup should begin in mid 2027 and run about six to eight months. Natural Resources Canada [says operations begin in late 2027](https://www.canada.ca/en/natural-resources-canada/news/2026/11/canada-invests-to-diversify-trade-create-jobs-and-lower-global-emissions-by-expanding-low-carbon-lng-exports.html).\n\nThe company's October [flaring sheet](https://woodfibrelng.ca/wp-content/uploads/2026/10/Technical.pdf) says:\n\n- The flame could be up to 60 metres on average during startup.\n- In rare emergencies it could reach 90 metres for up to 15 minutes.\n- A glow may be visible in Squamish, Stá7mes and nearby.\n- Black smoke is expected during \"specific commissioning events.\"\n- Woodfibre will notify nearby communities in advance of flaring. We did not find details on how those notices will be sent.\n\n[[bars flame]]\nThe advocacy group My Sea to Sky [says](https://myseatosky.org/news/updates/flaring-open-house-this-thursday-in-squamish/) Woodfibre estimated in 2015 that startup flaring would last one month, and that an August 2026 company update described more frequent flaring over about three years of startup and early operations. Woodfibre [held a flaring open house](https://myseatosky.org/news/updates/flaring-open-house-this-thursday-in-squamish/) on October 1, 2026.\n\n[[bars duration]]\nThe Narwhal [reports](https://thenarwhal.ca/bc-woodfibre-lng-squamish-air-quality-data/) Woodfibre declined to share its latest emissions modelling and told the reporter to ask the regulator for the files.\n\nWe found no open comment periods or upcoming open houses, though our search did not include the BC Energy Regulator or the District of Squamish. We also did not check gas tanker traffic in Howe Sound.\n\n## How far along the plant is\n\nWoodfibre says the plant began 2026 below 50% complete and is now over 80%. Company and government figures reported earlier put it at [65% in March](https://lngprime.com/americas/canadas-woodfibre-lng-project-65-percent-complete/180868/) and [about 75% in the fall](https://naturalgasintel.com/news/woodfibre-lng-moves-up-construction-target-as-project-reaches-75-completion/). Those are hard to square with \"below 50%\" at the start of the year. None are independently checked.\n\nThe company says its last land modules (pretreatment, process utility, powerhouse and liquefaction) arrived from January to March, and four new modules were installed this year.\n\nGas will come through FortisBC's [Eagle Mountain to Woodfibre Gas Pipeline, about 50 kilometres long](https://shippingmatters.ca/woodfibre-lng-feedgas-pipeline-clears-major-tunneling-milestone/). Tunnelling beneath the Skwelwil’em Squamish Estuary and Monmouth Mountain is done. Next, crews will install two parallel 610 mm high pressure gas pipelines through the tunnel. The pipeline is scheduled for completion in 2027.\n\n## Federal money and expansion\n\nWoodfibre calls Ottawa's $200 million a vote of confidence. It is meant to help the plant make up to 2.6 million tonnes of LNG a year, up from the 2.1 million it was designed for. Woodfibre [told North Shore News](https://www.nsnews.com/highlights/federal-government-invests-200-million-in-woodfibre-lng-expansion-13016317) it is paid over three years and also covers studying future expansion. Whether the money is a grant, loan or equity stake, and its conditions, were not disclosed in what we found.\n\n[[bars capacity]]\nIn April a Woodfibre spokesperson [said](https://www.biv.com/news/resources-agriculture/squamish-officials-vow-full-review-if-woodfibre-lng-seeks-to-increase-capacity-12120439) nothing beyond the approved project could proceed without the review process. The Squamish Nation, District and federal government said then they had no formal request to expand. We found no later application. Squamish Nation chair Wilson Williams [said](https://ca.finance.yahoo.com/news/ottawa-invests-200-million-woodfibre-172047482.html) the Nation holds a \"unique and independent regulatory role\" over the plant. MLA Jeremy Valeriote [called the money](https://ca.finance.yahoo.com/news/feds-investing-200m-b-c-181546184.html) another \"gift for the fossil fuel industry.\"\n\nIn 2025, Enbridge, which owns 30%, [raised its share of costs](https://www.nsnews.com/economy-law-politics/woodfibre-lng-construction-costs-surge-amid-permit-delays-more-floatels-11036738) from US$1.5 billion to US$2.9 billion. Pacific Energy owns 70%.\n\n## Donations, cleanup and kelp\n\nThe company says:\n\n- Its annual Community Partnership Program offered grants of up to $5,000 to local charities and non-profits.\n- It gave $25,000 to Royal Canadian Marine Search and Rescue Station 4 for radar and rescue gear.\n- It contributed nearly $900,000 over the years toward Squamish General Hospital's new CT scanner. An October 7 Woodfibre post, excerpted on its [December 29 page](https://woodfibrelng.ca/news/2026/12/29/the-stories-that-defined-woodfibre-lng-in-2026/), said the scanner had done over 600 scans since July and now runs late into the night.\n- Its $50 million cleanup of the old pulp mill site, which removed hundreds of thousands of tons of waste and thousands of creosote pilings, was named among Canada's top 25 remediation projects by Environmental Journal.\n- In Átl’ḵa7tsem/Howe Sound, it gave funding and consulting help to a sugar kelp project with Ocean Wise and the Squamish Nation, and helped a BCIT and West Coast Kelp pilot. It says early signs include new shelter for crabs and sea stars.\n\nFollow the project on our [Woodfibre LNG page](/issues/woodfibre-lng/).",
+   "visual": {
+    "type": "big",
+    "big": "60 m",
+    "small": "Average flare flame at startup"
+   },
+   "src": [
+    "Woodfibre LNG",
+    "https://woodfibrelng.ca/news/2026/12/29/the-stories-that-defined-woodfibre-lng-in-2026/"
+   ],
+   "review_scores": [
+    6.2,
+    6.8,
+    6.7,
+    7
+   ],
+   "researched": true,
+   "social": "Woodfibre's gas plant across Howe Sound starts up from mid 2027. During startup the flame could average up to 60 m, and reach 90 m in rare emergencies, its own sheet says. A glow may be visible in Squamish.\n\nWoodfibre says it will warn nearby communities before flaring. The company's year end post skips the flare. What its sheet says, how far along the plant is, and where Ottawa's $200 million goes:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "Should Woodfibre LNG produce more gas than its designed 2.1 million tonnes a year?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, expand output",
+      "means": "The plant would seek approval to produce up to 2.6 million tonnes a year."
+     },
+     {
+      "key": "b",
+      "label": "Only after the review process",
+      "means": "Any increase would go through the review process first."
+     },
+     {
+      "key": "c",
+      "label": "No, keep the designed size",
+      "means": "The plant would stay at its designed 2.1 million tonnes a year."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/woodfibre-says-plant-over-80-percent-built.jpg",
+    "alt": "View through trees of Howe Sound's green water, with a cargo ship at a distant dock below forested mountains under cloudy skies",
+    "caption": "Howe Sound at Squamish, with a ship at dock in the distance.",
+    "credit": "dvs from Vermont, USA, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ship_at_dock_on_Howe_Sound_in_Squamish_(48772521681).jpg"
+   },
+   "og": "woodfibre-says-plant-over-80-percent-built.png"
+  },
+  {
    "slug": "brennan-park-winter-programs-2027",
    "s": "community",
    "tier": "card",
