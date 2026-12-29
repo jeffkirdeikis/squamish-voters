@@ -1,0 +1,949 @@
+{
+  "summary": {
+    "date": "2026-12-28",
+    "model": "claude-opus-5-5",
+    "asked": 23,
+    "answered": 23,
+    "searched": 23,
+    "cited": 4,
+    "named": 2,
+    "found": 4,
+    "top_cited": [
+      {
+        "site": "squamishchief.com",
+        "n": 20
+      },
+      {
+        "site": "squamish.ca",
+        "n": 13
+      },
+      {
+        "site": "cbc.ca",
+        "n": 9
+      },
+      {
+        "site": "squamishreporter.com",
+        "n": 9
+      },
+      {
+        "site": "squamish.civicweb.net",
+        "n": 6
+      },
+      {
+        "site": "squamish.net",
+        "n": 3
+      },
+      {
+        "site": "vote4tomorrow.ca",
+        "n": 3
+      },
+      {
+        "site": "ca.news.yahoo.com",
+        "n": 3
+      },
+      {
+        "site": "thetyee.ca",
+        "n": 3
+      },
+      {
+        "site": "piquenewsmagazine.com",
+        "n": 2
+      }
+    ],
+    "tokens": {
+      "input_tokens": 550993,
+      "output_tokens": 26327
+    }
+  },
+  "rows": [
+    {
+      "id": "mayor",
+      "q": "Who is the mayor of Squamish?",
+      "topic": "council",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/highlights/sean-easton-wins-mayor-in-district-of-squamish-election-12906562",
+        "https://www.squamishchief.com/highlights/central-hub-for-squamish-chief-2026-election-coverage-12725517",
+        "https://www.squamishchief.com/local-news/sean-easton-wins-mayor-in-district-of-squamish-election-12906562"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "squamishchief.com",
+        "poliwave.com",
+        "localelections.ca",
+        "en.wikipedia.org"
+      ],
+      "answer": "Sean Easton is the mayor of Squamish. He won the October 17, 2026 municipal election by a slim margin, with 3,681 votes to runner-up Jenna Stoner's 3,506, a difference of 175 votes. The third candidate, Daniel Deal, got 1,591 votes.\n\nHe replaced Armand Hurford, who had been mayor since 2022 and didn't run again. Easton was new to municipal politics. He campaigned on affordability, accessibility and accountability. He promised to freeze property taxes in 2027, arguing that the District spends too much on projects and staff. He has lived in Squamish since 2011 and has worked in non-profit housing and with at-risk youth.",
+      "tokens": {
+        "input_tokens": 12535,
+        "output_tokens": 462
+      }
+    },
+    {
+      "id": "council",
+      "q": "Who is on Squamish council now?",
+      "topic": "council",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "cbc.ca",
+        "squamishchief.com",
+        "squamish.ca"
+      ],
+      "cited_urls": [
+        "https://www.cbc.ca/news/canada/british-columbia/new-squamish-mayor-council-sworn-in-9.7411065",
+        "https://www.squamishchief.com/highlights/sean-easton-wins-mayor-in-district-of-squamish-election-12906562",
+        "https://www.squamishchief.com/local-news/sean-easton-wins-mayor-in-district-of-squamish-election-12906562",
+        "https://squamish.ca/government-and-administration/council/election/"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "ca.news.yahoo.com",
+        "squamishchief.com",
+        "poliwave.com",
+        "localelections.ca",
+        "cbc.ca"
+      ],
+      "answer": "The council elected on October 17, 2026 now runs Squamish. It's made up of Mayor Sean Easton and councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp. They were sworn in on Tuesday, November 3, and only Andersen has served on council before.\n\n**Mayor:** Easton won by a small margin. He got 3,681 votes and the runner-up, Jenna Stoner, got 3,506, a difference of 175. The third candidate, Daniel Deal, got 1,591 votes. Easton has lived in Squamish since 2011 and has a background in non-profit housing and working with at-risk youth.\n\n**Councillors and their vote counts:** Sarah Ellis (4,499), Eric Andersen (3,851), Laura Prosko (3,828), Luc Perreault (3,785), Shaun Veltkamp (3,754) and Janice DesJardins (3,688)\n\nThis council will serve a four-year term.",
+      "tokens": {
+        "input_tokens": 11526,
+        "output_tokens": 569
+      }
+    },
+    {
+      "id": "won",
+      "q": "Who won the 2026 Squamish election?",
+      "topic": "election",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "poliwave.com",
+        "localelections.ca"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/update-official-squamish-election-results-confirm-sean-easton-as-mayor-12906562",
+        "https://www.poliwave.com/ca/bc/live/municipal-2026/squamish",
+        "https://www.squamishchief.com/local-news/sean-easton-wins-mayor-in-district-of-squamish-election-12906562",
+        "https://www.squamishchief.com/highlights/central-hub-for-squamish-chief-2026-election-coverage-12725517",
+        "https://localelections.ca/election_results/126_2026_results.html"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "poliwave.com",
+        "localelections.ca",
+        "squamishchief.com",
+        "en.wikipedia.org"
+      ],
+      "answer": "**Sean Easton won the race for mayor** in Squamish's municipal election on October 17, 2026. He won by a narrow margin.\n\n**Mayor results:**\n- Easton finished 175 votes ahead of runner-up Jenna Stoner, 3,681 to 3,506.\n- Daniel Deal came third with 1,591 votes.\n\nBy percentage, Easton got 41.9%, Stoner 39.9% and Deal 18.1%. The chief election officer announced the official count on October 21, and it matched the election-night results.\n\n**About Easton:** His campaign focused on affordability, accessibility and accountability. He proposed freezing property taxes in 2027, arguing that the District overspends on projects and staffing. He has lived in Squamish since 2011 and has worked in non-profit housing and with at-risk youth. He replaces Armand Hurford, who chose not to run again.\n\n**Council:** Voters also chose six councillors and two school trustees. Newcomer Sarah Ellis got the most votes of any council candidate. The next highest were Eric Andersen (3,851), Laura Prosko (3,828) and Luc Perreault (3,785). The results I found don't name the other two councillors.\n\n**Turnout:** Of 19,591 eligible voters, 45.33% voted.",
+      "tokens": {
+        "input_tokens": 11504,
+        "output_tokens": 832
+      }
+    },
+    {
+      "id": "results",
+      "q": "Squamish election results 2026 with vote counts",
+      "topic": "election",
+      "searched": true,
+      "found_us": true,
+      "cited_us": true,
+      "named_us": true,
+      "our_pages": [
+        "https://squamishvoters.com/results/"
+      ],
+      "cited_sites": [
+        "squamishvoters.com",
+        "squamish.ca",
+        "squamishchief.com"
+      ],
+      "cited_urls": [
+        "https://squamish.ca/government-and-administration/council/election/",
+        "https://www.squamishchief.com/highlights/sean-easton-wins-mayor-in-district-of-squamish-election-12906562",
+        "https://squamish.ca/government-and-administration/district-information/news/squamish-2026-general-election-unofficial-results/"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "squamishchief.com",
+        "poliwave.com",
+        "squamishvoters.com",
+        "en.wikipedia.org"
+      ],
+      "answer": "These are the official results of Squamish's municipal election on October 17, 2026. The District's Chief Election Officer declared them on October 21, 2026 at 2:30 p.m.\n\n**Turnout:** 8,881 people voted, a turnout of 45.33% of 19,591 eligible voters.\n\n**Mayor (1 seat)**\n\n| Candidate | Mail/Special | Advance | Election Day | Total |\n|---|---|---|---|---|\n| **Sean Easton (elected)** | 52 | 1,169 | 2,460 | **3,681** (41.93%) |\n| Jenna Stoner | 53 | 1,237 | 2,216 | 3,506 (39.94%) |\n| Daniel Deal | 20 | 488 | 1,083 | 1,591 (18.12%) |\n\nSource: District of Squamish. Percentages are from squamishvoters.com.\n\nEaston won by 175 votes. Stoner got more advance votes, 1,237 to Easton's 1,169, but Easton did better on election day with 2,460 to Stoner's 2,216.\n\n**Council (6 seats)**\n\n| Candidate | Mail/Special | Advance | Election Day | Total |\n|---|---|---|---|---|\n| **Sarah Ellis (elected)** | 80 | 1,615 | 2,804 | **4,499** |\n| **Eric Andersen (elected)** | 49 | 1,360 | 2,442 | **3,851** |\n| **Laura Prosko (elected)** | 41 | 1,270 | 2,517 | **3,828** |\n| **Luc Perreault (elected)** | 47 | 1,279 | 2,459 | **3,785** |\n| **Shaun Veltkamp (elected)** | 45 | 1,348 | 2,361 | **3,754** |\n| **Janice DesJardins (elected)** | 37 | 1,211 | 2,440 | **3,688** |\n| A. John Lowe | 28 | 867 | 2,117 | 3,012 |\n| Anders Ourom | 39 | 934 | 2,002 | 2,975 |\n| John French | 41 | 937 | 1,719 | 2,697 |\n| Ian Brown | 55 | 972 | 1,621 | 2,648 |\n| Andrew Hamilton | 49 | 994 | 1,564 | 2,607 |\n| Chris Pettingill | 53 ",
+      "tokens": {
+        "input_tokens": 11398,
+        "output_tokens": 1369
+      }
+    },
+    {
+      "id": "tracker",
+      "q": "Is there a website that tracks how Squamish councillors vote and whether they keep their promises?",
+      "topic": "record",
+      "searched": true,
+      "found_us": true,
+      "cited_us": true,
+      "named_us": true,
+      "our_pages": [
+        "https://squamishvoters.com/about/"
+      ],
+      "cited_sites": [
+        "squamishvoters.com",
+        "apps.apple.com",
+        "squamishreporter.com",
+        "civic-lens.ca",
+        "squamishchief.com"
+      ],
+      "cited_urls": [
+        "https://apps.apple.com/ca/app/squamish-voters/id6833308116",
+        "https://www.squamishreporter.com/2026/10/05/squamish-voters-election-guide-jeff-kirdeikis-2026/",
+        "https://civic-lens.ca/british-columbia/squamish-lillooet/squamish/council/sarah-ellis/votes",
+        "https://www.squamishchief.com/highlights/sean-easton-wins-mayor-in-district-of-squamish-election-12906562"
+      ],
+      "found_sites": [
+        "localelections.ca",
+        "squamishreporter.com",
+        "squamish.net",
+        "squamishvoters.com",
+        "apps.apple.com",
+        "squamish.ca",
+        "civic-lens.ca",
+        "squamishchief.com"
+      ],
+      "answer": "Yes. **Squamish Voters** (squamishvoters.com) does both of those things.\n\n**Squamish Voters**\n- It calls itself an independent, non-partisan guide to Squamish council. It started as a voter guide for the October 17, 2026 election. Now it follows the mayor and six councillors who won: what council decides, how each of them votes, and whether they keep their campaign promises.\n- **Promise tracker:** When council votes on something that tests a promise, the promise is updated automatically and links to that vote. The tracker is described as checking what the mayor and councillors told voters in the 2026 election, checked against their own votes.\n- **Voting records:** It covers every vote by the mayor and councillors, and how each member voted, in plain language, and lets you see what is coming up at the next meeting before it happens. There's also an app on the Apple App Store.\n- **Who runs it:** Jeff Kirdeikis created SquamishVoters.com. He describes the project as non-partisan and says he funds it personally. He also said it has no advertising, quiz answers remain on the user's device, and the code and scoring method are publicly available for scrutiny.\n\n**Civic Lens** (civic-lens.ca)\nThis site has a voting-record page for each Squamish councillor. It lists every motion the Squamish minutes name that member on, recorded votes, motions moved and seconded, each linked to the meeting. It's also clear about the limits of its data. For example, it counts some votes as \"deemed\" in f",
+      "tokens": {
+        "input_tokens": 13079,
+        "output_tokens": 1108
+      }
+    },
+    {
+      "id": "follow",
+      "q": "Where can I easily follow what Squamish council decides at each meeting?",
+      "topic": "record",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamish.ca",
+        "squamish.civicweb.net",
+        "squamishreporter.com",
+        "squamishchief.com",
+        "cbc.ca",
+        "squamish.net",
+        "squamish.civicweb.net**"
+      ],
+      "cited_urls": [
+        "https://squamish.ca/government-and-administration/district-information/news/district-improves-the-way-council-materials-are-presented-and-made-available-for-viewing/",
+        "https://squamish.civicweb.net/document/272930/",
+        "https://squamish.civicweb.net/Portal/Video.aspx",
+        "https://www.squamishreporter.com/2023/09/06/district-of-squamish-launches-new-online-portal/",
+        "https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374",
+        "https://www.cbc.ca/news/canada/british-columbia/new-squamish-mayor-council-sworn-in-9.7411065",
+        "https://www.squamish.net/governance/council/council-documents/",
+        "https://squamish.civicweb.net**"
+      ],
+      "found_sites": [
+        "squamish.civicweb.net",
+        "squamishchief.com",
+        "cbc.ca",
+        "squamish.ca",
+        "slrd.bc.ca",
+        "squamishreporter.com",
+        "squamish.net"
+      ],
+      "answer": "The easiest options are the District's official council portal for the record, the weekly e-news for regular updates, and the Squamish Chief for plain-language news.\n\n**1. District of Squamish CivicWeb portal (the official record)**\nBookmark **https://squamish.civicweb.net**. It provides easy access to Council meeting schedules, agendas, live stream and more, and you can search past videos, agendas and minutes. The minutes are the official record of what council decided, but they're usually approved and posted at a later meeting. To see what was planned for a meeting, check the agenda. Recent agendas list the motions council is considering, such as a December 15 item directing staff to report back to council at the January 19, 2027, Council meeting with a service restoration plan for returning the Squamish Pool to seven-day-per-week operation.\n\n**2. Live streams and recordings**\nCouncil meetings are livestreamed over YouTube, and you can turn on live captions with the CC button. If you miss a meeting, visit the calendar, locate the meeting date and click on the meeting to load the meeting details. On the meeting details page, above the agenda is a video button for the recording. If you want to take part rather than just watch, you need to join through Webex. The Live Stream is for viewing only.\n\n**3. The District's weekly e-news**\nThe portal also explains how to stay informed through the District's weekly e-news. You can sign up on squamish.ca.\n\n**4. The Squamish Chief (easie",
+      "tokens": {
+        "input_tokens": 29310,
+        "output_tokens": 1171
+      }
+    },
+    {
+      "id": "easton-promises",
+      "q": "What did Sean Easton promise when he ran for mayor of Squamish?",
+      "topic": "record",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "cbc.ca",
+        "vote4tomorrow.ca",
+        "piquenewsmagazine.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/sean-easton-announces-run-for-squamish-mayor-12582578",
+        "https://www.cbc.ca/news/canada/british-columbia/new-squamish-mayor-council-sworn-in-9.7411065",
+        "https://vote4tomorrow.ca/election-2026/squamish/sean-easton/",
+        "https://www.piquenewsmagazine.com/local-news/lizi-mcloughlin-takes-helm-of-zero-ceiling-as-sean-easton-becomes-squamish-mayor-12975339"
+      ],
+      "found_sites": [
+        "en.votemate.org",
+        "cbc.ca",
+        "piquenewsmagazine.com",
+        "squamishreporter.com",
+        "vote4tomorrow.ca",
+        "squamishchief.com",
+        "squamish.ca"
+      ],
+      "answer": "Sean Easton ran as an independent in Squamish's 2026 municipal election and won. He campaigned on these main promises:\n\n**Main priorities**\n- When he announced his run, Easton said his top priorities would mirror what he's heard at the doorstep: affordable housing, cost of living, and access to amenities, alongside a bigger push for transparency at the municipal level.\n- He called himself \"A Mayor for the Community\". He said that meant the government should represent the people of the town and act on what matters most to them.\n- CBC described his campaign as centred around freezing taxes and cutting red tape.\n\n**Woodfibre LNG and the environment**\n- He attended town halls on Woodfibre, most recently calling publicly on Council to reject the proposed deal while he was running for mayor.\n- He pledged that one of my first priorities as Mayor will be to install extensive air and water monitoring stations throughout the community to track impacts in real time, not after the fact, and not relying solely on Woodfibre's own data.\n\n**Services and transportation**\n- When he was sworn in, he said, \"We need social and health services that are available for all ages. We need transportation options that support a variety of needs and lifestyles.\"\n\n**The result**\nEaston was elected mayor of Squamish on Oct. 17, defeating former councillor Jenna Stoner by 175 votes. He succeeds Armand Hurford, who did not seek re-election. Before the election, Easton co-led the Whistler youth non-profit Zero",
+      "tokens": {
+        "input_tokens": 11630,
+        "output_tokens": 839
+      }
+    },
+    {
+      "id": "ellis",
+      "q": "Who is Sarah Ellis on Squamish council?",
+      "topic": "council",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamish.civicweb.net",
+        "squamish.ca",
+        "squamishchief.com",
+        "sfu.ca",
+        "vote4tomorrow.ca"
+      ],
+      "cited_urls": [
+        "https://squamish.civicweb.net/portal/members.aspx?id=4",
+        "https://squamish.ca/government-and-administration/district-information/news/2026-2030-squamish-council-inaugurated/",
+        "https://www.squamishchief.com/highlights/affordable-housing-professional-sarah-ellis-seeks-council-seat-12722647",
+        "https://www.sfu.ca/continuing-studies/instructors/e-h/sarah-ellis.html",
+        "https://vote4tomorrow.ca/election-2026/squamish/sarah-ellis/",
+        "https://squamish.civicweb.net/portal/members.aspx?id=3",
+        "https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374"
+      ],
+      "found_sites": [
+        "sfu.ca",
+        "linkedin.com",
+        "squamish.civicweb.net",
+        "squamish.ca",
+        "squamishreporter.com",
+        "vote4tomorrow.ca",
+        "squamishchief.com",
+        "slrd.bc.ca"
+      ],
+      "answer": "Sarah Ellis is a new District of Squamish councillor. She was elected to Squamish Council in October 2026 and is one of the members of the 2026 – 2030 Squamish Council. The others are Mayor Sean Easton, and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko, and Shaun Veltkamp.\n\n**Background**\n- She works in housing policy. She started and ran a local nonprofit society that develops and operates non-market and below-market rental housing in the community as Executive Director of Housing Squamish. She told The Squamish Chief that if elected, she will step down from her executive director position.\n- Before that, Sarah worked for eight years as a housing policy planner with the City of Vancouver.\n- She has a master's in public policy from the Harvard Kennedy School. She also teaches urban planning in Simon Fraser University's Continuing Studies program.\n- She was previously President of OurSquamish, where she advocated for a safe cycling network and ran a summer bike valet program for downtown events.\n\n**Priorities and roles on council**\n- As a councillor, Sarah's priorities include housing, local economic development, and protecting the natural environment.\n- She sits on the SLRD Board (Squamish-Lillooet Regional District) as a representative and on the Community Forest Board.\n- In the campaign she said she would be cautious about one-off decisions to expand Squamish's growth boundary. She also supports the town's Community Climate Action Pl",
+      "tokens": {
+        "input_tokens": 11487,
+        "output_tokens": 953
+      }
+    },
+    {
+      "id": "desjardins",
+      "q": "Who is Janice DesJardins in Squamish?",
+      "topic": "council",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "squamish.ca",
+        "votemate.org",
+        "ca.news.yahoo.com",
+        "squamish.civicweb.net",
+        "squamishreporter.com",
+        "open.spotify.com",
+        "iltccabc.ca",
+        "linkedin.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/update-official-squamish-election-results-confirm-sean-easton-as-mayor-12906562",
+        "https://squamish.ca/government-and-administration/council/election/",
+        "https://votemate.org/bc2026/candidates/14442",
+        "https://ca.news.yahoo.com/squamish-mayor-councillors-sworn-following-152150948.html",
+        "https://squamish.civicweb.net/portal/members.aspx?id=4",
+        "https://www.squamishreporter.com/2026/09/14/desjardins-squamish-council-platform/",
+        "https://www.squamishchief.com/highlights/janice-desjardins-hones-in-on-fiscal-responsibility-in-her-run-for-squamish-council-12781514",
+        "https://open.spotify.com/episode/1dwrsMfXlsx45rkZhG8opf"
+      ],
+      "found_sites": [
+        "votemate.org",
+        "open.spotify.com",
+        "x.com",
+        "linkedin.com",
+        "squamishreporter.com",
+        "creators.spotify.com",
+        "squamish.civicweb.net",
+        "iltccabc.ca",
+        "youtube.com",
+        "squamishchief.com",
+        "squamish.ca",
+        "localelections.ca",
+        "ca.news.yahoo.com",
+        "poliwave.com",
+        "en.wikipedia.org"
+      ],
+      "answer": "Janice DesJardins is a District of Squamish councillor. She was elected in October 2026 and is new to local government.\n\n**Election and current role**\n- She won a council seat in the October 17, 2026 election. The final results confirmed Sean Easton elected mayor, and Sarah Ellis, Eric Andersen, Laura Prosko, Luc Perreault, Shaun Veltkamp and Janice DesJardins elected to councillor seats.\n- She took the sixth and last council seat with 3,688 votes. She ran as an independent candidate.\n- The new council was officially sworn in on Nov. 3. Only Andersen has previous council experience.\n- The District's website lists her as a councillor linked to the Squamish Library Board.\n\n**Background**\n- Her family has been in Squamish a long time. She has said her roots in Squamish go back to 1912, when her grandfather, Alex Munro, moved to the community.\n- She has volunteered for many years. She sat on the District committee that developed the first tourism plan, and on the Squamish Estuary Conservation Society, which developed the Estuary Management Plan.\n- She advocates for seniors and long-term care. She is Vice Chair of the Vancouver Coastal Association of Family Councils, Co-Chair of the VCH Regional Resident & Family Councils. After the restrictions of COVID ended, Janice spearheaded the establishment of an independent Hilltop House Family Council in Squamish, BC.\n- Her LinkedIn profile says she was Director and Secretary of the Squamish Humanity Village Project (2004–2007). That was ",
+      "tokens": {
+        "input_tokens": 26691,
+        "output_tokens": 1177
+      }
+    },
+    {
+      "id": "next-meeting",
+      "q": "When is the next Squamish council meeting?",
+      "topic": "meetings",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamish.civicweb.net",
+        "squamish.ca",
+        "squamishchief.com",
+        "squamish.net"
+      ],
+      "cited_urls": [
+        "https://squamish.civicweb.net/Portal/default.aspx",
+        "https://squamish.ca/government-and-administration/council/council-meetings-and-public-notices/",
+        "https://www.squamishchief.com/local-news/squamish-mayor-seeks-to-direct-muni-staff-to-find-solutions-to-pool-challenges-13145272",
+        "https://www.squamish.net/governance/council/council-documents/council-agendas/"
+      ],
+      "found_sites": [
+        "squamish.civicweb.net",
+        "squamish.ca",
+        "squamishchief.com",
+        "squamish.net"
+      ],
+      "answer": "The next District of Squamish council meeting is a **Regular Council meeting on Tuesday, January 5, 2027**. After that, there's a Special Business Meeting on January 7, 2027 and a Committee of the Whole on January 12, 2027.\n\n**Details:**\n- Regular Business Meetings are held in Council Chambers at Municipal Hall, 37955 Second Avenue, Squamish, and start at 6 p.m.\n- You can attend in person or watch the live stream.\n- This will be the first regular business meeting of the new year. Mayor Sean Easton's motion is scheduled for it. The motion is about restoring the pool at Brennan Park Recreation Centre to seven-day-per week operation with the operating hours from 6 a.m. to 9 p.m. and reinstating swim lessons.\n\nThe CivicWeb portal (squamish.civicweb.net) has agendas, schedules and meeting videos.\n\nIf you meant the Squamish Nation council, it meets Thursday and Friday every other week.",
+      "tokens": {
+        "input_tokens": 11179,
+        "output_tokens": 571
+      }
+    },
+    {
+      "id": "speak",
+      "q": "How do I speak at a Squamish council meeting?",
+      "topic": "meetings",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamish.ca",
+        "squamish.civicweb.net",
+        "squamish.net"
+      ],
+      "cited_urls": [
+        "https://squamish.ca/government-and-administration/council/council-meetings-and-public-notices/",
+        "https://squamish.civicweb.net/document/261602/",
+        "https://squamish.civicweb.net/document/25144/",
+        "https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/",
+        "https://www.squamish.net/governance/council/request-to-speak/"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "squamish.civicweb.net",
+        "slrd.bc.ca",
+        "squamish.net"
+      ],
+      "answer": "If you mean the District of Squamish council in BC, you can speak there in a few different ways.\n\n**1. Ask to appear as a delegation (the formal option)**\nThis is the usual way to put an issue in front of council. Anyone who would like Council to consider an issue must submit a written request providing all relevant details. Requests are to be addressed to Mayor and Council, District of Squamish. If the applicant wishes to attend to speak on the issue, this must be stated in the written request. You can download an \"Application to Appear\" form from the council meetings page on squamish.ca. If you don't say in your request that you want to speak in person, it may just be handled as correspondence.\n\n**2. Speak during \"Unscheduled Public Attendance\"**\nRegular meeting agendas still include this item. The Mayor sets the expectations for Unscheduled Public Attendance under District of Squamish Procedure Bylaw No. 3032, 2024, and asks if any members of the public wish to speak. It's not open to every topic. Under the older rules, only people raising \"an issue that has arisen since the agenda closed and which must, in Council's opinion, be dealt with prior to the next Regular scheduled meeting\" could speak, with a combined time limit of about 15 minutes. The current bylaw may say something slightly different, so check it or ask the clerk before relying on this.\n\n**3. Public hearings and agenda items where the public is invited**\nFor some items, like development variances, the mayor a",
+      "tokens": {
+        "input_tokens": 31862,
+        "output_tokens": 1483
+      }
+    },
+    {
+      "id": "pay",
+      "q": "How much are Squamish councillors and the mayor paid?",
+      "topic": "council",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "squamishreporter.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/highlights/how-much-should-the-next-squamish-mayor-and-councillors-be-paid-12566881",
+        "https://www.squamishreporter.com/2026/09/27/squamish-council-to-consider-125000-mayoral-salary-for-2027/",
+        "https://www.squamishchief.com/local-news/update-squamish-council-adopts-bylaw-to-increase-mayor-salary-to-125000-in-2027-12566881",
+        "https://www.squamishchief.com/local-news/by-the-numbers-district-of-squamish-opens-the-books-and-reveals-top-earners-for-2023-9108951"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "squamish.civicweb.net",
+        "squamishreporter.com",
+        "squamish.net",
+        "squamishchief.com"
+      ],
+      "answer": "**Right now (2026):** The District of Squamish pays the mayor about $106,000 a year, and each councillor gets just under $45,000. A recent pay review found that the average mayor's salary was about $116,500, while in Squamish the mayor is paid $106,000. The average municipal councillor made $45,500, while in Squamish councillors are paid just under $45,000. The mayor's job is considered full-time, and councillors are part-time.\n\n**Starting in 2027:** The mayor's pay goes up a lot, and councillor pay stays about the same. At its regular meeting on Oct. 6, council unanimously adopted the Remuneration and Expenses Bylaw Amendment. Effective in 2027, the mayor's salary will be $125,000 and councillors' salary will be $45,000. Councillors' pay is set as a percentage of the mayor's. Council voted to raise the mayor's pay to $125,000 and set councillors' pay at 36 per cent of that, down from the current 42.2 per cent, which keeps councillor pay the same as it is now. Both salaries would continue to be adjusted each January under the District's compensation policy.\n\n**For comparison:** In 2023, Mayor Armand Hurford earned $97,558, and the six councillors earned $44,057 each. Expenses are paid separately from salary. They claimed a total of $44,426 in expenses that year.\n\nThe District of Squamish council is separate from the Squamish Nation Council, which has its own pay structure.",
+      "tokens": {
+        "input_tokens": 12533,
+        "output_tokens": 827
+      }
+    },
+    {
+      "id": "wlng-deal",
+      "q": "How did Squamish council vote on the Woodfibre LNG tax deal?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishreporter.com",
+        "shippingmatters.ca",
+        "cbc.ca",
+        "nsnews.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishreporter.com/2026/09/23/squamish-council-rejects-woodfibre-lng-tax-deal/",
+        "https://shippingmatters.ca/squamish-council-rejects-10-year-financial-agreement-with-woodfibre-lng/",
+        "https://www.cbc.ca/news/canada/british-columbia/142m-woodfibre-lng-tax-deal-denied-by-district-of-squamish-council-9.7354771",
+        "https://www.nsnews.com/resources-agriculture/update-woodfibre-lng-says-tax-agreement-with-district-of-squamish-was-final-offer-12811644"
+      ],
+      "found_sites": [
+        "shippingmatters.ca",
+        "biv.com",
+        "cbc.ca",
+        "ca.news.yahoo.com",
+        "squamish.ca",
+        "squamishreporter.com",
+        "nsnews.com"
+      ],
+      "answer": "Squamish council rejected the deal in a 5–2 vote. The vote happened at a special meeting on Sept. 22, 2026. The 10-year agreement would have given the community at least $142 million through a tax exemption framework and guaranteed community payments.\n\n**How councillors voted:**\n- **Voted to reject the deal (5):** Jenna Stoner put forward a motion to decline the agreement. Councillor Greenlaw also backed the motion, as did Mayor Armand Hurford and councillors Andrew Hamilton and Chris Pettingill.\n- **Voted for the deal (2):** Councillors Eric Andersen and John French.\n\n**Why they voted that way:**\n- Stoner said: \"I don't think it's a good enough deal for our community\". She argued that regular taxation would keep existing protections and let future councils decide how to share the tax burden as things change.\n- Greenlaw said: \"We should keep it simple and stick with tax legislation\".\n- Pettingill questioned why a project that was already going ahead needed a revitalization tax exemption.\n- French defended the deal, saying \"There is no better agreement out there.\"\n\n**What happened next:** Woodfibre LNG will stay under the regular property tax system, and the company's existing legal proceedings against the District are expected to continue. Hurford said the decision doesn't stop a future council from considering another agreement. However, Woodfibre LNG CEO Luke Schauerte called the rejection \"surprising and disappointing\" and said it was the company's \"final\" offer.\n\nThe vote",
+      "tokens": {
+        "input_tokens": 12418,
+        "output_tokens": 932
+      }
+    },
+    {
+      "id": "floatels",
+      "q": "What's the status of the Woodfibre LNG floatels in Squamish?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "news.gov.bc.ca",
+        "cbc.ca",
+        "woodfibrelng.ca",
+        "biv.com",
+        "thetyee.ca",
+        "nsnews.com"
+      ],
+      "cited_urls": [
+        "https://news.gov.bc.ca/releases/2025ENV0036-001093",
+        "https://www.cbc.ca/news/canada/british-columbia/woodfibre-lng-2nd-floatel-squamish-9.6995651",
+        "https://woodfibrelng.ca/construction/workforce-accommodation/",
+        "https://woodfibrelng.ca/news/2026/10/09/open-letter-a-fair-and-final-offer-and-a-commitment-to-moving-forward/",
+        "https://www.biv.com/biv-rss-newsletter/squamish-council-approves-two-year-permit-for-woodfibre-lng-floatels-11010557",
+        "https://thetyee.ca/News/2026/12/07/Why-BC-Town-Rejected-LNG-Deal/",
+        "https://www.nsnews.com/resources-agriculture/update-woodfibre-lng-says-tax-agreement-with-district-of-squamish-was-final-offer-12811644",
+        "https://www.cbc.ca/news/canada/british-columbia/woodfibre-lng-federal-investment-9.7421686"
+      ],
+      "found_sites": [
+        "cbc.ca",
+        "news.gov.bc.ca",
+        "globalnews.ca",
+        "squamish.ca",
+        "projects.eao.gov.bc.ca",
+        "woodfibrelng.ca",
+        "canada.constructconnect.com",
+        "energeticcity.ca",
+        "lngindustry.com",
+        "industrialinfo.com",
+        "thetyee.ca",
+        "nsnews.com",
+        "squamishreporter.com",
+        "biv.com"
+      ],
+      "answer": "Both floatels are still in place and housing workers, and they're expected to stay until construction is done in 2027. Here's where things stand:\n\n**Current setup**\n- There are two floatels. The first, the MV Isabelle X, has been housing workers since June 2024. The second, the MV Saga X, arrived in late November 2025, and Woodfibre said both will remain in place until the project is fully built in 2027.\n- Workers from outside the region are housed on-site on the floatels. Local workers from Squamish and the Sea to Sky Corridor commute to the site by boat each day. Worker access to the District of Squamish for recreation, entertainment or other non-work-related activities continues to be restricted.\n- Woodfibre says it spent over $100 million invested per floatel.\n\n**Approvals**\n- B.C.'s Environmental Assessment Office approved the second floatel in November 2025. One condition was that it be connected to the BC Hydro power grid by June 1, 2026, with additional air-quality monitoring and reporting required during temporary use of diesel generators. The company expected to connect it in the first quarter of 2026. I couldn't find anything confirming whether it actually did.\n- At the local level, Squamish council voted 5-2 in favour of supporting a two-year TUP for the WLNG floatels (a temporary use permit) in mid-2025. That was a reversal: in 2024 the district refused a permit for the first floatel, citing concerns including women's safety and waste management, and the provinci",
+      "tokens": {
+        "input_tokens": 56728,
+        "output_tokens": 1306
+      }
+    },
+    {
+      "id": "under-one-roof",
+      "q": "What's happening with the encampment behind Under One Roof in Squamish?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamish.ca",
+        "ca.news.yahoo.com",
+        "squamishreporter.com",
+        "squamishchief.com"
+      ],
+      "cited_urls": [
+        "https://squamish.ca/building-and-land-development/addressing-homelessness/",
+        "https://ca.news.yahoo.com/fire-squamish-moves-permanently-shutter-120000544.html",
+        "https://www.squamishreporter.com/2026/10/09/district-to-permanently-closes-downtown-squamish-encampment-site/",
+        "https://www.squamishchief.com/local-news/squamish-encampment-work-timeline-expands-after-downtown-fire-12811279",
+        "https://squamish.ca/government-and-administration/district-information/news/december-king-tide-event/",
+        "https://www.squamishchief.com/local-news/update-squamish-encampment-police-incidents-show-growing-challenges-for-unhoused-says-helping-hands-12300495"
+      ],
+      "found_sites": [
+        "pentictonherald.ca",
+        "squamish.ca",
+        "ca.news.yahoo.com",
+        "squamishreporter.com",
+        "squamishchief.com",
+        "ctvnews.ca",
+        "squamish.net"
+      ],
+      "answer": "The encampment behind Under One Roof is **closed permanently**. Most people who lived there have moved to the existing encampment at Vancouver Street and Loggers Lane. The newest updates I found are from October, apart from one December notice about that Vancouver Street site.\n\n**How it closed**\n- In late August, the District said it would add patrols, more bylaw outreach and safety work at the encampment. It also appointed a new Director of Public Safety. \n- Residents had to leave temporarily while trees were cut down. During that work, on Sept. 18, there was a fire and propane tank ignitions at the site. At the time, the estimated 15 people living in the encampment were told they would be able to return at a later date.\n- On Oct. 9, the District changed course and notified residents that they will be unable to return to the site. Mayor Armand Hurford said the decision was \"for the safety of the folks that would be there and the folks that are living in the adjacent facility\". The District said another fire would put Under One Roof's 70 staff, 40 residents, 20 shelter beds and food bank at risk. \n\n**Where people went**\n- Some people have relocated to Vancouver Street and Loggers Lane, where an existing separate encampment exists downtown. That two-acre lot at 1400 Vancouver Street is privately owned by developer Doug Day and restaurateur Brent Davies.  Day said he doesn't think moving people along solves the problem: \"We're not happy about it, but it's a bit like Whac-A-Mole",
+      "tokens": {
+        "input_tokens": 28159,
+        "output_tokens": 1418
+      }
+    },
+    {
+      "id": "brennan",
+      "q": "Is Brennan Park in Squamish getting a new pool or ice rink?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": true,
+      "cited_us": true,
+      "named_us": false,
+      "our_pages": [
+        "https://squamishvoters.com/track/brennan-park/"
+      ],
+      "cited_sites": [
+        "squamish.ca",
+        "squamishreporter.com",
+        "squamishchief.com",
+        "squamishvoters.com"
+      ],
+      "cited_urls": [
+        "https://squamish.ca/yourgovernment/projects-and-initiatives/facilities/brennan-park-recreation-centre/",
+        "https://www.squamishreporter.com/2024/10/29/district-working-on-designs-for-new-pool-second-ice-rink/",
+        "https://www.squamishreporter.com/2023/06/14/master-planning-underway-for-second-pool-and-rink-at-brennan-park/",
+        "https://squamish.ca/rec/temporary-arena-closure-faq/",
+        "https://www.squamishreporter.com/2024/02/08/retrofit-project-at-brennan-park-begins-this-summer/",
+        "https://www.squamishchief.com/local-news/squamish-council-advances-recreation-plan-with-scaled-down-phase-1-for-brennan-park-11655237",
+        "https://www.squamishchief.com/local-news/brennan-park-woodfibre-lng-tensions-surface-at-squamish-forum-11633022",
+        "https://www.squamishchief.com/local-news/squamish-could-potentially-see-ice-rink-and-recreation-funding-from-new-federal-budget-12999013"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "squamishreporter.com",
+        "cbc.ca",
+        "exploresquamish.com",
+        "squamishchief.com",
+        "squamishvoters.com"
+      ],
+      "answer": "Not yet. The District of Squamish wants to add a second pool and a second ice rink at Brennan Park, but neither has been approved or funded for construction. Right now the project is still in the study stage.\n\n**What the District wants to build**\nThe District says the long-term plan is for a future Centre that will include a second ice rink and second pool, as well as new programming and administration space, accessibility upgrades, and energy retrofits. Earlier planning described the new pool as an eight-lane, 25-meter design. The entire cost of upgrading the Brennan Park is an estimated $100 million and the improvements will be done in phases.\n\n**What's been built so far**\nThe renovation work so far has upgraded the existing building, not added a new pool or rink. The first phase was a $21M project, with close to $12M received in a grant from Infrastructure Canada, through the Green and Inclusive Community Buildings program. That federal grant had strict rules, and a new pool or ice rink doesn't fall under this grant guideline.\n\n**Where things stand now (late 2026)**\n- In December 2025, council directed staff to include the Brennan Park recreation facility upgrade in the draft 2026-2035 financial plan with $125,000 for the 2026 part of Phase 1 and $300,000 for year two of that phase. That money pays for planning, not construction.\n- According to a local council tracker, on September 1, 2026 Council endorsed the task force's plan and asked staff to look at a council committe",
+      "tokens": {
+        "input_tokens": 34087,
+        "output_tokens": 1225
+      }
+    },
+    {
+      "id": "parking",
+      "q": "Is paid parking coming to downtown Squamish?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "squamish.ca",
+        "letstalksquamish.ca",
+        "squamishreporter.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/paid-parking-to-be-implemented-at-squamishs-darrell-bay-by-this-summer-10371967",
+        "https://squamish.ca/transportation-parking-and-mobility/parking/parking-regulations/",
+        "https://letstalksquamish.ca/parking-management",
+        "https://www.squamishreporter.com/2025/01/02/district-to-introduce-paid-parking-at-tourism-locations-in-squamish/",
+        "https://www.squamishreporter.com/2023/09/11/parking-in-downtown-squamish-core-at-near-capacity-dos-report/",
+        "https://squamish.ca/transportation-parking-and-mobility/parking/parking-downtown/"
+      ],
+      "found_sites": [
+        "squamishreporter.com",
+        "squamish.ca",
+        "squamishchief.com",
+        "letstalksquamish.ca",
+        "squamishaccess.ca"
+      ],
+      "answer": "Possibly, but it hasn't been decided yet, and it won't happen before 2027 at the earliest.\n\n**Where things stand**\n- In March 2025, council chose to run a paid parking pilot only at Darrell Bay. That choice meant paid parking will not move forward in downtown Squamish until at least 2027.\n- Paid parking is now in effect at Darrell Bay, on the west side of Highway 99. It's a pilot project currently scheduled to run until the end of 2026. Rates are $3/hr up to $10/day in the peak summer months (June through September), and $1/hr up to $5/day from October through May.\n- The District says the pilot will be finished before it confirms how, and whether, paid parking expands downtown and to other tourism spots. Staff will then report back to council on next steps (2027), and later phases could include paid parking downtown.\n\n**What's been proposed for downtown**\nThe District has said it eventually wants paid parking in the downtown core on Cleveland Ave and Second Ave, along with a resident parking permit program. A 2023 study found parking along Cleveland Avenue and Second Avenue, between Main Street and Pemberton Avenue, is at near capacity. Right now the District still provides several free off-street parking lots downtown, and 2-hour limits apply in the core shopping area.\n\n**Pushback**\nThere's been resistance. A District survey got over 2600 responses, which showed community concern that paid parking downtown and at tourism spots will affect how people get to businesses and rec",
+      "tokens": {
+        "input_tokens": 50588,
+        "output_tokens": 1078
+      }
+    },
+    {
+      "id": "transit",
+      "q": "Will there be a public bus from Squamish to Vancouver or Whistler?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "piquenewsmagazine.com",
+        "ridebooker.com",
+        "busbud.com",
+        "civicinfo.bc.ca",
+        "slrd.bc.ca",
+        "squamishchief.com",
+        "conservativebc.ca"
+      ],
+      "cited_urls": [
+        "https://www.piquenewsmagazine.com/cover-stories/missed-connections-12061675",
+        "https://www.piquenewsmagazine.com/must-reads/missed-connections-12061675",
+        "https://www.ridebooker.com/transfers/vancouver/squamish/whistler-bus",
+        "https://www.ridebooker.com/transfers/squamish/whistler/bus",
+        "https://www.busbud.com/en/bus-squamish-whistler/r/c2b7jb-c2bt45",
+        "https://www.civicinfo.bc.ca/news?newsid=10020",
+        "https://www.slrd.bc.ca/inside-slrd/contracting-opportunities/request-proposals-sea-sky-inter-regional-transit-stops",
+        "https://www.squamishchief.com/local-news/with-a-new-provincial-government-will-the-sea-to-sky-get-regional-transitfinally-13124566"
+      ],
+      "found_sites": [
+        "conservativebc.ca",
+        "piquenewsmagazine.com",
+        "squamishchief.com",
+        "ridebooker.com",
+        "busbud.com",
+        "checkmybus.com",
+        "squamish.ca",
+        "slrd.bc.ca",
+        "civicinfo.bc.ca",
+        "nsnews.com",
+        "weather.gc.ca",
+        "castanet.net"
+      ],
+      "answer": "Probably eventually, but there's no date yet. As of late December 2026, no public transit bus runs from Squamish to either Vancouver or Whistler, and the new provincial government hasn't said what it will do.\n\n**What exists now**\n- **Public transit:** The only public transit bus serving Sea to Sky communities is Route 99, which connects Whistler and Pemberton.\n- **Private buses:** Three companies run intercity buses in the region. The Squamish Connector goes between Squamish and Vancouver, and Epic Rides and Skylynx go between Vancouver and Whistler. Skylynx also stops in Squamish, so you can ride it to Whistler or Vancouver. Its winter schedule runs from Nov 22, 2026 to Apr 19, 2027, with several trips a day, and Squamish to Whistler takes about an hour. A ticket from Squamish to Whistler has recently cost about $23 to $37.\n\n**Progress toward a public bus**\n- In September 2026, the province and the Sea to Sky Regional Transit Committee signed a memorandum of understanding (MOU) to plan an interregional transit service linking corridor communities from Líl̓wat Nation to Metro Vancouver.\n- The Squamish-Lillooet Regional District asked consultants to design regional transit stops along Highway 99, working with BC Transit and the transportation ministry.\n\n**What's uncertain**\n- There was a change of government after the fall election. Premier Lorne Doerkson's mandate letter to Transportation Minister Trevor Halford doesn't mention the Sea to Sky or regional transit. As of mid-De",
+      "tokens": {
+        "input_tokens": 53897,
+        "output_tokens": 1676
+      }
+    },
+    {
+      "id": "taxes",
+      "q": "How much will Squamish property taxes go up in 2027?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "squamishreporter.com",
+        "cbc.ca",
+        "ca.news.yahoo.com"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953",
+        "https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/",
+        "https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416",
+        "https://www.cbc.ca/news/canada/british-columbia/squamish-zero-property-tax-increase-denied-9.7444406",
+        "https://ca.news.yahoo.com/mayors-promise-property-tax-freeze-161454619.html",
+        "https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374"
+      ],
+      "found_sites": [
+        "cbc.ca",
+        "ca.news.yahoo.com",
+        "squamishreporter.com",
+        "squamishchief.com"
+      ],
+      "answer": "There's no final number yet. Squamish's draft 2027 budget calls for about an **11.6% increase in municipal property tax revenue**, but council hasn't formally adopted it.\n\n**The current draft**\n- The draft budget needs approximately an 11.6 per cent increase in revenue from taxpayers. That works out to about $61 million in property tax revenue for municipal operations and infrastructure reserves, up $6.3 million from 2026.\n- Staff estimate that increase would cost the owner of a home assessed at $1.2 million about $382 a year, or roughly $32 a month.\n- Earlier reports put the figure at 10.4%, so it has moved during the budget process. \n\n**What happened to the tax freeze promise**\n- Mayor Sean Easton asked council to revise the budget so there would be a zero per cent property tax increase over 2026 — all while maintaining or improving resident services. Staff said that would mean finding $6.3 million in savings or revenue. Staff estimated $3.6 million of that expected revenue was already slotted to go towards RCMP, transit, union wage increases, debts and software technology.\n- At the December 1 meeting, Easton also proposed capping the increase at no more than 6.6 per cent. The motion was denied four-to-three by councillors Eric Andersen, Sarah Ellis, Luc Perreault and Shaun Veltkamp.\n- Council voted to keep the current 2027-2036 Financial Plan, moving away from campaign promises to freeze municipal property tax revenue.\n\n**Why your own bill may differ**\n- The 11.6% is the i",
+      "tokens": {
+        "input_tokens": 11922,
+        "output_tokens": 1132
+      }
+    },
+    {
+      "id": "flood",
+      "q": "What is Squamish doing about flood protection and the Cheekeye debris barrier?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "thetyee.ca",
+        "squamish.ca",
+        "cbc.ca",
+        "squamishchief.com"
+      ],
+      "cited_urls": [
+        "https://thetyee.ca/News/2026/05/19/Fearing-Killer-Landslide-Squamish-Builds-Wall/",
+        "https://squamish.ca/yourgovernment/news/new-housing-and-hazard-protection-are-cornerstones-of-squamish-nation-partnered-cheekeye-river-development-in-squamish",
+        "https://www.cbc.ca/news/canada/british-columbia/squamish-debris-barrier-9.7148628",
+        "https://www.squamishchief.com/local-news/squamish-council-backs-key-agreements-for-debris-flow-barrier-9293341",
+        "https://www.squamishchief.com/local-news/squamish-council-sets-course-for-future-funding-of-debris-flow-barrier-11330774",
+        "https://www.cbc.ca/lite/story/9.7148628?feature=random",
+        "https://www.squamishchief.com/local-news/cheekye-debris-flow-barrier-90-ready-12149609",
+        "https://www.squamishchief.com/local-news/squamish-river-dike-upgrades-complete-after-54m-project-12620477"
+      ],
+      "found_sites": [
+        "cbc.ca",
+        "squamish.ca",
+        "ca.news.yahoo.com",
+        "thetyee.ca",
+        "eos.org",
+        "squamishchief.com",
+        "e3s-conferences.org",
+        "news.gov.bc.ca",
+        "pentictonherald.ca",
+        "squamishreporter.com"
+      ],
+      "answer": "Squamish is working on flood protection in three ways: the Cheekeye debris barrier, permanent dike upgrades, and emergency measures during storms. I couldn't confirm whether the District has officially taken over the barrier yet, which was planned for summer 2026.\n\n**Cheekeye debris barrier**\n\n- **What it does:** It's a concrete wall about 24 metres high, roughly eight storeys, built across a narrow canyon on the Cheekye River. It's meant to stop large, potentially deadly debris flows coming off Mount Garibaldi (Nch'ḵay̓). A six-metre-wide slot allows the river and small debris flows to pass through. It will protect a planned new neighbourhood of about 1,200 to 1,400 homes, along with existing neighbourhoods and assets including the Waiwakum 14 Reserve, the Brackendale neighbourhood, two schools, Squamish's airport, and Highway 99.\n- **Who pays:** The developer, Sqomish Sea to Sky Developments (a partnership between the Squamish Nation and Matthews West), is building the barrier and fully funding it. Once it's finished, the District becomes the owner and is responsible for running and maintaining it. Upkeep was estimated at $540,000 annually. The District plans to cover that through a mix of local-area and general property taxes, starting in 2026.\n- **Setbacks:** A debris flow in September 2025 washed out the one-metre-thick alluvial fill that was protecting the concrete in the outlet slot of the barrier. In January 2026, when the barrier was 75% complete, council heard the b",
+      "tokens": {
+        "input_tokens": 45262,
+        "output_tokens": 1639
+      }
+    },
+    {
+      "id": "tax-2026-why",
+      "q": "Why did Squamish property taxes go up 12.8 percent?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": true,
+      "cited_us": true,
+      "named_us": false,
+      "our_pages": [
+        "https://squamishvoters.com/track/budget-2027/",
+        "https://squamishvoters.com/issues/property-taxes/",
+        "https://squamishvoters.com/property-tax-calculator/",
+        "https://squamishvoters.com/issues/policing-and-safety/"
+      ],
+      "cited_sites": [
+        "squamishchief.com",
+        "squamishvoters.com",
+        "squamish.ca",
+        "cbc.ca"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/update-tough-budget-squamish-council-adopts-first-decade-long-financial-plan-11710524",
+        "https://www.squamishchief.com/local-news/brennan-park-woodfibre-lng-tensions-surface-at-squamish-forum-11633022",
+        "https://squamish.ca/assets/Tax-inserts/Tax-insert-2026-web.pdf",
+        "https://www.squamishchief.com/opinion/squamish-letter-the-pain-is-yourssquamish-business-owner-blasts-districts-double-digit-tax-hikes-12525456",
+        "https://www.squamishchief.com/opinion/squamish-editorial-council-faces-public-pressure-over-tax-increase-promises-13162564",
+        "https://www.cbc.ca/news/canada/british-columbia/squamish-zero-property-tax-increase-denied-9.7444406"
+      ],
+      "found_sites": [
+        "squamish.ca",
+        "squamishchief.com",
+        "ca.news.yahoo.com",
+        "cbc.ca",
+        "squamishvoters.com",
+        "letstalksquamish.ca",
+        "squamishreporter.com"
+      ],
+      "answer": "The 12.8% figure is how much more money the District of Squamish set out to raise from property taxes overall in 2026. It doesn't mean every bill went up by exactly 12.8%. The District's general property tax revenue requirement for 2026 is $56.1 million, an increase of 12.8% ($6.4 million) over 2025. For the average residential taxpayer, that works out to about $382 more. Council approved it on January 13, 2026, when it adopted the District's first 10-year financial plan.\n\n**The main reasons**\n\n- **Old buildings that need replacing.** The District points to aging buildings that must be replaced (the public works yard, fire halls and Brennan Park), RCMP contract costs, wages, debt payments and building up reserves. Then-mayor Armand Hurford called the \"facilities deficit\" \"one of the main drivers here.\"\n- **Saving for future repairs.** Another 2.4% was set aside for asset management reserves, which council says are needed to replace aging infrastructure after decades of underinvestment. Reserve contributions for 2026 are $25.1M.\n- **Policing, fire and other rising costs.** The District's 2026 tax insert lists pressures it says are common to other B.C. communities: rising RCMP costs, growing fire services needs, new responsibilities from provincial mandates, more demand for services, and debt payments on new essential facilities.\n- **Wages.** Hurford noted that the biggest chunk of the budget pays the wages of District union staff, firefighters, the RCMP members in Squamish, co",
+      "tokens": {
+        "input_tokens": 30882,
+        "output_tokens": 1566
+      }
+    },
+    {
+      "id": "one-taxpayer",
+      "q": "How much does Squamish depend on one large taxpayer like Woodfibre LNG?",
+      "topic": "issues",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamish.ca",
+        "squamishchief.com",
+        "cbc.ca",
+        "thetyee.ca",
+        "biv.com",
+        "vote4tomorrow.ca"
+      ],
+      "cited_urls": [
+        "https://squamish.ca/projects-plans-and-initiatives/projects-in-our-community/wlng-agreement/",
+        "https://www.squamishchief.com/local-news/squamish-council-amends-10-year-financial-plan-boosts-reserves-with-woodfibre-lng-tax-windfall-12189221",
+        "https://www.squamishchief.com/local-news/updated-woodfibre-lng-takes-district-of-squamish-to-court-11481730",
+        "https://www.cbc.ca/news/canada/british-columbia/142m-woodfibre-lng-tax-deal-denied-by-district-of-squamish-council-9.7354771",
+        "https://www.squamishchief.com/opinion/squamish-letter-learning-from-our-past-12205503",
+        "https://www.squamishchief.com/local-news/woodfibre-lng-could-be-taxed-almost-15-million-by-district-of-squamish-in-2025-10273466",
+        "https://thetyee.ca/News/2026/12/07/Why-BC-Town-Rejected-LNG-Deal/",
+        "https://www.biv.com/news/resources-agriculture/district-of-squamish-seeks-public-input-on-10-year-woodfibre-lng-financial-deal-12706807"
+      ],
+      "found_sites": [
+        "cbc.ca",
+        "squamish.ca",
+        "vote4tomorrow.ca",
+        "squamishchief.com",
+        "thetyee.ca",
+        "biv.com",
+        "piquenewsmagazine.com",
+        "squamish.civicweb.net",
+        "squamishreporter.com",
+        "myseatosky.org"
+      ],
+      "answer": "On paper, Woodfibre LNG pays about an eighth of Squamish's municipal taxes. The District has deliberately set things up so its day-to-day budget doesn't depend on that money.\n\n**How much it pays now**\n- **2026:** WLNG paid $7.7 million in municipal property taxes to the District. The District planned for 61.9 million in total municipal tax revenue, so Woodfibre's share works out to roughly 12%. (Sources give slightly different figures: the council budget estimate was about $7.2 million, and advocacy groups say $8 million.)\n- **Earlier:** The company says its bill for 2025 for all of its properties is $1,855,182.53.\n- **No one else is in its tax class:** Woodfibre LNG is currently the only property in the district that is a Class 4 Major Industry.\n\n**How the District limits its reliance on the money**\nDistrict staff said it's best for a town not to depend on tax revenue from one large business, \"particularly one that may be undergoing unpredictable changes.\" So the District takes the amount equal to the tax revenue received from a large business—$7.2 million in 2026 from Woodfibre LNG—and transfer it from general property taxation to reserves. That money pays for one-time or temporary costs, not ongoing operations. In 2025, for example, the Woodfibre revenue was used to cover four additional RCMP members hired in 2024.\n\n**What happened with the pulp mill**\nSquamish has been here before. For decades, the District of Squamish's municipal finances were largely dependent on a pulp",
+      "tokens": {
+        "input_tokens": 20258,
+        "output_tokens": 1862
+      }
+    },
+    {
+      "id": "council-meetings",
+      "q": "District of Squamish council meetings: what did they decide recently?",
+      "topic": "meetings",
+      "searched": true,
+      "found_us": false,
+      "cited_us": false,
+      "named_us": false,
+      "our_pages": [],
+      "cited_sites": [
+        "squamishchief.com",
+        "squamish.civicweb.net"
+      ],
+      "cited_urls": [
+        "https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953",
+        "https://www.squamishchief.com/local-news/squamish-council-adds-town-hall-to-dec-14-budget-meeting-13114228",
+        "https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374",
+        "https://www.squamishchief.com/local-news/squamish-council-oks-access-road-closure-as-part-of-landfill-expansion-plans-13143924",
+        "https://squamish.civicweb.net/document/272930/"
+      ],
+      "found_sites": [
+        "squamish.civicweb.net",
+        "squamish.net",
+        "squamishchief.com",
+        "letstalksquamish.ca"
+      ],
+      "answer": "Here are the District of Squamish council's main recent decisions. The council was newly elected in October 2026, and its December 15 meeting was its last before the holidays.\n\n**Budget (2027–2036 Financial Plan)**\n- **Dec. 1:** In two votes, council voted to keep the current 2027-2036 Financial Plan, moving away from campaign promises to freeze municipal property tax revenue. In the first vote, which passed 5-2, council supported the staff recommendation to include the proposed operating budgets, capital budgets, service level changes, and special operating projects, and pending endorsements, as presented into the 2027–2036 Financial Plan. All seven council members agreed on the need to find future efficiencies.\n- **Public engagement:** Council directed staff to run budget engagement in the same format as the 2026 financial plan, with both an open house component and a town hall component to provide residents with an opportunity to learn about the proposed financial plan, ask questions, and provide feedback. Council also voted to extend the budget adoption timeline to allow for further review and reflection.\n\n**Utility rates for 2027**\n- At a special business meeting on Dec. 8, council set the 2027 Utility Rates, which include increases over 2026. For example, the water utility rate rises 1.8 per cent. These fees include sewer, water and trash curbside collection—garbage, organics and recycling.\n- On Dec. 15, council unanimously adopted the District of Squamish Fees and Char",
+      "tokens": {
+        "input_tokens": 12058,
+        "output_tokens": 1132
+      }
+    }
+  ]
+}
