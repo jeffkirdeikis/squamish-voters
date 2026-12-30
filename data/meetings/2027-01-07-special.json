@@ -6,5 +6,41 @@
  "civicweb_name": "Special Business Meeting - 07 Jan 2027",
  "time": "09:00",
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "agenda_url": "https://squamish.civicweb.net/Portal/MeetingInformation.aspx?Id=2130"
+ "agenda_url": "https://squamish.civicweb.net/document/273362/",
+ "agenda_pdf": "https://squamish.civicweb.net/document/273362/?printPdf=true",
+ "attachments": [
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/F363F636EAD945F88B436E51064886AE-2027-2036%20Budget%20Workshop.pdf",
+   "name": ""
+  }
+ ],
+ "agenda_place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
+ "preview": "This short special meeting is a budget workshop on the District's 2027-2036 Financial Plan. Council will talk through the draft budget, which shapes what services the District offers and how much property taxes may go up.",
+ "has_public_hearing": false,
+ "closed_only": false,
+ "agenda_items": [
+  {
+   "plain": "Council will hold a workshop to discuss the draft 2027-2036 Financial Plan, the District's ten-year budget.",
+   "ask": "",
+   "yes_means": "",
+   "no_means": "",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "discussion",
+   "topic": "taxes_spending",
+   "for_you": "The budget discussed here will help decide how much your property tax goes up in 2027.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  }
+ ],
+ "agenda_hash": "2090fff14350a732",
+ "agenda_checked": "2026-12-30T22:07:42.150Z"
 }
