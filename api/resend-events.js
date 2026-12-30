@@ -36,6 +36,12 @@ function campaignOf(tags) {
   return tags.campaign ? campaignName(tags.campaign) : null;
 }
 
+/** Sent from our own address? An event with no sender is kept, as before. */
+export function ours(from) {
+  const m = String(from || '').match(/@([^>\s]+)/);
+  return !m || /(^|\.)squamishvoters\.com$/i.test(m[1]);
+}
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({ ok: false });
@@ -47,6 +53,8 @@ export default async function handler(req, res) {
   try { e = JSON.parse(body); } catch (x) { return res.status(400).json({ ok: false }); }
   const type = KEEP[e.type], d = e.data || {};
   if (!type || !d.email_id) return res.json({ ok: true, ignored: e.type });
+  // The mail account is shared with Squamish Today, Whistler Today and Vancouver Today (Dec 29 2026): only our own emails count here.
+  if (!ours(d.from)) return res.json({ ok: true, ignored: 'another site' });
   const detail = type === 'bounced' ? { bounce: d.bounce?.type || d.bounce?.subType || null, message: String(d.bounce?.message || '').slice(0, 300) } : null;
   await initTrack();
   await sql`INSERT INTO sv_email_events (id, email_id, type, at, link, recipient, subject, campaign, detail)
