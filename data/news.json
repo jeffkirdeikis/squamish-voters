@@ -66,6 +66,179 @@
  ],
  "stories": [
   {
+   "slug": "budget-workshop-jan-7-2027",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-30",
+   "head": "Squamish draft budget asks 10.4% more property tax. Council meets Jan. 7",
+   "dek": "Squamish's draft 2027 budget would collect 10.4% more in property taxes than in 2026, which staff put in September at about $342 more a year for an average home. Council holds a budget workshop on Thursday, January 7 at 9 a.m. at Municipal Hall. Final approval is planned for early February.",
+   "gist": [
+    "Squamish council meets Thursday, January 7 at 9 a.m. to talk through the draft ten year budget.",
+    "The September draft would collect 10.4% more property tax money in 2027, about $342 more a year for an average home.",
+    "In December, council turned down a tax freeze and a 6.6% cap, and final approval is planned for early February.",
+    "There is no public comment item at this meeting, so email budgetfeedback@squamish.ca to weigh in, or watch and call in."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "When",
+     "v": "Thu Jan 7, 2027, 9 a.m."
+    },
+    {
+     "level": "mid",
+     "k": "Where",
+     "v": "Municipal Hall, 37955 Second Ave"
+    },
+    {
+     "level": "mid",
+     "k": "Draft increase",
+     "v": "10.4% more tax revenue (Sept draft)"
+    },
+    {
+     "level": "mid",
+     "k": "Average home",
+     "v": "About $342 more a year (Sept estimate)"
+    },
+    {
+     "level": "mid",
+     "k": "2027 utility rates",
+     "v": "Water up 1.8%, sewer 8.8%, garbage 8.3%"
+    }
+   ],
+   "bars": {
+    "bill": {
+     "title": "District property tax on an average home ($ per year)",
+     "rows": [
+      {
+       "label": "2025",
+       "v": 2974,
+       "say": "about $2,974"
+      },
+      {
+       "label": "2026",
+       "v": 3294,
+       "say": "$3,294"
+      },
+      {
+       "label": "2027 if Sept estimate held",
+       "v": 3636,
+       "say": "about $3,636",
+       "hl": true
+      }
+     ],
+     "note": "Squamish Chief, May 2026; ptax.ca, Nov 18 2026. 2025 and 2027 figures are our arithmetic; 2027 assumes the September estimate held. Actual bills also depend on each home's 2027 assessment."
+    },
+    "dollars": {
+     "title": "Increase in 2027 tax revenue in the draft budget ($ millions)",
+     "rows": [
+      {
+       "label": "Total increase",
+       "v": 6.3,
+       "say": "$6.3M",
+       "hl": true
+      },
+      {
+       "label": "Committed or outside council's control",
+       "v": 3.6,
+       "say": "$3.6M"
+      },
+      {
+       "label": "Remaining increase (not listed as committed)",
+       "v": 2.7,
+       "say": "$2.7M"
+      }
+     ],
+     "note": "Squamish Reporter, Nov 30 2026. The remaining increase is our arithmetic."
+    },
+    "history": {
+     "title": "Yearly increase in general property tax revenue (%)",
+     "rows": [
+      {
+       "label": "2026 adopted",
+       "v": 12.8,
+       "say": "12.8%"
+      },
+      {
+       "label": "2027 old forecast",
+       "v": 13,
+       "say": "13%"
+      },
+      {
+       "label": "2027 draft (Sept)",
+       "v": 10.4,
+       "say": "10.4%",
+       "hl": true
+      },
+      {
+       "label": "2028 old forecast",
+       "v": 12.9,
+       "say": "12.9%"
+      }
+     ],
+     "note": "Squamish Chief, Jan 16 2026; ptax.ca, Nov 18 2026. The 2027 and 2028 forecasts came from the 2026 plan."
+    }
+   },
+   "take": "Council plans to adopt the budget in early February, and the tax rate bylaw that sets 2027 bills must pass before May 15; budget feedback goes to budgetfeedback@squamish.ca.",
+   "body": "[[glance]]\n## What happens January 7\nThe only main item is a budget workshop, a working session where council talks through the draft 2027 to 2036 Financial Plan with staff. The posted agenda shows no staff report or recommendation for the workshop and does not say whether council will vote. It also does not say whether this is the extra two day review council asked for.\n\n## What the draft budget could cost you\nThe September draft needs 10.4% more general tax revenue in 2027 than in 2026. General tax revenue is the total property tax money the District collects, so this is not a set rise on each bill. In September, staff put it at about $342 a year more for the average residential taxpayer ([ptax.ca, citing a District report](https://ptax.ca/news/squamish-mayor-zero-property-tax-revenue-increase-2027/)). No newer tax increase figure has been published since council's Dec. 1 votes.\n\nStaff figures reported Nov. 30 put tax revenue at about $61 million, up $6.3 million from 2026, with $3.6 million of the increase already committed or outside council's control. Staff estimated about $382 a year more for a home assessed at $1.2 million ([Squamish Reporter](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/)).\n\n[[bars dollars]]\nIn 2026, the District's tax on an average home was about $3,294, up $320 or 10.8% from 2025 ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-council-amends-10-year-financial-plan-boosts-reserves-with-woodfibre-lng-tax-windfall-12189221)).\n\n[[bars bill]]\nVancouver's draft 2027 budget proposes a 10.5% property tax increase ([Squamish Chief opinion](https://www.squamishchief.com/economy-law-politics/opinion-vancouver-city-council-should-rein-in-spending-before-raising-taxes-13119263)), though it may be measured differently from Squamish's revenue increase.\n\n## How we got here\nOn Dec. 1, council voted down [Mayor Sean Easton](/council/sean-easton/)'s motion for a 0% tax revenue increase and his fallback motion to cap it at 6.6%, keeping the path set by the previous council ([Squamish Chief](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953)). Staff said a freeze would mean finding $6.3 million, and the chief administrative officer said rewriting the budget before the deadline would cost about $100,000 and need a consultant ([CBC](https://www.cbc.ca/news/canada/british-columbia/squamish-zero-property-tax-increase-denied-9.7444406)). Council also voted down delaying adoption to as late as March 31, 2027 ([our tracker](https://squamishvoters.com/track/budget-2027/)).\n\nCouncil moved final adoption to early February and asked for an extra two day review after public engagement and before the bylaw readings ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-council-adds-town-hall-to-dec-14-budget-meeting-13114228)). At the Dec. 14 town hall, most speakers asked for cuts and more detail ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-budget-town-hall-attendees-mostly-call-for-cuts-and-specifics-13138742)).\n\nLast year's 2026 to 2035 plan was Squamish's first ten year plan. It got three readings at a Jan. 6, 2026 special meeting. It raised the general tax requirement 12.8% ($6.4 million), which in January 2026 was estimated at about $382 more for the average home; the actual 2026 increase on an average home came in at $320. That plan forecast 13% for 2027 and 12.9% for 2028, mostly due to higher RCMP contract costs ([Squamish Chief](https://www.squamishchief.com/local-news/update-tough-budget-squamish-council-adopts-first-decade-long-financial-plan-11710524)).\n\n[[bars history]]\n## The bigger numbers\n- 2027 general operating budget: about $68 million ([our tracker](https://squamishvoters.com/track/budget-2027/))\n- Ten year capital plan: about $357 to $359 million, with about $249 million from reserves, the District's savings ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-municipal-budget-2027-heres-what-is-in-the-capital-plan-12894020))\n- In 2026, property taxes paid for only 27% of the general operating and capital plan ([Let's Talk Squamish](https://letstalksquamish.ca/budget-2027))\n- $580,000 proposed for bylaw officers, temporary housing support and a community safety plan: about 1.1%, or $35 for the average home ([Squamish Reporter](https://www.squamishreporter.com/2026/09/27/squamish-budget-proposes-580000-for-encampment-response/))\n- 2027 utility rates are set: water up 1.8%, sewer up 8.8%, garbage up 8.3% ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-council-supports-utility-rate-increases-for-2027-12827374))\n- Squamish Aquatic Centre costs go through the regional district; the 2027 request is about $1.8 million for operations and $3 million for capital ([Squamish Chief](https://www.squamishchief.com/local-news/planned-upgrades-aim-to-keep-squamish-pool-operational-12761318))\n- These are the District's share only; school and regional district taxes are separate ([regional district](https://www.slrd.bc.ca/media/file/260330-news-release-slrd-adopts-financial-plan))\n\nCouncil must adopt the financial plan bylaw first, then the tax rate bylaw, which must pass before May 15 ([Squamish Chief](https://www.squamishchief.com/local-news/mayor-sean-easton-moves-to-restart-squamish-budget-process-13013416)). In 2026, tax notices went out in May ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-council-amends-10-year-financial-plan-boosts-reserves-with-woodfibre-lng-tax-windfall-12189221)). Follow along on our [property taxes](/issues/property-taxes/) page and [scorecard](/scorecard/).\n\n## How to take part\n- Thursday, January 7, 2027, 9 a.m.\n- Council Chambers, Municipal Hall, 37955 Second Avenue, Squamish\n- Open to the public; no public comment item on the agenda\n- Watch live on the District of Squamish YouTube channel; the recording will be posted on the District website afterward\n- Join by WebEx: [participating in meetings](https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/)\n- Join by phone: 1-604-449-3026, access code 2773 519 7595\n- Email budget feedback to budgetfeedback@squamish.ca, and read the District's public digital budget book ([Let's Talk Squamish](https://letstalksquamish.ca/budget-2027))\n- [Read the agenda](https://squamish.civicweb.net/document/273362/) and see [our meeting page](/meetings/2027-01-07-special/)",
+   "visual": {
+    "type": "big",
+    "big": "10.4%",
+    "small": "Draft 2027 tax revenue increase (Sept)"
+   },
+   "src": [
+    "Thursday, January 7, 2027 special council meeting agenda (District of Squamish)",
+    "https://squamish.civicweb.net/document/273362/"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2027-01-07-special/"
+   ],
+   "review_scores": [
+    6.5,
+    6.9,
+    7.5,
+    7.2
+   ],
+   "researched": true,
+   "social": "How much more will you pay in Squamish property tax in 2027? The latest published estimate, from September, put it at about $342 more a year for an average home.\n\nCouncil works through the draft budget at a workshop on Thursday, January 7 at 9 a.m. Final approval is planned for early February. What the draft holds before then:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "What should council aim for with the 2027 property tax increase?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Keep the draft 10.4%",
+      "means": "This is the September draft; last year's plan had forecast 13% for 2027."
+     },
+     {
+      "key": "b",
+      "label": "Somewhere between 6.6% and 10.4%",
+      "means": "Council would need to change parts of the draft budget."
+     },
+     {
+      "key": "c",
+      "label": "Cap it at 6.6%",
+      "means": "Council voted this cap down Dec. 1."
+     },
+     {
+      "key": "d",
+      "label": "Freeze at 0%",
+      "means": "Staff say this would mean finding $6.3 million in changes."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/budget-workshop-jan-7-2027.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "budget-workshop-jan-7-2027.png"
+  },
+  {
    "slug": "woodfibre-says-plant-over-80-percent-built",
    "s": "money",
    "tier": "card",
