@@ -204,7 +204,7 @@
    ],
    "timestamp": "00:17:16",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1036s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Closing a road next to the landfill for its expansion",
@@ -232,7 +232,7 @@
    "positions": [],
    "timestamp": "00:30:28",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1828s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Final approval of 2027 utility rates",
@@ -260,7 +260,7 @@
    "positions": [],
    "timestamp": "00:37:31",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=2251s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Routine items approved together",
@@ -288,7 +288,7 @@
    "positions": [],
    "timestamp": "00:29:00",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1740s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Resident petition on bears and garbage",
@@ -301,14 +301,14 @@
    "issues": [],
    "result": "info",
    "votes": null,
-   "votes_confidence": "none",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Wildlife and garbage",
    "related_q": [],
    "positions": [],
    "timestamp": "00:11:18",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=678s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   },
   {
    "title": "Notice of motion to restore full pool hours and swim lessons",
@@ -323,14 +323,14 @@
    ],
    "result": "info",
    "votes": null,
-   "votes_confidence": "none",
+   "votes_confidence": "clear",
    "consent_agenda": false,
    "topic": "Recreation",
    "related_q": [],
    "positions": [],
    "timestamp": "00:38:55",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=2335s",
-   "votes_source": "video"
+   "votes_source": "minutes"
   }
  ],
  "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco",
@@ -340,5 +340,9 @@
   "model": "claude-opus-5-5",
   "from": "meeting video’s automatic captions and the agenda"
  },
- "promise_updates": []
+ "promise_updates": [],
+ "votes_source": "minutes",
+ "minutes_url": "https://squamish.civicweb.net/FileStorage/9D3748BCF52C4663AB0D9743269192BE-1215%20Regular%20Minutes%202026.pdf",
+ "minutes_checked": "2026-12-31T01:05:11.978Z",
+ "minutes_corrections": 0
 }

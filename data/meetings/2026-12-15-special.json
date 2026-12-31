@@ -223,6 +223,25 @@
    "timestamp": "00:29:00",
    "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco&t=1740s",
    "votes_source": "video"
+  },
+  {
+   "title": "Closing the meeting to the public",
+   "what": "At a special business meeting on December 15, 2026, Squamish council voted to close the meeting to the public. The law that governs B.C. towns, the Community Charter, allows this for certain topics. The minutes list these topics: personal information about someone who works for the District or may be hired or appointed, possible lawsuits, early talks about providing a District service, legal advice that is kept private between a lawyer and client, and private talks with the provincial or federal government or with a First Nation. Councillor Ellis moved it and Councillor DesJardins seconded it. The meeting was closed from 9:08 a.m. and reopened at 3:08 p.m., then ended right away.",
+   "result": "passed",
+   "topic": "Council process",
+   "votes": {
+    "sean-easton": "yes",
+    "eric-andersen": "yes",
+    "janice-desjardins": "yes",
+    "sarah-ellis": "yes",
+    "luc-perreault": "yes",
+    "laura-prosko": "yes",
+    "shaun-veltkamp": "yes"
+   },
+   "why_it_matters": "",
+   "related_q": [],
+   "votes_source": "minutes",
+   "votes_confidence": "clear"
   }
  ],
  "video_url": "https://www.youtube.com/watch?v=dbPoDrV4Aco",
@@ -232,5 +251,9 @@
   "model": "claude-opus-5-5",
   "from": "meeting video’s automatic captions and the agenda"
  },
- "promise_updates": []
+ "promise_updates": [],
+ "votes_source": "minutes",
+ "minutes_url": "https://squamish.civicweb.net/FileStorage/07A167C897B342AFBF6013EA379A859B-1215%20Special%20Minutes%202026.pdf",
+ "minutes_checked": "2026-12-31T01:05:22.368Z",
+ "minutes_corrections": 0
 }
