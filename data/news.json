@@ -66,6 +66,292 @@
  ],
  "stories": [
   {
+   "slug": "squamish-pool-seven-days-council-vote",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-30",
+   "head": "Council votes Jan. 5 on a plan for 7 day pool hours and swim lessons",
+   "dek": "Families who lost swim lessons this fall could see a plan to bring them back. Mayor Sean Easton wants staff to report by January 19 on how to open the Squamish Pool seven days a week, 6 a.m. to 9 p.m., and restore lessons within about 90 days. Council will also vote on two zoning changes for 1940 Centennial Way and hear what residents said about the budget.",
+   "gist": [
+    "Council will vote on asking staff for a plan to open the Squamish Pool seven days a week and bring back swim lessons.",
+    "The pool has had shorter hours and no lessons since September because there are not enough lifeguard supervisors.",
+    "If council agrees, the plan comes back January 19, with a goal of full service around the middle of April 2027, by our estimate.",
+    "The meeting is Tuesday, January 5 at 6 p.m., and people can attend in person, watch online or join by phone."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Meeting",
+     "v": "Tue, Jan 5, 2027, 6 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Hours asked",
+     "v": "7 days, 6 a.m. to 9 p.m."
+    },
+    {
+     "level": "mid",
+     "k": "Extra hours",
+     "v": "+36 a week vs. Sept. schedule (our math)"
+    },
+    {
+     "level": "mid",
+     "k": "Plan due",
+     "v": "Jan 19; goal is about 90 days later"
+    },
+    {
+     "level": "mid",
+     "k": "Lifeguard job pay (advertised)",
+     "v": "About $30 an hour"
+    }
+   ],
+   "bars": {
+    "hours": {
+     "title": "Squamish Pool open hours per week",
+     "rows": [
+      {
+       "label": "Sept. schedule",
+       "v": 69,
+       "say": "69 hours"
+      },
+      {
+       "label": "Asked for in motion",
+       "v": 105,
+       "say": "105 hours",
+       "hl": true
+      }
+     ],
+     "note": "Hours from the Squamish Chief (Sept. 2026) and the January 5 agenda motion. Weekly totals are our arithmetic. Current hours may differ from the September schedule; the District's pool page now lists Monday as closed."
+    },
+    "days": {
+     "title": "Pool open hours per day: September schedule vs. the motion",
+     "rows": [
+      {
+       "label": "Sun (Sept.)",
+       "v": 0,
+       "say": "Closed"
+      },
+      {
+       "label": "Mon (Sept.)",
+       "v": 0,
+       "say": "Closed"
+      },
+      {
+       "label": "Tue to Fri (Sept.)",
+       "v": 15,
+       "say": "15 hours each"
+      },
+      {
+       "label": "Sat (Sept.)",
+       "v": 9,
+       "say": "9 hours"
+      },
+      {
+       "label": "Every day (motion)",
+       "v": 15,
+       "say": "15 hours each",
+       "hl": true
+      }
+     ],
+     "note": "September schedule from the Squamish Chief (Sept. 2026); current hours may differ, and the District's pool page now lists Monday as closed. Motion from the January 5 agenda. Hours are our arithmetic."
+    },
+    "funding": {
+     "title": "2027 pool funding requests ($ millions)",
+     "rows": [
+      {
+       "label": "Operating (day to day)",
+       "v": 1.8,
+       "say": "About $1.8M"
+      },
+      {
+       "label": "Capital (building, equipment)",
+       "v": 3,
+       "say": "$3M"
+      }
+     ],
+     "note": "Squamish Chief, Sept. 2026. These are the District's whole 2027 pool requests, not a cost of restoring hours or lessons."
+    }
+   },
+   "take": "Council votes on the pool plan Tuesday, January 5 at 6 p.m.; you can attend, watch on YouTube, or join by WebEx or phone.",
+   "body": "[[glance]]\n## The pool vote\nCouncil will vote on a motion from [Mayor Sean Easton](/council/sean-easton/). He first brought it forward at the [December 15, 2026 council meeting](/meetings/2026-12-15-regular/).\n\nThe motion asks the chief administrative officer, the District's top staff member, to report back on January 19, 2027 with a plan to:\n- open the Squamish Pool seven days a week\n- keep it open from 6 a.m. to 9 p.m.\n- bring back swim lessons as soon as reasonably possible\n\nThe report would list the actions, resources, timelines and council decisions needed to restore service within about 90 days after the report. By our count, that points to around the middle of April 2027. The motion asks for a plan and does not change pool hours on its own.\n\nThe timeline so far:\n- 2025: Vancouver Coastal Health closes the pool and steam room for months\n- September 25, 2026: pool cuts begin\n- December 15, 2026: Easton gives notice of his motion\n- January 5, 2027: council votes on the motion\n- January 19, 2027: plan due, if approved\n- Around the middle of April 2027: goal for full service (our estimate)\n\nThe meeting is open to the public, and the agenda includes an item called unscheduled public attendance near the start. More: [Brennan Park and recreation](/issues/brennan-park-and-recreation/).\n\n## Why the pool cut back\nSince September, pool hours have been reduced and swim lessons cancelled because there are not enough lifeguard supervisors, [the Squamish Chief reported](https://www.squamishchief.com/local-news/squamish-mayor-seeks-to-direct-muni-staff-to-find-solutions-to-pool-challenges-13145272). The schedule announced for September 25 closed Sundays and Mondays, with the pool open 6 a.m. to 9 p.m. Tuesday to Friday and noon to 9 p.m. Saturdays ([Squamish Chief](https://www.squamishchief.com/local-news/squamishs-pool-to-shut-sundays-and-mondays-starting-sept-25-12740784)). That September schedule adds up to 69 hours a week. The motion asks for 105, which is 36 more, by our arithmetic. Current hours may differ from the September schedule.\n\n[[bars hours]]\nThe [District's pool page](https://squamish.ca/rec/pool/) now lists Monday as closed and says swim lessons are unavailable. It says pool deck supervisors must be on duty at all open hours, so a shortage affects whether the pool can open every day.\n\n[[bars days]]\nStaffing has been a problem since Vancouver Coastal Health closed the pool and steam room for months in 2025 ([Squamish Chief](https://www.squamishchief.com/local-news/squamishs-pool-to-shut-sundays-and-mondays-starting-sept-25-12740784)). The District has been advertising lifeguard jobs online and in print, at about $30 an hour ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-mayor-seeks-to-direct-muni-staff-to-find-solutions-to-pool-challenges-13145272)). Restoring full hours depends on having enough supervisors. The sources we found do not say how many more are needed or how many jobs are still empty.\n\n## Easton and the pool\nAs a candidate, Easton said: \"the DOS announced they were cancelling swim lessons this fall and the pool is closing on Mondays. We're paying more and getting less\" ([Squamish Chief](https://www.squamishchief.com/highlights/where-does-mayoral-candidate-sean-easton-stand-on-the-issues-facing-squamish-read-his-full-qa-here-12879967)). DOS means the District of Squamish. He has also called for improved change rooms, an expanded pool and a second sheet of ice at Brennan Park. Staff are waiting on the outcome of the Recreation Centre Task Force (same source). Easton won the mayor's race by 175 votes ([Squamish Chief](https://www.squamishchief.com/highlights/sean-easton-wins-mayor-in-district-of-squamish-election-12906562)).\n\n## Who owns the pool and what it costs\nThe Aquatic Centre at Brennan Park is owned by the Squamish-Lillooet Regional District and run by the District of Squamish ([Squamish Chief](https://www.squamishchief.com/local-news/planned-upgrades-aim-to-keep-squamish-pool-operational-12761318)). For 2027, the District's request for pool operating costs, the money for day to day running, is about $1.8 million. Its capital request, for building and equipment, is $3 million (same source). The pool cost $4.3 million and opened October 3, 1992 ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/brennan-park-aquatic-centre-still-making-waves-after-25-years/)). The sources we found give no cost estimate for restoring full hours or lessons, and do not say whether extra spending would need regional district approval.\n\n[[bars funding]]\n## Budget feedback and a rezoning\nStaff will present a \"What We Heard\" summary from the District's budget engagement talks. Squamish will not get the zero per cent tax increase Easton promised, which would have meant dropping $6.3 million in planned property tax increases ([CBC](https://www.cbc.ca/news/canada/british-columbia/squamish-zero-property-tax-increase-denied-9.7444406)). Final budget adoption has moved to early February ([Squamish Chief](https://www.squamishchief.com/local-news/squamish-council-adds-town-hall-to-dec-14-budget-meeting-13114228)). Residents can still email budgetfeedback@squamish.ca ([Let's Talk Squamish](https://letstalksquamish.ca/budget-2027)). Background: [property taxes](/issues/property-taxes/).\n\nCouncil will also vote on first, second and third reading of two zoning changes for 1940 Centennial Way, one titled \"Specialized Industrial Business\". Readings are the three votes a bylaw needs before council can finally adopt it at a later meeting. Zoning sets what can be built or done on land. We could not find the staff report, so we do not know exactly what the two bylaws would change. The site is MTN Village by Anthem, across from Brennan Park, planned with 107 townhomes, 79 condos, 80 homes built as rentals (22 affordable), and light industrial and commercial space including a daycare ([REW.ca](https://www.rew.ca/buildings/28448/mtn-village-squamish-bc)). Council will also approve minutes from the December 15 regular and special meetings.\n\n## How to take part\n- When: Tuesday, January 5, 2027 at 6 p.m.\n- Where: Council Chambers, Municipal Hall, 37955 Second Avenue, Squamish\n- Open to the public, with an unscheduled public attendance item near the start\n- Watch live: [District of Squamish on YouTube](https://www.youtube.com/@DistrictofSquamish/streams)\n- Join by WebEx: [participating in meetings](https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/)\n- Join by phone: 1-604-449-3026, access code 2773 519 7595\n- A question period near the end is for clarification on agenda items\n- [Full agenda](https://squamish.civicweb.net/document/273368/) and [our meeting page](/meetings/2027-01-05-regular/)",
+   "visual": {
+    "type": "big",
+    "big": "Jan 5",
+    "small": "Council votes on pool plan"
+   },
+   "src": [
+    "Tuesday, January 5, 2027 council meeting agenda (District of Squamish)",
+    "https://squamish.civicweb.net/document/273368/"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2027-01-05-regular/"
+   ],
+   "review_scores": [
+    6.8,
+    7.2,
+    7.3,
+    8
+   ],
+   "researched": true,
+   "social": "Did your kids miss swim lessons this fall? Since September the Squamish Pool has run shorter hours and cancelled lessons because there are not enough lifeguard supervisors.\n\nOn January 5, council votes on asking staff for a plan to open the pool seven days a week, 6 a.m. to 9 p.m., and bring lessons back. Plan due Jan. 19, with a goal about 90 days later, roughly mid April. What the plan would cover and what else council decides:",
+   "share": 4,
+   "auto": true,
+   "poll": {
+    "q": "How should Squamish handle pool hours and swim lessons?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Restore every day and lessons soon",
+      "means": "Staff would work toward full hours and lessons within about 90 days."
+     },
+     {
+      "key": "b",
+      "label": "Bring back swim lessons first",
+      "means": "Lessons would return before longer opening hours."
+     },
+     {
+      "key": "c",
+      "label": "Restore slowly to manage costs",
+      "means": "Hours and lessons would come back over a longer time."
+     },
+     {
+      "key": "d",
+      "label": "Keep the current schedule",
+      "means": "The pool would stay on its present hours without lessons."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/squamish-pool-seven-days-council-vote.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "squamish-pool-seven-days-council-vote.png"
+  },
+  {
+   "slug": "council-budget-workshop-jan-5",
+   "s": "council",
+   "tier": "card",
+   "date": "2026-12-30",
+   "head": "Squamish budget asks $6.3 million more in tax. What council weighs Jan. 5",
+   "dek": "Squamish councillors are set to bring their own budget priorities and changes to a workshop on Tuesday, January 5 at 2 p.m. Mayor Sean Easton leads it at Municipal Hall. Council will also consider paying for a strategic planning consultant from unassigned 2026 reserves.",
+   "gist": [
+    "Squamish council meets on January 5 to talk about the ten year budget that sets property taxes.",
+    "The draft for 2027 asks for about $6.3 million more in property tax money than in 2026.",
+    "Councillors are set to share the changes they want, and council will look at paying a planning consultant from leftover savings.",
+    "No final votes happen at this workshop, and final budget approval has moved to early February."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "When",
+     "v": "Tue Jan 5, 2 p.m., Municipal Hall"
+    },
+    {
+     "level": "mid",
+     "k": "2027 draft",
+     "v": "About $61 million, up $6.3 million"
+    },
+    {
+     "level": "mid",
+     "k": "2026 tax revenue",
+     "v": "$56.1 million (measured differently)"
+    },
+    {
+     "level": "mid",
+     "k": "First ten year plan",
+     "v": "2026: tax rises averaging over 8% a year"
+    },
+    {
+     "level": "mid",
+     "k": "Final budget",
+     "v": "Early February"
+    }
+   ],
+   "bars": {
+    "capital": {
+     "title": "Squamish capital projects in the draft plan (millions of dollars)",
+     "rows": [
+      {
+       "label": "2027",
+       "v": 25,
+       "say": "$25 million",
+       "hl": true
+      },
+      {
+       "label": "Ten year total (2027 to 2036)",
+       "v": 357,
+       "say": "$357 million"
+      }
+     ],
+     "note": "Source: Squamish Chief, Oct 2026"
+    }
+   },
+   "take": "Residents can watch or join the January 5 budget workshop on [property taxes](/issues/property-taxes/) at 2 p.m. in person, online or by phone; final budget adoption has moved to early February.",
+   "body": "[[glance]]\n\n## What's on the table\n\nOn Tuesday, January 5 at 2 p.m., Squamish council holds a workshop on the District's [2027 to 2036 Financial Plan](/issues/property-taxes/), the ten year budget that sets property taxes. [Mayor Sean Easton](/council/sean-easton/) leads it. The agenda lists four parts:\n\n- A budget review framework: how council will go through the budget\n- Proposed budget direction to staff\n- Councillor budget priorities and proposed changes\n- A motion to pay for a strategic planning consultant from unassigned 2026 reserves\n\nReserves are savings set aside from past years. Unassigned means the money has no set purpose yet. The agenda gives no cost, scope or company for the consultant, and does not say how much unassigned money there is. No staff report or councillor proposals are attached. The agenda also does not say what a 2027 increase would cost the average home in dollars.\n\n## The numbers\n\nThe 2027 draft calls for about $61 million in property tax revenue for municipal operations and infrastructure reserves, up $6.3 million from 2026. Staff say holding revenue flat would mean finding $6.3 million in savings or new revenue, [the Squamish Reporter says](https://www.squamishreporter.com/2026/11/30/keeping-tax-revenue-flat-in-squamish-would-require-6-3-million-in-budget-changes-dos-staff/).\n\nFor 2026, the general property tax revenue requirement was $56.1 million, up 12.8% ($6.4 million), about $382 more for the average residential taxpayer, [the Chief reported](https://www.squamishchief.com/highlights/tough-budget-squamish-council-passes-first-decade-long-financial-plan-11710524). That figure is defined differently from the 2027 one, so the two do not line up exactly.\n\n- Staff proposed $580,000 for bylaw enforcement, a BC Housing temporary housing program and a new community safety plan, [the Reporter says](https://www.squamishreporter.com/2026/09/27/squamish-budget-proposes-580000-for-encampment-response/).\n- Council voted to reduce a proposed double digit increase for curbside collection fees, but utility bills are still expected to go up, [the Chief reported](https://www.squamishchief.com/local-news/squamish-2027-budget-process-council-works-to-save-taxpayers-a-few-bucks-on-totes-12827374).\n- Capital projects total $25 million in 2027 and $357 million over ten years, [the Chief reported](https://www.squamishchief.com/local-news/squamish-municipal-budget-2027-heres-what-is-in-the-capital-plan-12894020).\n\n[[bars capital]]\n## How we got here\n\n- Easton and other council members [campaigned on a zero per cent increase in tax revenue](https://www.squamishchief.com/local-news/new-squamish-council-backs-away-from-0-tax-hike-promise-in-twin-budget-votes-13085953).\n- The chief administrative officer said changing course before the 2027 deadline would have cost around $100,000 and required a consultant, [CBC reported](https://www.cbc.ca/news/canada/british-columbia/squamish-zero-property-tax-increase-denied-9.7444406).\n- On December 1, council voted to keep the plan it inherited. A motion for a smaller set of budget changes lost.\n- At a December 14 budget night, most people [asked for cuts and more specifics](https://www.squamishchief.com/local-news/squamish-budget-town-hall-attendees-mostly-call-for-cuts-and-specifics-13138742), the Chief's headline says.\n- The District moved final budget adoption to early February to allow a deeper review, [according to the Chief](https://www.squamishchief.com/local-news/squamish-council-adds-town-hall-to-dec-14-budget-meeting-13114228).\n\n## Who decides\n\nMayor Easton and Councillors [Eric Andersen](/council/eric-andersen/), [Janice DesJardins](/council/janice-desjardins/), [Sarah Ellis](/council/sarah-ellis/), [Luc Perreault](/council/luc-perreault/), [Laura Prosko](/council/laura-prosko/) and [Shaun Veltkamp](/council/shaun-veltkamp/). Easton won by 175 votes over Jenna Stoner, 3,681 to 3,506, with turnout of 45.33%, [the Chief reported](https://www.squamishchief.com/local-news/update-official-squamish-election-results-confirm-sean-easton-as-mayor-12906562). A Committee of the Whole discusses but makes no final decisions.\n\n## How to take part\n\n- Tuesday, January 5, 2027, 2 p.m.\n- Council Chambers, Municipal Hall, 37955 Second Avenue, Squamish\n- Open to the public\n- Watch live on the [District's YouTube channel](https://www.youtube.com/@DistrictofSquamish/streams)\n- Join by WebEx: see the District's [participating in meetings page](https://squamish.civicweb.net/Portal/227149/ParticipatinginMeetings/)\n- Join by phone: call 1-604-449-3026, access code 2773 519 7595\n- [Read the agenda](https://squamish.civicweb.net/document/273366/) and see [our meeting page](/meetings/2027-01-05-cow/)",
+   "visual": {
+    "type": "big",
+    "big": "Jan 5",
+    "small": "Budget workshop, 2 p.m."
+   },
+   "src": [
+    "Tuesday, January 5, 2027 council workshop (Committee of the Whole, no final votes) agenda (District of Squamish)",
+    "https://squamish.civicweb.net/document/273366/"
+   ],
+   "more": [
+    "Full meeting page",
+    "/meetings/2027-01-05-cow/"
+   ],
+   "review_scores": [
+    6.2,
+    6.2,
+    6.7,
+    7
+   ],
+   "researched": true,
+   "social": "Squamish's mayor and other councillors campaigned on a zero per cent increase in tax revenue. On December 1, council voted to keep the budget plan it inherited instead.\n\nThe 2027 draft asks for about $6.3 million more in property tax revenue than 2026. On Tuesday, Jan. 5 at 2 p.m., councillors are set to bring their own changes and weigh paying a consultant from leftover savings. The agenda gives no cost for the consultant. What's on the agenda and how to watch or call in:",
+   "share": 3,
+   "auto": true,
+   "poll": {
+    "q": "Should council pay for a strategic planning consultant from leftover 2026 reserves?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, use the reserves",
+      "means": "The consultant would be paid from unassigned 2026 savings."
+     },
+     {
+      "key": "b",
+      "label": "Yes, but fund it another way",
+      "means": "Council would hire the consultant but find the money elsewhere."
+     },
+     {
+      "key": "c",
+      "label": "No, keep the reserves",
+      "means": "The unassigned savings would stay available for other uses."
+     },
+     {
+      "key": "d",
+      "label": "No consultant at all",
+      "means": "Council and staff would do strategic planning without outside help."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/council-budget-workshop-jan-5.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "council-budget-workshop-jan-5.png"
+  },
+  {
    "slug": "budget-workshop-jan-7-2027",
    "s": "council",
    "tier": "card",
