@@ -66,6 +66,361 @@
  ],
  "stories": [
   {
+   "slug": "squamish-winter-programs-2027-registration",
+   "s": "community",
+   "tier": "card",
+   "date": "2026-12-31",
+   "head": "Squamish winter program signup is open, with free classes to try Jan. 7",
+   "dek": "Squamish families can now sign up for District winter programs, and a few classes are free to try in January. Registration for the District of Squamish 2027 winter programs opened, according to the District's Dec. 31 e-news. Programs include a Home Alone course for kids 10 to 12 and LEAP, a morning program for kids 3 to 5.",
+   "gist": [
+    "The District of Squamish has opened registration for its 2027 winter programs.",
+    "There are programs for young kids and older kids, and some classes are free to try.",
+    "On Thursday, January 7, LEAP for preschoolers starts and two free classes are offered.",
+    "Schedules are online, and the District says to register early to save your spot."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Registration",
+     "v": "Open now for winter 2027"
+    },
+    {
+     "level": "mid",
+     "k": "LEAP, ages 3 to 5",
+     "v": "5 Thursday mornings, 10 hours total"
+    },
+    {
+     "level": "mid",
+     "k": "Jan 7",
+     "v": "LEAP starts, two free classes"
+    },
+    {
+     "level": "mid",
+     "k": "Jan 13",
+     "v": "Dance Open House (check day)"
+    },
+    {
+     "level": "mid",
+     "k": "Jan 14",
+     "v": "Home Alone, ages 10 to 12"
+    }
+   ],
+   "bars": {
+    "hours": {
+     "title": "Total program time, in hours",
+     "rows": [
+      {
+       "label": "LEAP (ages 3 to 5)",
+       "v": 10,
+       "say": "10 hours",
+       "hl": true
+      },
+      {
+       "label": "Home Alone (10 to 12)",
+       "v": 3,
+       "say": "3 hours"
+      }
+     ],
+     "note": "District of Squamish e-news, Dec. 31, 2026; totals are our arithmetic"
+    }
+   },
+   "take": "Registration for District of Squamish winter programs is open now, and LEAP and the first free classes begin Thursday, January 7.",
+   "body": "[[glance]]\n## What is open\nRegistration for the District of Squamish 2027 winter programs is open, according to the District's Dec. 31 e-news. Schedules are posted online, and the District says to register early to save your spot. More on local recreation: [Brennan Park and recreation](/issues/brennan-park-and-recreation/).\n\nThe e-news does not list fees, locations or a direct registration link.\n\n## Programs for kids\n- **LEAP** (ages 3 to 5): a morning program with crafts, movement and outdoor play. It runs on five Thursday mornings: January 7, 14, 21 and 28, and February 4, from 9 to 11 a.m. That is 10 hours in total. There are no drop-ins, and children must be toilet trained.\n- **Home Alone** (ages 10 to 12): Thursday, January 14, 4 to 7 p.m.\n\n[[bars hours]]\nFamilies with a child in each age group should note that January 14 has LEAP in the morning and Home Alone in the late afternoon.\n\nThe e-news highlights only a few programs; check the full schedule for other ages.\n\n## Free classes to try\nThese try-a-class sessions are free:\n- **Seated Mobility for Daily Living**: Thursday, January 7\n- **Zumba Toning**: Thursday, January 7\n- **Dance Open House** (West Coast Swing and Jive, plus Salsa and Bachata): the e-news gives the date as Sunday, January 13, but January 13, 2027 is a Wednesday, so confirm the day before you go.\n\nThe e-news does not say what ages these free classes are for.\n\nThe e-news does not give times for the January 7 classes; check the District's online schedule.\n\n## How to take part\n- Register through the District of Squamish online.\n- Sign up ahead for LEAP, since it does not take drop-ins.\n- Source: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/)",
+   "visual": {
+    "type": "big",
+    "big": "Jan 7",
+    "small": "LEAP and first free classes start"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6,
+    6.5,
+    7.5,
+    6.7
+   ],
+   "social": "Got a preschooler who could use a morning of crafts, movement and outdoor play?\n\nRegistration for District of Squamish winter programs is open. LEAP, a District morning program for kids 3 to 5, runs Thursdays Jan. 7 to Feb. 4. There is also a Home Alone course for ages 10 to 12, plus free Zumba Toning and Seated Mobility classes Jan. 7. Dates, ages and the free sessions:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/squamish-winter-programs-2027-registration.jpg",
+    "alt": "Shops along Cleveland Avenue in downtown Squamish",
+    "caption": "Cleveland Avenue, downtown Squamish.",
+    "credit": "Guerinf, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_(5).jpg"
+   },
+   "og": "squamish-winter-programs-2027-registration.png"
+  },
+  {
+   "slug": "dog-licence-renewal-2027-2",
+   "s": "community",
+   "tier": "brief",
+   "date": "2026-12-31",
+   "head": "Squamish dog licence discount ends January 30. Here's how to renew",
+   "dek": "Dog owners who renew their 2027 licence before January 31 pay a discounted fee, so the last day is Saturday, January 30. You can renew online with the account number on your renewal notice, or in person on weekdays. Counters are at Municipal Hall and at the RCMP (police) Detachment, 1000 Finch Drive.",
+   "gist": [
+    "Squamish dog licences are up for renewal for 2027, and the fee is discounted if you renew before January 31.",
+    "That makes Saturday, January 30 the last day for the discount, and Friday, January 29 the last day to renew at a counter.",
+    "You can renew online with the account number on your notice, or in person at Municipal Hall or the RCMP front counter.",
+    "If you don't have your account number, email Community Bylaw Services at bylaw@squamish.ca."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Last discount day",
+     "v": "Sat, Jan 30"
+    },
+    {
+     "level": "mid",
+     "k": "Last counter day",
+     "v": "Fri, Jan 29"
+    },
+    {
+     "level": "mid",
+     "k": "Online renewal",
+     "v": "Needs account number from your notice"
+    },
+    {
+     "level": "mid",
+     "k": "Counter hours",
+     "v": "8:30 a.m. to 4:30 p.m., Mon to Fri"
+    }
+   ],
+   "take": "Renew your dog licence by Saturday, January 30 for the discounted fee, or by Friday, January 29 if you want to do it in person.",
+   "body": "[[glance]]\n\n## What is happening\n\nThe District of Squamish is reminding dog owners to renew their dog licences for 2027. Owners who renew before January 31 pay a discounted fee. That leaves 30 days, until Saturday, January 30. The counters are open only on weekdays, so the last day to renew in person for the discount is Friday, January 29. The January 31 date is set in a District bylaw, so it is the same every year.\n\n## How to renew online\n\nTo renew online, you need the account number printed on your renewal notice.\n\n- The notice does not include a link to the online renewal page.\n- If you do not have your account number, or need help finding where to renew, contact Community Bylaw Services by email at bylaw@squamish.ca.\n\n## How to renew in person\n\nYou can also renew at a counter, 8:30 a.m. to 4:30 p.m., Monday to Friday, at:\n\n- Municipal Hall\n- RCMP (police) Detachment Front Counter, 1000 Finch Drive\n\n## What the notice doesn't say\n\nThe District's notice does not give the fee amounts or how large the discount is.\n\nOriginal notice: [District of Squamish E-News](https://squamish.ca/government-and-administration/district-information/enews-archives/)",
+   "visual": {
+    "type": "big",
+    "big": "Jan 30",
+    "small": "Last day for discount"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.2,
+    6.5,
+    7.5,
+    6.3
+   ],
+   "social": "Got a dog in Squamish? Your licence discount runs out at the end of January, and the last weekday to renew at a counter is Friday, January 29.\n\nThe discounted fee ends Saturday, January 30. Renew online with the account number on your renewal notice, or in person at Municipal Hall or the RCMP (police) front counter, 1000 Finch Drive, 8:30 a.m. to 4:30 p.m. weekdays. What you need and where to go:",
+   "share": 2,
+   "auto": true,
+   "photo": {
+    "file": "/news/photos/dog-licence-renewal-2027-2.jpg",
+    "alt": "Downtown Squamish street with the Stawamus Chief behind",
+    "caption": "Downtown Squamish, with the Stawamus Chief behind.",
+    "credit": "Straitgate, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Squamish_City_Centre.JPG"
+   },
+   "og": "dog-licence-renewal-2027-2.png"
+  },
+  {
+   "slug": "advisory-design-panel-volunteers",
+   "s": "council",
+   "tier": "brief",
+   "date": "2026-12-31",
+   "head": "Squamish needs volunteers to review development permits. Apply by January 11",
+   "dek": "The District of Squamish wants volunteers for a seat on its Advisory Design Panel, which gives advice on development permit applications. Applications close at 5 p.m. on January 11, 2027. The District is seeking members at large.",
+   "gist": [
+    "The District of Squamish wants volunteers to join its Advisory Design Panel.",
+    "The panel gives advice on development permit applications and other matters Council refers.",
+    "Applications close at 5 p.m. on January 11, 2027.",
+    "The form, panel rules and past minutes are on the District website, and Legislative Services can answer questions."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "What",
+     "v": "Advisory Design Panel volunteers"
+    },
+    {
+     "level": "mid",
+     "k": "Role",
+     "v": "Advises on development permit applications"
+    },
+    {
+     "level": "mid",
+     "k": "Deadline",
+     "v": "5 p.m., January 11, 2027"
+    },
+    {
+     "level": "mid",
+     "k": "Questions",
+     "v": "Legislative Services, 604-892-5217"
+    }
+   ],
+   "take": "Before applying, you can read the panel bylaw and past minutes on the District website to get a sense of the time it takes.",
+   "body": "[[glance]]\n\n## What is happening\n\nThe District of Squamish is accepting applications from people who want to volunteer on its Advisory Design Panel. The District is seeking \"members at large,\" a term the notice does not explain.\n\n## What the panel does\n\nThe panel reviews development permit applications and gives advice on them. It also looks at any other matter that council refers to it. The notice describes the panel's role as giving advice. Learn more about how decisions are made in our [plain guide to council](/how-council-works/), and follow local building issues on our [growth and development](/issues/growth-and-development/) page.\n\n## What the notice does not say\n\nThe notice does not say who is eligible, how many seats are open, how long a term lasts or how often the panel meets. The panel bylaw, past agendas and minutes may help answer some of these questions before you apply. Legislative Services can answer the rest.\n\n## How to apply\n\n- Deadline: 5 p.m. on January 11, 2027\n- Application form, panel bylaw, agendas and minutes: the notice says these are on squamish.ca\n- Questions: Legislative Services, 604-892-5217\n\nThe notice was posted in the District of Squamish E-News on December 31, 2026. Read it in the [District E-News archive](https://squamish.ca/government-and-administration/district-information/enews-archives/).",
+   "visual": {
+    "type": "big",
+    "big": "Jan. 11",
+    "small": "Application deadline"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    5.3,
+    6,
+    6.5,
+    5.5
+   ],
+   "social": "Ever wondered who looks at development permit applications in Squamish before council sees them? A volunteer panel does, and it has seats open.\n\nThe District's Advisory Design Panel gives advice on development permit applications. Applications close 5 p.m. January 11. Who can apply and how:",
+   "share": 2,
+   "auto": true,
+   "poll": {
+    "q": "Would you volunteer on a District advisory panel?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Yes, I would apply",
+      "means": "You would put your name forward for a seat like this one."
+     },
+     {
+      "key": "b",
+      "label": "Maybe, if I knew the time it takes",
+      "means": "You would want details on terms and meetings first."
+     },
+     {
+      "key": "c",
+      "label": "No, not for me",
+      "means": "You would leave these seats to other residents."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/advisory-design-panel-volunteers.jpg",
+    "og": "/news/library/council-2026-share.jpg",
+    "alt": "Mayor Sean Easton and Councillors Eric Andersen, Janice DesJardins, Sarah Ellis, Luc Perreault, Laura Prosko and Shaun Veltkamp",
+    "caption": "Squamish council for 2026 to 2030.",
+    "credit": "Campaign photos and District of Squamish; background Straitgate, CC BY-SA 3.0",
+    "link": "https://squamishvoters.com/council/"
+   },
+   "og": "advisory-design-panel-volunteers.png"
+  },
+  {
+   "slug": "coastal-flood-emergency-ends-keep-sandbags",
+   "s": "weather",
+   "tier": "card",
+   "date": "2026-12-31",
+   "head": "Squamish coastal flood emergency ends, with king tides due late January",
+   "dek": "The State of Local Emergency has ended because high tides are no longer expected, the District said in an update dated December 30. Homes and businesses with sandbags are encouraged to keep them in place. King tides are anticipated again in late January.",
+   "gist": [
+    "Squamish has ended its emergency for flooding from the ocean because very high tides are no longer expected.",
+    "It was the town's second coastal flood emergency in about a month, after one declared on November 24.",
+    "More very high tides, called king tides, are expected in late January, but the District has not given exact dates.",
+    "If you have sandbags at your home or business, the District encourages you to leave them in place and sign up for free SquamishAlert warnings."
+   ],
+   "glance": [
+    {
+     "level": "mid",
+     "k": "Emergency status",
+     "v": "Ended, per District update dated Dec 30"
+    },
+    {
+     "level": "mid",
+     "k": "Next risk",
+     "v": "King tides in late January"
+    },
+    {
+     "level": "mid",
+     "k": "Emergencies since Nov 24",
+     "v": "2 coastal flood emergencies"
+    },
+    {
+     "level": "mid",
+     "k": "Nov forecast",
+     "v": "40 to 70 cm above predicted tide"
+    },
+    {
+     "level": "mid",
+     "k": "2022 flood",
+     "v": "Several hundred metres inland"
+    }
+   ],
+   "bars": {
+    "dike": {
+     "title": "Xwunekw Park Sea Dike: section budget and federal and provincial grant (dollars)",
+     "rows": [
+      {
+       "label": "Budget, 200 metre section",
+       "v": 18000000,
+       "say": "$18 million",
+       "hl": true
+      },
+      {
+       "label": "Federal and provincial grant",
+       "v": 4049878,
+       "say": "$4.05 million"
+      }
+     ],
+     "note": "Both figures relate to the Xwunekw Park Sea Dike. Grant announced 2020; budget page undated and may include the grant. Budget: District of Squamish project page, https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/. Grant: District of Squamish, https://squamish.ca/government-and-administration/district-information/news/district-of-squamish-receives-4-million-grant-for-downtown-flood-protection-improvements/ and North Shore News, 2020, https://www.nsnews.com/local-news/district-of-squamish-receives-funding-for-sea-dike-3351571"
+    }
+   },
+   "take": "Sign up for free SquamishAlert notices at squamish.ca/squamishalert to get warnings when king tides return in late January.",
+   "body": "[[glance]]\n\n## What changed\n\nHomes and businesses with sandbags are encouraged to keep them in place, the [District of Squamish](https://squamish.ca/government-and-administration/district-information/enews-archives/) said in an update dated December 30, 2026. It said high tides are no longer expected. Because of that:\n\n- The State of Local Emergency has ended.\n- The Emergency Operations Centre has been deactivated.\n\nThe District says it will keep watching conditions and send public safety alerts and updates when needed. King tides are anticipated for late January. The District hasn't given exact January dates. It also has not said whether the sandbag station behind Brennan Park Recreation Centre stays open, or how to get rid of sandbags later.\n\nIn the last big coastal flood, on December 27, 2022, water spread from Victoria Street south to Cattermole Slough, between Loggers Lane and Third Avenue ([Squamish Chief](https://www.squamishchief.com/local-news/high-tides-flood-downtown-core-6300605)).\n\n## How November unfolded\n\nThe first emergency was declared November 24, 2026, and residents were told to prepare for flooding like late 2022 ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-declares-state-of-emergency-as-high-tides-threaten-flooding-13053913)). Environment Canada said king tides would raise water 40 to 70 cm above the predicted tide. The temporary sandbag walls and berms (earth walls) held ([Squamish Chief](https://www.squamishchief.com/local-news/berms-and-sandbags-deployed-as-squamish-faces-highest-tide-risk-thursday-13053913)).\n\n- Crews built walls and berms along Loggers Lane overnight, sandbagged Cattermole Slough and opened a sandbag station beside Copper Coil ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/coast/)).\n- The tide peaked between 8:30 and 8:39 a.m. on November 26. The District said its measures [\"made a significant impact\"](https://squamish.ca/government-and-administration/district-information/news/flood-protection-measures-holding/).\n- Residents were then asked to limit indoor water use to help manage sewer flows ([Canadian Press](https://medicinehatnews.com/news/national-news/2026/11/27/district-of-squamish-asks-residents-to-limit-indoor-water-use-after-wet-b-c-weather/)).\n- On November 30, sandbags were to stay as a yellow warning continued ([Squamish Chief](https://www.squamishchief.com/local-news/update-squamish-is-under-a-moderate-coastal-flood-warning-todayhere-is-what-you-need-to-know-13065736)).\n- The Squamish Nation sent its own updates to members in the Squamish Valley ([Squamish Nation](https://www.squamish.net/squamish-valley-prepares-for-flood-risks/)).\n\n## How December unfolded\n\nThe District forecast a king tide storm surge for Howe Sound from December 24 to 29 and opened its Emergency Operations Centre ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/december-king-tide-event/)). [Staff and outreach workers contacted vulnerable people](https://squamish.ca/government-and-administration/district-information/news/december-king-tide-event/) in the encampment next to Loggers Lane.\n\nThe emergency gave the District legal authority from the province to do flood protection work under B.C.'s Emergency and Disaster Management Act. [The Squamish Chief reported](https://www.squamishchief.com/local-news/update-squamish-declares-state-of-local-emergency-ahead-of-king-tide-and-storm-surge-13164338) that businesses that had sandbags in November were told to put them back, a sandbag station opened behind Brennan Park Recreation Centre, and Loggers Lane at Vancouver Street could close briefly at the highest tide.\n\nOn December 25, Environment Canada's coastal flooding statement for Squamish cited moderate storm surge, very high tides and higher than normal water levels ([Environment Canada](https://weather.gc.ca/en/location/index.html?coords=49.702%2C-123.156)). A snowfall warning was in effect at the same time ([Squamish Chief](https://www.squamishchief.com/local-news/heavy-snow-and-king-tide-alert-issued-for-squamish-13164338)).\n\n## Timeline\n\n- Dec 27, 2022: ocean water came over Loggers Lane and flooded several hundred metres inland ([District of Squamish](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives-original/annual-flood-protection-upgrades/)).\n- Nov 24, 2026: first emergency declared.\n- Nov 26: tide peaks between 8:30 and 8:39 a.m.\n- Dec 24 to 29: second king tide window.\n- Dec 30: District update says the emergency has ended.\n\n## The longer term fix\n\nThe District's flood plan was finished in 2017 with more than 100 recommendations ([District of Squamish](https://squamish.ca/yourgovernment/projects-and-initiatives/eaglesiyichemdike/)). It names a new sea dike as a priority to meet provincial standards. The Xwunekw Park Sea Dike along the Mamquam Blind Channel has a 200 metre section with an $18 million budget ([District of Squamish](https://squamish.ca/projects-plans-and-initiatives/projects-and-initiatives/project/xwunekw-park-sea-dike/)). Ottawa and the Province gave $4,049,878 for the same dike, to pay for 200 metres of new dike to protect downtown ([District of Squamish](https://squamish.ca/government-and-administration/district-information/news/district-of-squamish-receives-4-million-grant-for-downtown-flood-protection-improvements/), [North Shore News](https://www.nsnews.com/local-news/district-of-squamish-receives-funding-for-sea-dike-3351571)). More on our [flood protection page](/issues/flood-protection/).\n\n[[bars dike]]\n## What we don't know yet\n\n- The dates and heights of the January king tides.\n- What either emergency cost and who pays.\n- When the November emergency ended.\n- Whether any property flooded or Loggers Lane closed in December.\n- Where the sea dike work stands now.\n- How the deactivated Emergency Operations Centre will keep monitoring.\n\nMore on our [flood protection page](/issues/flood-protection/) and live conditions on our [today page](/today/). Sign up for free SquamishAlert notices at [squamish.ca/squamishalert](https://squamish.ca/squamishalert).",
+   "visual": {
+    "type": "big",
+    "big": "Late Jan",
+    "small": "King tides expected"
+   },
+   "src": [
+    "District of Squamish E-News",
+    "https://squamish.ca/government-and-administration/district-information/enews-archives/"
+   ],
+   "review_scores": [
+    6.5,
+    6.7,
+    7.1,
+    6.8
+   ],
+   "researched": true,
+   "social": "Got sandbags stacked outside your home or shop? The District encourages you to leave them in place for now.\n\nSquamish has ended its second coastal flood emergency in about a month, but king tides are expected again in late January. The District hasn't given exact January dates. Sign up for free SquamishAlert notices to get the next warning on your phone. What happened and what comes next:",
+   "share": 3,
+   "auto": true,
+   "areas": [
+    "downtown",
+    "loggers-east"
+   ],
+   "poll": {
+    "q": "How should Squamish protect downtown from high tides?",
+    "options": [
+     {
+      "key": "a",
+      "label": "Speed up building the sea dike",
+      "means": "The District would put more priority on finishing permanent dike work sooner."
+     },
+     {
+      "key": "b",
+      "label": "Keep using sandbags and berms",
+      "means": "The District would rely on temporary defences each time a high tide is forecast."
+     },
+     {
+      "key": "c",
+      "label": "Limit building in low areas",
+      "means": "Future development near the shoreline would face tighter rules."
+     },
+     {
+      "key": "d",
+      "label": "Wait for more senior government money",
+      "means": "Big projects would move ahead mainly as federal and provincial grants come in."
+     }
+    ]
+   },
+   "photo": {
+    "file": "/news/photos/coastal-flood-emergency-ends-keep-sandbags.jpg",
+    "alt": "Howe Sound seen from above Squamish",
+    "caption": "Howe Sound, seen from above Squamish.",
+    "credit": "Shafik Diwan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Howe_Sound,_Squamish.jpg"
+   },
+   "og": "coastal-flood-emergency-ends-keep-sandbags.png"
+  },
+  {
    "slug": "squamish-pool-seven-days-council-vote",
    "s": "council",
    "tier": "card",
