@@ -5,17 +5,17 @@
  "civicweb_id": 2132,
  "civicweb_name": "Special Business Meeting - 05 Jan 2027",
  "time": "12:30",
- "place": ", Municipal Hall, 37955 Second Avenue",
+ "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
  "agenda_url": "https://squamish.civicweb.net/document/273364/",
  "agenda_pdf": "https://squamish.civicweb.net/document/273364/?printPdf=true",
  "attachments": [],
- "agenda_place": ", Municipal Hall, 37955 Second Avenue",
- "preview": "This short special meeting exists only so council can go into a closed session (not open to the public) to discuss litigation or possible litigation affecting the District. No public decisions or presentations are listed.",
+ "agenda_place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
+ "preview": "This short meeting exists only so council can go into a closed session to discuss litigation or possible litigation involving the District. The public portion will likely be brief, and no public decisions are listed.",
  "has_public_hearing": false,
  "closed_only": true,
  "agenda_items": [
   {
-   "plain": "Council will vote to close the meeting to the public so it can talk privately about a lawsuit or a possible lawsuit involving the District.",
+   "plain": "Council will vote to close the meeting to the public so it can talk privately about a lawsuit or a possible lawsuit affecting the District.",
    "ask": "",
    "yes_means": "",
    "no_means": "",
@@ -34,6 +34,6 @@
    "issues": []
   }
  ],
- "agenda_hash": "ac5dfdc7311d6f9e",
- "agenda_checked": "2026-12-31T00:09:00.349Z"
+ "agenda_hash": "bca24ad499f06274",
+ "agenda_checked": "2026-12-31T18:20:01.148Z"
 }
