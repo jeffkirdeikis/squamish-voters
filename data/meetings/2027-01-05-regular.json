@@ -6,5 +6,98 @@
  "civicweb_name": "Regular Council - 05 Jan 2027",
  "time": "18:00",
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "agenda_url": "https://squamish.civicweb.net/Portal/MeetingInformation.aspx?Id=2128"
+ "agenda_url": "https://squamish.civicweb.net/document/273368/",
+ "agenda_pdf": "https://squamish.civicweb.net/document/273368/?printPdf=true",
+ "attachments": [
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/9D3748BCF52C4663AB0D9743269192BE-1215%20Regular%20Minutes%202026.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/07A167C897B342AFBF6013EA379A859B-1215%20Special%20Minutes%202026.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/F4EC926415DD458591D13C4F38F93164-District%20of%20Squamish%20Zoning%20Bylaw%20No.%202200,%202011,%20.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/896619EC9D7A466A9291088607D15609-District%20of%20Squamish%20Zoning%20Bylaw%20No.%202200,%202011,%20.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/A9AC47D1225F4CD7A5489F0BAF0DB7AD-District%20of%20Squamish%20Zoning%20Bylaw%20No.%202200,%202011,%20.pdf",
+   "name": ""
+  },
+  {
+   "url": "https://squamish.civicweb.net/FileStorage/CF0AEC5746C64663BFDE1E4DC09187AA-Budget%202027%20What%20We%20Heard%20Interim%20Report%20(1).pdf",
+   "name": ""
+  }
+ ],
+ "preview": "A short first meeting of 2027. Council will vote on whether to ask staff for a plan to bring back seven-day pool hours and swim lessons, consider a rezoning at 1940 Centennial Way, and hear what residents said during budget talks.",
+ "has_public_hearing": false,
+ "closed_only": false,
+ "agenda_items": [
+  {
+   "plain": "Council will vote on Mayor Easton's motion asking staff to report back on January 19, 2027 with a plan to reopen the Squamish Pool seven days a week, from 6 a.m. to 9 p.m., and bring back swim lessons.",
+   "ask": "Should council ask staff for a plan to return the Squamish Pool to seven days a week, 6 a.m. to 9 p.m., with swim lessons?",
+   "yes_means": "Staff would report back on January 19, 2027 with the steps, resources, timelines and council decisions needed to restore pool service within about 90 days.",
+   "no_means": "Staff would not be asked for this plan, and pool hours and lessons would stay as they are for now.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "recreation_facilities",
+   "for_you": "Could lead to longer pool hours, seven days a week, and the return of swim lessons.",
+   "areas": [
+    "all"
+   ],
+   "issues": []
+  },
+  {
+   "plain": "Staff will present a summary of what residents said during the budget engagement talks.",
+   "ask": "",
+   "yes_means": "",
+   "no_means": "",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "presentation",
+   "topic": "taxes_spending",
+   "for_you": "Shows what residents told the District about the budget and property taxes.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  },
+  {
+   "plain": "Council will vote on giving first, second and third reading to two zoning changes (changing what can be built or done on a piece of land) for 1940 Centennial Way, including a specialized industrial business zone.",
+   "ask": "Should council give first, second and third reading to the two rezoning bylaws for 1940 Centennial Way?",
+   "yes_means": "The two rezoning bylaws for 1940 Centennial Way would move forward, with final adoption still to come at a later meeting.",
+   "no_means": "The rezoning of 1940 Centennial Way would not move forward at this meeting.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "growth",
+   "for_you": "Affects what can be built or operated at 1940 Centennial Way.",
+   "areas": [
+    "business-park"
+   ],
+   "issues": []
+  }
+ ],
+ "agenda_hash": "9aa900f9e59de790",
+ "agenda_checked": "2026-12-31T00:08:56.783Z"
 }

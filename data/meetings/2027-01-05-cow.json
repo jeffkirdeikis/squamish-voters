@@ -6,5 +6,56 @@
  "civicweb_name": "Committee of the Whole - 05 Jan 2027",
  "time": "14:00",
  "place": "Council Chambers, Municipal Hall, 37955 Second Avenue",
- "agenda_url": "https://squamish.civicweb.net/Portal/MeetingInformation.aspx?Id=2133"
+ "agenda_url": "https://squamish.civicweb.net/document/273366/",
+ "agenda_pdf": "https://squamish.civicweb.net/document/273366/?printPdf=true",
+ "attachments": [],
+ "preview": "This is a budget workshop where council will talk about the 2027 to 2036 Financial Plan, the District's ten year budget that sets property taxes. Mayor Easton will lead a discussion of how council reviews the budget, what direction to give staff, and each councillor's priorities and proposed changes.",
+ "has_public_hearing": false,
+ "closed_only": false,
+ "agenda_items": [
+  {
+   "plain": "Council will hold a workshop on the 2027 to 2036 Financial Plan, led by Mayor Easton, covering how to review the budget, what direction to give staff, and changes councillors want to propose.",
+   "ask": "",
+   "yes_means": "",
+   "no_means": "",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "discussion",
+   "topic": "taxes_spending",
+   "for_you": "Decisions shaped here will affect property taxes and District services for every household in 2027.",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  },
+  {
+   "plain": "Council will consider a motion to pay for a strategic planning consultant using money left unassigned in the District's 2026 reserves (savings set aside from past years).",
+   "ask": "Should the District pay for a strategic planning consultant using unassigned 2026 reserve money?",
+   "yes_means": "The District would hire a strategic planning consultant and pay for it from unassigned 2026 reserve money.",
+   "no_means": "The consultant would not be paid for from the 2026 reserves, and council would need to find another way or not hire one.",
+   "depth": "simple",
+   "context": "",
+   "facts": [],
+   "supporters": [],
+   "concerns": [],
+   "factors": [],
+   "kind": "vote",
+   "topic": "taxes_spending",
+   "for_you": "",
+   "areas": [
+    "all"
+   ],
+   "issues": [
+    "budget-2027"
+   ]
+  }
+ ],
+ "agenda_hash": "103240071cd9a5cb",
+ "agenda_checked": "2026-12-31T00:08:34.133Z"
 }
