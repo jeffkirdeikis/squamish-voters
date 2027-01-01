@@ -10,6 +10,8 @@
 //   node scripts/pipeline/digest.mjs                                   writes a preview to data/digest/<date>.html
 //   node scripts/pipeline/digest.mjs --request                         emails Jeff the preview with an Approve button
 //   node scripts/pipeline/digest.mjs --request --html f.html --subject "..."   same, for a hand-written email
+//   node scripts/pipeline/digest.mjs --request --edits e.json          same email as the one waiting for approval, with small
+//                                                                      changes: {subjects?, edits: [[old, new, times?], ...]}
 // The Approve button (api/digest-review.js) sends it to every confirmed subscriber; Jeff picks one of three subject
 // lines there. --request needs RESEND_API_KEY, EMAIL_FROM and POSTGRES_URL; DIGEST_REVIEW_TO overrides who approves.
 // ANTHROPIC_API_KEY lets Claude write the subjects, headline, the five lines, short headlines and "New on the site";
@@ -431,7 +433,22 @@ const ANNOUNCED_OCT30 = ['Scorecard of promises against votes', 'Squamish today 
 
 // ---------- build ----------
 let subject, subjects = [], html;
-if (arg('--html')) {
+if (arg('--edits')) {
+  // Jeff asked for a change to the draft he is looking at (Jan 1 2027): keep everything else exactly as he saw it. Stops if
+  // no draft is waiting (already sent or skipped) or if any old text isn't there the expected number of times.
+  if (!sql) throw new Error('--edits needs --request and POSTGRES_URL');
+  const E = JSON.parse(fs.readFileSync(arg('--edits'), 'utf8'));
+  const [d] = await sql`SELECT subject, subjects, html, status FROM sv_digests ORDER BY created_at DESC LIMIT 1`;
+  if (d?.status !== 'pending') throw new Error(`the newest draft is ${d?.status || 'missing'}, not waiting for approval; nothing changed`);
+  html = d.html;
+  E.edits.forEach(([a, b, times = 1], i) => {
+    const n = html.split(a).length - 1;
+    if (n !== times) throw new Error(`edit ${i + 1}: found ${n} times, expected ${times}; nothing changed`);
+    html = html.replaceAll(a, () => b);
+  });
+  subjects = E.subjects || d.subjects || [d.subject];
+  subject = subjects[0];
+} else if (arg('--html')) {
   subject = arg('--subject') || 'Squamish Voters';
   html = fs.readFileSync(arg('--html'), 'utf8');
 } else {

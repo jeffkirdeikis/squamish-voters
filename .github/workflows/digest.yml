@@ -15,6 +15,9 @@ on:
       subject:
         description: 'Subject line for the hand-written email'
         required: false
+      edits:
+        description: 'Edits file in emails/ (.json): changes the draft that is waiting for approval and sends Jeff the new version'
+        required: false
 permissions:
   contents: read
   actions: read # to see whether this week's draft already started
@@ -39,6 +42,7 @@ jobs:
           VERCEL_ANALYTICS_TOKEN: ${{ secrets.VERCEL_ANALYTICS_TOKEN }}
           HTML_FILE: ${{ inputs.html }}
           SUBJECT: ${{ inputs.subject }}
+          EDITS_FILE: ${{ inputs.edits }}
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ github.event_name }}" = schedule ]; then
@@ -46,6 +50,7 @@ jobs:
             n=$(gh run list --workflow digest.yml --created ">=$since" --json databaseId,conclusion --jq '[.[] | select(.databaseId != ${{ github.run_id }} and .conclusion != "failure")] | length' || echo 0)
             if [ "$n" != 0 ]; then echo "This week's draft already started ($n run(s) since $since); skipping the late timer run"; exit 0; fi
           fi
+          if [ -n "$EDITS_FILE" ]; then node scripts/pipeline/digest.mjs --request --edits "emails/$EDITS_FILE"; exit; fi
           node scripts/pipeline/confirm-pending.mjs || echo 'Confirm emails had a problem; carrying on with the weekly email'
           if [ -n "$HTML_FILE" ]; then
             node scripts/pipeline/digest.mjs --request --html "emails/$HTML_FILE" --subject "$SUBJECT"
