@@ -285,16 +285,18 @@ function utcStamp(date, time, addMin = 0) {
   const hours = -parseInt(off.replace('GMT', ''), 10) || 8;
   return new Date(Date.UTC(y, mo - 1, d, h + hours, mi + addMin)).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 }
+// Some meeting files have a bare 24 hour time ("10:30", "18:00"); readers need a.m. or p.m. (Jan 1 2027).
+const clock = (t) => { const m = /^\s*(\d{1,2}):(\d\d)\s*$/.exec(t || ''); return m ? `${+m[1] % 12 || 12}${m[2] === '00' ? '' : ':' + m[2]} ${+m[1] < 12 ? 'a.m.' : 'p.m.'}` : t; };
 function comingUp(W, w) {
   const until = Date.now() + 15 * 864e5, items = [], seen = new Set();
-  for (const m of W.soon) { seen.add(m.url); items.push({ date: m.date, time: m.time, title: m.type, text: m.preview, url: m.url }); }
+  for (const m of W.soon) { seen.add(m.url); items.push({ date: m.date, time: clock(m.time), title: m.type, text: m.preview, url: m.url }); }
   // Meetings in the next two weeks that this-week.json leaves out (it only looks a week ahead).
   try {
     for (const f of fs.readdirSync(path.join(ROOT, 'data', 'meetings'))) {
       if (!/^\d{4}-\d\d-\d\d.*\.json$/.test(f)) continue;
       const M = readJson(`data/meetings/${f}`, {}); const url = `${ORIGIN}/meetings/${f.replace('.json', '')}/`;
       if (!M.date || seen.has(url) || noon(M.date) > until || new Date(M.date + 'T23:59:00') < Date.now()) continue;
-      seen.add(url); items.push({ date: M.date, time: M.time, title: ({ regular: 'Council meeting', cow: 'Council workshop (no final votes)', special: 'Special meeting', hearing: 'Public hearing' })[M.type] || M.type || 'Council meeting', text: M.preview || '', url });
+      seen.add(url); items.push({ date: M.date, time: clock(M.time), title: ({ regular: 'Council meeting', cow: 'Council workshop (no final votes)', special: 'Special meeting', hearing: 'Public hearing' })[M.type] || M.type || 'Council meeting', text: M.preview || '', url });
     }
   } catch {}
   for (const d of W.dates || []) {
@@ -392,7 +394,7 @@ async function words(facts, commits, announced) {
     const out = await claudeJson({
       effort: 'medium', maxTokens: 8000,
       system: `${STYLE}
-You are writing the weekly Squamish Voters email. It is the skim layer: a reader should get the whole week in a minute, and tap through to the site for detail. The voice is neutral and plain, signed Squamish Voters, never by a person. Never use an em dash or a hyphenated compound word. Never invent a fact, number, name or date: use only what is in the facts given. Squamish Voters is politics first, then what is happening in the city: lead with council, budgets, taxes and city decisions, and what changed for a resident (money, a deadline). Deaths, drownings, injuries and other tragedies never go in the subject lines, the preview line, the headline or the five lines; they appear quietly near the end of the email.`,
+You are writing the weekly Squamish Voters email. It is the skim layer: a reader should get the whole week in a minute, and tap through to the site for detail. The voice is neutral and plain, signed Squamish Voters, never by a person. Never use an em dash or a hyphenated compound word. Never invent a fact, number, name or date: use only what is in the facts given. The email goes out on a Friday (today in the facts), so a meeting or deadline after this weekend is next week, never this week: say next week or give the date. Squamish Voters is politics first, then what is happening in the city: lead with council, budgets, taxes and city decisions, and what changed for a resident (money, a deadline). Deaths, drownings, injuries and other tragedies never go in the subject lines, the preview line, the headline or the five lines; they appear quietly near the end of the email.`,
       content: `Facts for this week's email (JSON):\n${JSON.stringify(facts)}\n\nThis week's site changes (git commit subjects, newest first):\n${commits.join('\n') || '(none)'}\n\nAlready announced in an earlier email, so leave these out of site_new unless something new was added:\n${announced.join('\n') || '(none)'}\n\nWrite:
 1. subjects: three different subject lines, each under 65 characters, best first. Lead with politics or city news and the reader's stake (their bill, a date). Never mention a death or tragedy. No clickbait, no emoji.
 2. preheader: the inbox preview line under the subject, under 90 characters, naming the other one or two biggest things.
